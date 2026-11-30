@@ -1,4 +1,19 @@
 {
+  "https://udn.com/news/story/6928/9911212": {
+    "title": "網傳陽明交大學生課堂失控 校方：師生均安、家長陪同返家休息",
+    "link": "https://udn.com/news/story/6928/9911212",
+    "published": "2026-11-30 16:49",
+    "images": [],
+    "summary": "有網友在Threads發文，指陽明交大新竹光復校區有學生在課堂上因成績突然情緒失控攻擊老師破壞教室，之後遭教官壓制；對此，警方尚未接獲報案。校方指出，今日下午接獲學生課堂上出現較大情緒波動的突發狀況，所幸現場師生均安全無恙，校安人員與心理師立即到場協助與安撫，目前該生先由家長陪同返家休息。",
+    "tags": "國立陽明交通大學, 大學生",
+    "classes": "校園受社會關注事件",
+    "is_target": "True",
+    "cn_summary": "有網友在Threads發文，指陽明交大新竹光復校區有學生在課堂上因成績突然情緒失控攻擊老師破壞教室，之後遭教官壓制；對此，警方尚未接獲報案。校方指出，今日下午接獲學生課堂上出現較大情緒波動的突發狀況，所幸現場師生均安全無恙，校安人員與心理師立即到場協助與安撫，目前該生先由家長陪同返家休息。",
+    "cn_title": "網傳陽明交大學生課堂失控 校方：師生均安、家長陪同返家休息",
+    "cn_classes": "校園受社會關注事件",
+    "cn_tags": "國立陽明交通大學, 大學生",
+    "source": "聯合報"
+  },
   "https://news.google.com/rss/articles/CBMiZkFVX3lxTE95MC1tSFNtNUdqaXA2WTRKR3dHekJ5elR3R2ttakExelFHakdnZkxZMkRxUXN0ZnNSTURmb2lZbFhLTTBBODlRUGpKVko0bnNKb1QzOENudjY5WDVSSFJ6MDBobjN4QQ?oc=5": {
     "title": "南華大學舉辦區域產學聯盟交流會AI賦能產業轉型共創智慧新局- 新消息- Campus - 中時新聞網",
     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE95MC1tSFNtNUdqaXA2WTRKR3dHekJ5elR3R2ttakExelFHakdnZkxZMkRxUXN0ZnNSTURmb2lZbFhLTTBBODlRUGpKVko0bnNKb1QzOENudjY5WDVSSFJ6MDBobjN4QQ?oc=5",
@@ -3583,20 +3598,5 @@
     "cn_classes": "在地連結與社會責任（USR）",
     "cn_tags": "國立中山大學, 大學生",
     "source": "聯合報"
-  },
-  "https://news.ltn.com.tw/news/life/breakingnews/5638312": {
-    "title": "學生生理假擬增為每月2天 教育部：與各大學建立共識中",
-    "link": "https://news.ltn.com.tw/news/life/breakingnews/5638312",
-    "published": "2026-11-12 13:55",
-    "images": [],
-    "summary": "學生生理假可望增加！教育部長鄭英耀今天表示，近日已有討論學生生理假朝每月2天的方向推動，且不應被認定為事假，也盼大學校長對學生身體照顧有更積極作為。 立法院教育文化委員會...…",
-    "tags": "大學, 文化",
-    "classes": "政策與法規",
-    "is_target": "True",
-    "cn_summary": "學生生理假可望增加！教育部長鄭英耀今天表示，近日已有討論學生生理假朝每月2天的方向推動，且不應被認定為事假，也盼大學校長對學生身體照顧有更積極作為。 立法院教育文化委員會...…",
-    "cn_title": "學生生理假擬增為每月2天 教育部：與各大學建立共識中",
-    "cn_classes": "政策與法規",
-    "cn_tags": "大學, 文化",
-    "source": "自由時報"
   }
 }
