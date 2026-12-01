@@ -1,4 +1,19 @@
 {
+  "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTHdwbFhnTFlpeHNLLVcyTERQT1ZiN0pUaU4xb2pleWZ6ajE2SHI2U0FmWVJiUHlMa01nUHhkZ2VHeWd6WnVrM0N1dnZQdUc2dEdydnAwcVpBTFpwUWxpMmgtdThpdXk0UGJVeVotaUZ0RXZnYTlhWkdOR1VaS3laU3dZZlFSOXc?oc=5": {
+    "title": "文化大學永續發展再獲肯定！永續報告書獎從銅級晉升銀級- 新消息- Campus - 中時新聞網",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTHdwbFhnTFlpeHNLLVcyTERQT1ZiN0pUaU4xb2pleWZ6ajE2SHI2U0FmWVJiUHlMa01nUHhkZ2VHeWd6WnVrM0N1dnZQdUc2dEdydnAwcVpBTFpwUWxpMmgtdThpdXk0UGJVeVotaUZ0RXZnYTlhWkdOR1VaS3laU3dZZlFSOXc?oc=5",
+    "published": "2026-12-01 11:06",
+    "images": [],
+    "summary": "文化大學永續發展再獲肯定！永續報告書獎從銅級晉升銀級- 新消息- Campus&nbsp;&nbsp;中時新聞網",
+    "tags": "大學, 文化",
+    "classes": "校務治理與管理",
+    "is_target": "True",
+    "cn_summary": "文化大學永續發展再獲肯定！永續報告書獎從銅級晉升銀級- 新消息- Campus&nbsp;&nbsp;中時新聞網",
+    "cn_title": "文化大學永續發展再獲肯定！永續報告書獎從銅級晉升銀級- 新消息- Campus - 中時新聞網",
+    "cn_classes": "校務治理與管理",
+    "cn_tags": "大學, 文化",
+    "source": "中國時報"
+  },
   "https://news.ltn.com.tw/news/life/breakingnews/5659000": {
     "title": "啟動AI學習平權  台大「AI-light獎助計畫」明年元旦上路",
     "link": "https://news.ltn.com.tw/news/life/breakingnews/5659000",
@@ -3583,20 +3598,5 @@
     "cn_classes": "政策與法規",
     "cn_tags": "國立清華大學",
     "source": "聯合報"
-  },
-  "https://www.cna.com.tw/news/aspt/202611120214.aspx": {
-    "title": "輔大主辦首屆亞太天主教大學運動會　22日登場",
-    "link": "https://www.cna.com.tw/news/aspt/202611120214.aspx",
-    "published": "2026-11-12 15:34",
-    "images": [],
-    "summary": "（中央社記者王鴻國新北12日電）天主教輔仁大學主辦首屆「2026亞太天主教大學運動會（APCUG 2026）」22日登場，共有台灣等共9個國家及地區、20所大專校院，近700名選手參賽。",
-    "tags": "輔仁大學, 大專",
-    "classes": "學生事務與生活",
-    "is_target": "True",
-    "cn_summary": "（中央社記者王鴻國新北12日電）天主教輔仁大學主辦首屆「2026亞太天主教大學運動會（APCUG 2026）」22日登場，共有台灣等共9個國家及地區、20所大專校院，近700名選手參賽。",
-    "cn_title": "輔大主辦首屆亞太天主教大學運動會　22日登場",
-    "cn_classes": "學生事務與生活",
-    "cn_tags": "輔仁大學, 大專",
-    "source": "中央社"
   }
 }
