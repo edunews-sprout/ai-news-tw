@@ -1,4 +1,19 @@
 {
+  "https://news.ltn.com.tw/news/life/breakingnews/5659000": {
+    "title": "啟動AI學習平權  台大「AI-light獎助計畫」明年元旦上路",
+    "link": "https://news.ltn.com.tw/news/life/breakingnews/5659000",
+    "published": "2026-12-01 09:09",
+    "images": [],
+    "summary": "付費AI工具成為學習與研究助手，訂閱費也可能增加學生負擔。國立台灣大學自明（2027）年1月啟動全國首創「NTU AI-light｜攜手逐光」AI數位工具獎助計畫，校內低收入戶...…",
+    "tags": "國立臺灣大學",
+    "classes": "學生事務與生活",
+    "is_target": "True",
+    "cn_summary": "付費AI工具成為學習與研究助手，訂閱費也可能增加學生負擔。國立台灣大學自明（2027）年1月啟動全國首創「NTU AI-light｜攜手逐光」AI數位工具獎助計畫，校內低收入戶...…",
+    "cn_title": "啟動AI學習平權  台大「AI-light獎助計畫」明年元旦上路",
+    "cn_classes": "學生事務與生活",
+    "cn_tags": "國立臺灣大學",
+    "source": "自由時報"
+  },
   "https://news.ltn.com.tw/news/life/paper/1780565": {
     "title": "調查水質、規劃台日交流…高中與大學合作跨域學習",
     "link": "https://news.ltn.com.tw/news/life/paper/1780565",
@@ -3583,20 +3598,5 @@
     "cn_classes": "學生事務與生活",
     "cn_tags": "輔仁大學, 大專",
     "source": "中央社"
-  },
-  "https://sports.ltn.com.tw/news/breakingnews/5638481": {
-    "title": "冬盟》王宜民掌兵符許願  「讓外界再次看見大專棒球」",
-    "link": "https://sports.ltn.com.tw/news/breakingnews/5638481",
-    "published": "2026-11-12 15:22",
-    "images": [],
-    "summary": "2026年亞洲冬季棒球聯盟後天（14日）將在南台灣開打，總計6隊參賽，包括台灣山林、台灣海洋、日本社會人、日職聯隊、韓職聯隊和大專明星隊，其中大專明星隊由北市大總教練王宜...…",
-    "tags": "台北市立大學, 大專",
-    "classes": "學生事務與生活",
-    "is_target": "True",
-    "cn_summary": "2026年亞洲冬季棒球聯盟後天（14日）將在南台灣開打，總計6隊參賽，包括台灣山林、台灣海洋、日本社會人、日職聯隊、韓職聯隊和大專明星隊，其中大專明星隊由北市大總教練王宜...…",
-    "cn_title": "冬盟》王宜民掌兵符許願  「讓外界再次看見大專棒球」",
-    "cn_classes": "學生事務與生活",
-    "cn_tags": "台北市立大學, 大專",
-    "source": "自由時報"
   }
 }
