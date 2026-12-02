@@ -1,4 +1,19 @@
 {
+  "https://sports.ltn.com.tw/news/breakingnews/5661168": {
+    "title": "UBA》混血後衛巴熠表現搶眼 助台鋼擊退中信收隊史首勝",
+    "link": "https://sports.ltn.com.tw/news/breakingnews/5661168",
+    "published": "2026-12-02 20:02",
+    "images": [],
+    "summary": "台鋼科大今天在UBA大專籃球聯賽公開男一級預賽第2階段，靠著外籍生伊瑪努繳全隊最高21分、14籃板，終場以66：59擊敗中信學院，收下隊史公開一級首勝。 台鋼這季剛升...…",
+    "tags": "台鋼科大, 大專",
+    "classes": "學生事務與生活",
+    "is_target": "True",
+    "cn_summary": "台鋼科大今天在UBA大專籃球聯賽公開男一級預賽第2階段，靠著外籍生伊瑪努繳全隊最高21分、14籃板，終場以66：59擊敗中信學院，收下隊史公開一級首勝。 台鋼這季剛升...…",
+    "cn_title": "UBA》混血後衛巴熠表現搶眼 助台鋼擊退中信收隊史首勝",
+    "cn_classes": "學生事務與生活",
+    "cn_tags": "台鋼科大, 大專",
+    "source": "自由時報"
+  },
   "https://news.ltn.com.tw/news/life/breakingnews/5660908": {
     "title": "中央大學攜手國土署推2027月曆 淡江大橋、光電基地現蹤「島嶼藍圖」衛星影像",
     "link": "https://news.ltn.com.tw/news/life/breakingnews/5660908",
@@ -3583,20 +3598,5 @@
     "cn_classes": "校務治理與管理",
     "cn_tags": "華夏科技大學, 私立大學, 華夏科大, 國立臺灣科技大學",
     "source": "自由時報"
-  },
-  "https://www.cna.com.tw/news/aloc/202611140186.aspx": {
-    "title": "克服聽障精進羽球競技　林佳勳獲頒獎助學金",
-    "link": "https://www.cna.com.tw/news/aloc/202611140186.aspx",
-    "published": "2026-11-14 18:29",
-    "images": [],
-    "summary": "（中央社記者沈如峰宜蘭縣14日電）國立高雄大學學生林佳勳從小就有聽覺障礙，但他不畏失敗，克服身體缺陷，近年來在羽球競技中屢獲佳績，今天獲頒葛瑪蘭文化基金會獎助學金。",
-    "tags": "國立高雄大學, 文化",
-    "classes": "學生事務與生活",
-    "is_target": "True",
-    "cn_summary": "（中央社記者沈如峰宜蘭縣14日電）國立高雄大學學生林佳勳從小就有聽覺障礙，但他不畏失敗，克服身體缺陷，近年來在羽球競技中屢獲佳績，今天獲頒葛瑪蘭文化基金會獎助學金。",
-    "cn_title": "克服聽障精進羽球競技　林佳勳獲頒獎助學金",
-    "cn_classes": "學生事務與生活",
-    "cn_tags": "國立高雄大學, 文化",
-    "source": "中央社"
   }
 }
