@@ -1,4 +1,19 @@
 {
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA4Ti1QNVVqMU9rdm5ycFpjbmd5Z2NXNHNhOXBoU2htVzZobHF4Z3ZWSTFYc3dWZVZlZmN0SUFER3pRWnpLOEJUc3ZhbjFPUVBabjVhUEg5QUZMUXZUbVFDSF9rNVVaUQ?oc=5": {
+    "title": "南華大學榮登「2027 AppliedEdu全亞洲大學排名」臺灣私校第21名 - 中時新聞網",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA4Ti1QNVVqMU9rdm5ycFpjbmd5Z2NXNHNhOXBoU2htVzZobHF4Z3ZWSTFYc3dWZVZlZmN0SUFER3pRWnpLOEJUc3ZhbjFPUVBabjVhUEg5QUZMUXZUbVFDSF9rNVVaUQ?oc=5",
+    "published": "2026-12-03 13:34",
+    "images": [],
+    "summary": "南華大學榮登「2027 AppliedEdu全亞洲大學排名」臺灣私校第21名&nbsp;&nbsp;中時新聞網",
+    "tags": "亞洲大學, 南華大學",
+    "classes": "校務治理與管理",
+    "is_target": "True",
+    "cn_summary": "南華大學榮登「2027 AppliedEdu全亞洲大學排名」臺灣私校第21名&nbsp;&nbsp;中時新聞網",
+    "cn_title": "南華大學榮登「2027 AppliedEdu全亞洲大學排名」臺灣私校第21名 - 中時新聞網",
+    "cn_classes": "校務治理與管理",
+    "cn_tags": "亞洲大學, 南華大學",
+    "source": "中國時報"
+  },
   "https://udn.com/news/story/6928/9917726": {
     "title": "元智大學運用「AI Agent」輔助解題 勇奪資安金盾獎全國第三",
     "link": "https://udn.com/news/story/6928/9917726",
@@ -3583,20 +3598,5 @@
     "cn_classes": "校務治理與管理",
     "cn_tags": "科技大學, 國立臺北科技大學, 教授",
     "source": "自由時報"
-  },
-  "https://www.cna.com.tw/news/afe/202611150093.aspx": {
-    "title": "蔡明興獲頒台大名譽博士　分享3大人生感悟勉勵學子",
-    "link": "https://www.cna.com.tw/news/afe/202611150093.aspx",
-    "published": "2026-11-15 14:30",
-    "images": [],
-    "summary": "（中央社記者趙敏雅台北15日電）富邦金控董事長蔡明興今天獲國立台灣大學頒授名譽商學博士學位，他回顧求學及企業經營歷程，分享3大人生感悟，並勉勵年輕學子選擇工作時，別只看薪水高低，應找到真正熱愛的事，以熱情與紀律持續投入，「時間會帶給你意想不到的成果」。",
-    "tags": "國立臺灣大學, 學位",
-    "classes": "校務治理與管理",
-    "is_target": "True",
-    "cn_summary": "（中央社記者趙敏雅台北15日電）富邦金控董事長蔡明興今天獲國立台灣大學頒授名譽商學博士學位，他回顧求學及企業經營歷程，分享3大人生感悟，並勉勵年輕學子選擇工作時，別只看薪水高低，應找到真正熱愛的事，以熱情與紀律持續投入，「時間會帶給你意想不到的成果」。",
-    "cn_title": "蔡明興獲頒台大名譽博士　分享3大人生感悟勉勵學子",
-    "cn_classes": "校務治理與管理",
-    "cn_tags": "國立臺灣大學, 學位",
-    "source": "中央社"
   }
 }
