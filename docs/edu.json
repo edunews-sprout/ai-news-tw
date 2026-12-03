@@ -539,6 +539,21 @@
     "cn_tags": "大學, 文化",
     "source": "中國時報"
   },
+  "https://news.google.com/rss/articles/CBMiVEFVX3lxTE40NVdpRURjZUYtOWxtNVAxWVJSblVQZzNWVmhHajcxM3VTc01VVEFDakwzMWpicFZ2dEZOSk8zeDNjcWcxOXllcld6NHNOZTh0TWpIQg?oc=5": {
+    "title": "東海大學攜手華碩打造AI 教室：ROG GM700 結合 Armor EdgeAI，讓學生從「使用 AI」走向「開發 AI」 - TNL The News Lens 關鍵評論網",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE40NVdpRURjZUYtOWxtNVAxWVJSblVQZzNWVmhHajcxM3VTc01VVEFDakwzMWpicFZ2dEZOSk8zeDNjcWcxOXllcld6NHNOZTh0TWpIQg?oc=5",
+    "published": "2026-12-01 10:00",
+    "images": [],
+    "summary": "東海大學攜手華碩打造AI 教室：ROG GM700 結合 Armor EdgeAI，讓學生從「使用 AI」走向「開發 AI」&nbsp;&nbsp;TNL The News Lens 關鍵評論網",
+    "tags": "東海大學",
+    "classes": "產學合作",
+    "is_target": "True",
+    "cn_summary": "東海大學攜手華碩打造AI 教室：ROG GM700 結合 Armor EdgeAI，讓學生從「使用 AI」走向「開發 AI」&nbsp;&nbsp;TNL The News Lens 關鍵評論網",
+    "cn_title": "東海大學攜手華碩打造AI 教室：ROG GM700 結合 Armor EdgeAI，讓學生從「使用 AI」走向「開發 AI」 - TNL The News Lens 關鍵評論網",
+    "cn_classes": "產學合作",
+    "cn_tags": "東海大學",
+    "source": "關鍵評論網"
+  },
   "https://news.ltn.com.tw/news/life/breakingnews/5659000": {
     "title": "啟動AI學習平權  台大「AI-light獎助計畫」明年元旦上路",
     "link": "https://news.ltn.com.tw/news/life/breakingnews/5659000",
@@ -3583,20 +3598,5 @@
     "cn_classes": "校務治理與管理",
     "cn_tags": "佛光大學, 學術, 中華",
     "source": "聯合報"
-  },
-  "https://news.ltn.com.tw/news/life/breakingnews/5641595": {
-    "title": "北科大前校長張天津今公祭 任內帶領台北工專兩度改制奠定校基",
-    "link": "https://news.ltn.com.tw/news/life/breakingnews/5641595",
-    "published": "2026-11-15 16:21",
-    "images": [],
-    "summary": "國立台北科技大學前校長、榮譽教授張天津10月29日辭世，告別公祭今（15）日舉行。張天津自1989年接掌台北工專，近15年任內帶領學校兩度改制，先成為台北技術學院，再升格台北科...…",
-    "tags": "科技大學, 國立臺北科技大學, 教授",
-    "classes": "校務治理與管理",
-    "is_target": "True",
-    "cn_summary": "國立台北科技大學前校長、榮譽教授張天津10月29日辭世，告別公祭今（15）日舉行。張天津自1989年接掌台北工專，近15年任內帶領學校兩度改制，先成為台北技術學院，再升格台北科...…",
-    "cn_title": "北科大前校長張天津今公祭 任內帶領台北工專兩度改制奠定校基",
-    "cn_classes": "校務治理與管理",
-    "cn_tags": "科技大學, 國立臺北科技大學, 教授",
-    "source": "自由時報"
   }
 }
