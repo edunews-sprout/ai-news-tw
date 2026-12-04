@@ -1,4 +1,19 @@
 {
+  "https://news.ltn.com.tw/news/life/breakingnews/5662828": {
+    "title": "AI改變留學生選校 我國各大學拚國際招生新策略",
+    "link": "https://news.ltn.com.tw/news/life/breakingnews/5662828",
+    "published": "2026-12-04 13:03",
+    "images": [],
+    "summary": "AI幾秒就能列出留學選校清單，我國的大學如何吸引國際學生？國立台灣大學國際事務處助理國際長叢肇廷今（4）日與英國南安普敦大學、倫敦大學亞非學院代表同台，討論AI搜尋、社群媒體如...…",
+    "tags": "國立臺灣大學",
+    "classes": "國際交流與合作",
+    "is_target": "True",
+    "cn_summary": "AI幾秒就能列出留學選校清單，我國的大學如何吸引國際學生？國立台灣大學國際事務處助理國際長叢肇廷今（4）日與英國南安普敦大學、倫敦大學亞非學院代表同台，討論AI搜尋、社群媒體如...…",
+    "cn_title": "AI改變留學生選校 我國各大學拚國際招生新策略",
+    "cn_classes": "國際交流與合作",
+    "cn_tags": "國立臺灣大學",
+    "source": "自由時報"
+  },
   "https://ec.ltn.com.tw/article/breakingnews/5662769": {
     "title": "因應台積電海外布局 台德擴大高科技人才合作",
     "link": "https://ec.ltn.com.tw/article/breakingnews/5662769",
@@ -3582,21 +3597,6 @@
     "cn_title": "教師資格考明年增至3場 1月首度加考",
     "cn_classes": "政策與法規",
     "cn_tags": "大學",
-    "source": "自由時報"
-  },
-  "https://sports.ltn.com.tw/news/breakingnews/5642726": {
-    "title": "中職》大專也能有好手輩出！陳冠宇認為提升能力有關鍵",
-    "link": "https://sports.ltn.com.tw/news/breakingnews/5642726",
-    "published": "2026-11-16 17:06",
-    "images": [],
-    "summary": "運動部辦理115學年度大專棒球聯賽（UBL）即將開打，今天舉行開賽記者會。同時，自本學年起，將自UBL公開男生組一級各參賽球隊中遴選優秀選手，組成大專培訓隊參加亞洲...…",
-    "tags": "大專, 國立成功大學",
-    "classes": "學生事務與生活",
-    "is_target": "True",
-    "cn_summary": "運動部辦理115學年度大專棒球聯賽（UBL）即將開打，今天舉行開賽記者會。同時，自本學年起，將自UBL公開男生組一級各參賽球隊中遴選優秀選手，組成大專培訓隊參加亞洲...…",
-    "cn_title": "中職》大專也能有好手輩出！陳冠宇認為提升能力有關鍵",
-    "cn_classes": "學生事務與生活",
-    "cn_tags": "大專, 國立成功大學",
     "source": "自由時報"
   }
 }
