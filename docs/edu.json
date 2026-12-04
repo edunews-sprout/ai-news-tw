@@ -1,4 +1,34 @@
 {
+  "https://ec.ltn.com.tw/article/breakingnews/5662769": {
+    "title": "因應台積電海外布局 台德擴大高科技人才合作",
+    "link": "https://ec.ltn.com.tw/article/breakingnews/5662769",
+    "published": "2026-12-04 11:49",
+    "images": [],
+    "summary": "為因應臺商擴大赴德投資所帶動的高科技與半導體人才需求，經濟部已於12月3日於德國德勒斯登工業大學（Technische Universität Dresden）與該校簽署...…",
+    "tags": "大學",
+    "classes": "國際交流與合作",
+    "is_target": "True",
+    "cn_summary": "為因應臺商擴大赴德投資所帶動的高科技與半導體人才需求，經濟部已於12月3日於德國德勒斯登工業大學（Technische Universität Dresden）與該校簽署...…",
+    "cn_title": "因應台積電海外布局 台德擴大高科技人才合作",
+    "cn_classes": "國際交流與合作",
+    "cn_tags": "大學",
+    "source": "自由時報"
+  },
+  "https://udn.com/news/story/6929/9919874": {
+    "title": "赴美觀摩FRC競賽 北科大盼設立機器人社團",
+    "link": "https://udn.com/news/story/6929/9919874",
+    "published": "2026-12-04 11:46",
+    "images": [],
+    "summary": "國立台北科技大學智慧自動化工程科師生赴美參訪當地機器人競賽團隊、創客教育場域及科學教育機構，並觀摩FRC（FIRST Robotics Competition）交流賽事「Battle o' Baltimore」巴爾的摩之戰，期盼於校內成立FRC社團，為培育學生參與國際競賽奠定基礎。",
+    "tags": "科技大學, 國立臺北科技大學",
+    "classes": "學生事務與生活",
+    "is_target": "True",
+    "cn_summary": "國立台北科技大學智慧自動化工程科師生赴美參訪當地機器人競賽團隊、創客教育場域及科學教育機構，並觀摩FRC（FIRST Robotics Competition）交流賽事「Battle o' Baltimore」巴爾的摩之戰，期盼於校內成立FRC社團，為培育學生參與國際競賽奠定基礎。",
+    "cn_title": "赴美觀摩FRC競賽 北科大盼設立機器人社團",
+    "cn_classes": "學生事務與生活",
+    "cn_tags": "科技大學, 國立臺北科技大學",
+    "source": "聯合報"
+  },
   "https://udn.com/news/story/6928/9919392": {
     "title": "中華大學日籍生全英應戰 AI貿易全國賽奪佳作",
     "link": "https://udn.com/news/story/6928/9919392",
@@ -3568,35 +3598,5 @@
     "cn_classes": "學生事務與生活",
     "cn_tags": "大專, 國立成功大學",
     "source": "自由時報"
-  },
-  "https://sports.ltn.com.tw/news/breakingnews/5642688": {
-    "title": "大專棒球聯賽》16年前封神一役成旅日契機 陳冠宇親吐當年震撼回憶",
-    "link": "https://sports.ltn.com.tw/news/breakingnews/5642688",
-    "published": "2026-11-16 16:52",
-    "images": [],
-    "summary": "運動部辦理115學年度大專棒球聯賽（UBL）即將開打，今天舉行開賽記者會，邀請樂天桃猿球星陳冠宇出席記者會，為學弟勉勵。 陳冠宇效力國立體育大學期間，曾於2010年大...…",
-    "tags": "國立體育大學, 大專",
-    "classes": "學生事務與生活",
-    "is_target": "True",
-    "cn_summary": "運動部辦理115學年度大專棒球聯賽（UBL）即將開打，今天舉行開賽記者會，邀請樂天桃猿球星陳冠宇出席記者會，為學弟勉勵。 陳冠宇效力國立體育大學期間，曾於2010年大...…",
-    "cn_title": "大專棒球聯賽》16年前封神一役成旅日契機 陳冠宇親吐當年震撼回憶",
-    "cn_classes": "學生事務與生活",
-    "cn_tags": "國立體育大學, 大專",
-    "source": "自由時報"
-  },
-  "https://www.cna.com.tw/news/ahel/202611160177.aspx": {
-    "title": "元智大學萬里薪傳計畫　攜手烏克蘭學子網路跨國學習",
-    "link": "https://www.cna.com.tw/news/ahel/202611160177.aspx",
-    "published": "2026-11-16 16:40",
-    "images": [],
-    "summary": "（中央社記者吳睿騏桃園16日電）元智大學USR「寰宇文化領航」計畫拓展全球教育網絡，這次攜手烏克蘭利維夫國立理工大學推出「寰宇萬里薪傳」子計畫，以線上華語課程及跨國學伴交流助青年學習華語認識台灣文化。",
-    "tags": "元智大學, 文化",
-    "classes": "在地連結與社會責任（USR）",
-    "is_target": "True",
-    "cn_summary": "（中央社記者吳睿騏桃園16日電）元智大學USR「寰宇文化領航」計畫拓展全球教育網絡，這次攜手烏克蘭利維夫國立理工大學推出「寰宇萬里薪傳」子計畫，以線上華語課程及跨國學伴交流助青年學習華語認識台灣文化。",
-    "cn_title": "元智大學萬里薪傳計畫　攜手烏克蘭學子網路跨國學習",
-    "cn_classes": "在地連結與社會責任（USR）",
-    "cn_tags": "元智大學, 文化",
-    "source": "中央社"
   }
 }
