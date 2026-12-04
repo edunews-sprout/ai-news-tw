@@ -1,4 +1,34 @@
 {
+  "https://news.ltn.com.tw/news/life/breakingnews/5663144": {
+    "title": "從馬太鞍災後「鏟聲」到基隆嶼蠟筆 台灣學生設計奪國際金獎",
+    "link": "https://news.ltn.com.tw/news/life/breakingnews/5663144",
+    "published": "2026-12-04 16:46",
+    "images": [],
+    "summary": "花蓮光復馬太鞍溪堰塞湖災後，人們彼此支持的過程，成了銘傳大學學生作品「鏟聲」的主題；國立台中科技大學學生則用15款微型蠟筆和拓印卡，帶讀者認識基隆嶼生態。2件作品今年都獲紐約藝...…",
+    "tags": "科技大學, 銘傳大學",
+    "classes": "學生事務與生活",
+    "is_target": "True",
+    "cn_summary": "花蓮光復馬太鞍溪堰塞湖災後，人們彼此支持的過程，成了銘傳大學學生作品「鏟聲」的主題；國立台中科技大學學生則用15款微型蠟筆和拓印卡，帶讀者認識基隆嶼生態。2件作品今年都獲紐約藝...…",
+    "cn_title": "從馬太鞍災後「鏟聲」到基隆嶼蠟筆 台灣學生設計奪國際金獎",
+    "cn_classes": "學生事務與生活",
+    "cn_tags": "科技大學, 銘傳大學",
+    "source": "自由時報"
+  },
+  "https://www.cna.com.tw/news/ahel/202612040189.aspx": {
+    "title": "日本高專年逾千人來台交流　半導體、AI成合作重點",
+    "link": "https://www.cna.com.tw/news/ahel/202612040189.aspx",
+    "published": "2026-12-04 16:32",
+    "images": [],
+    "summary": "（中央社記者陳至中台北4日電）教育部今天表示，日本的高等專門學校（高專）去年派遣4737人到海外研修或實習，約1/4來到台灣。台日兩國技職近年都加強AI、半導體人才培育，夥伴關係相當堅實。",
+    "tags": "技職",
+    "classes": "國際交流與合作",
+    "is_target": "True",
+    "cn_summary": "（中央社記者陳至中台北4日電）教育部今天表示，日本的高等專門學校（高專）去年派遣4737人到海外研修或實習，約1/4來到台灣。台日兩國技職近年都加強AI、半導體人才培育，夥伴關係相當堅實。",
+    "cn_title": "日本高專年逾千人來台交流　半導體、AI成合作重點",
+    "cn_classes": "國際交流與合作",
+    "cn_tags": "技職",
+    "source": "中央社"
+  },
   "https://news.ltn.com.tw/news/life/breakingnews/5663125": {
     "title": "境外學位生第6大來源國  教育部擴大與菲律賓合作布局",
     "link": "https://news.ltn.com.tw/news/life/breakingnews/5663125",
@@ -13,6 +43,21 @@
     "cn_classes": "國際交流與合作",
     "cn_tags": "大學, 學位",
     "source": "自由時報"
+  },
+  "https://www.cna.com.tw/news/afe/202612040146.aspx": {
+    "title": "龔明鑫籲產官學合作　目標2040年培育50萬名AI人才",
+    "link": "https://www.cna.com.tw/news/afe/202612040146.aspx",
+    "published": "2026-12-04 15:00",
+    "images": [],
+    "summary": "（中央社記者曾筠庭台北4日電）經濟部長龔明鑫今天表示，AI浪潮帶動台灣經濟成長，政府將持續推動AI在百工百業的應用，目標在2028年將AI滲透率提高至50%，並於2040年培育出50萬名AI專業人才，盼透過與大學、訓練機構共同合作，協助中小微企業及傳統產業導入AI，讓更多產業共享AI發展成果。",
+    "tags": "大學",
+    "classes": "政策與法規",
+    "is_target": "True",
+    "cn_summary": "（中央社記者曾筠庭台北4日電）經濟部長龔明鑫今天表示，AI浪潮帶動台灣經濟成長，政府將持續推動AI在百工百業的應用，目標在2028年將AI滲透率提高至50%，並於2040年培育出50萬名AI專業人才，盼透過與大學、訓練機構共同合作，協助中小微企業及傳統產業導入AI，讓更多產業共享AI發展成果。",
+    "cn_title": "龔明鑫籲產官學合作　目標2040年培育50萬名AI人才",
+    "cn_classes": "政策與法規",
+    "cn_tags": "大學",
+    "source": "中央社"
   },
   "https://news.google.com/rss/articles/CBMiZkFVX3lxTE55eV9TcC1VeGZqaUNUS3premtDRjFvUDZHS3RKbnVNb2FjNGRVa2NTRG9NZDQzZlMwd2x5UlFaOUkyZ0d4S2lnd0N5MkNpMzlfMXRIOXBhTVZlbkRjem9KbGpSYmw1QQ?oc=5": {
     "title": "從智慧醫療到智慧農業！長庚大學三系畢展展現AI創新實力- 新消息- Campus - 中時新聞網",
@@ -3553,50 +3598,5 @@
     "cn_classes": "學生事務與生活",
     "cn_tags": "國立大學, 產學合作, 學位, 國立臺灣大學",
     "source": "聯合報"
-  },
-  "https://sports.ltn.com.tw/news/breakingnews/5642954": {
-    "title": "逾200名越南移工中正大學熱血開踢「義安盃」足球賽11/22總決賽",
-    "link": "https://sports.ltn.com.tw/news/breakingnews/5642954",
-    "published": "2026-11-16 21:00",
-    "images": [],
-    "summary": "來自越南義安省的移工舉辦「義安盃同鄉移工足球聯誼賽」已9年，今年因原定台中的場地無法使用，需尋找新場地。長期關心移工權益的越在嘉文化棧棧長阮金紅及國立中正大學USR...…",
-    "tags": "國立中正大學, 文化",
-    "classes": "在地連結與社會責任（USR）",
-    "is_target": "True",
-    "cn_summary": "來自越南義安省的移工舉辦「義安盃同鄉移工足球聯誼賽」已9年，今年因原定台中的場地無法使用，需尋找新場地。長期關心移工權益的越在嘉文化棧棧長阮金紅及國立中正大學USR...…",
-    "cn_title": "逾200名越南移工中正大學熱血開踢「義安盃」足球賽11/22總決賽",
-    "cn_classes": "在地連結與社會責任（USR）",
-    "cn_tags": "國立中正大學, 文化",
-    "source": "自由時報"
-  },
-  "https://udn.com/news/story/6928/9882470": {
-    "title": "元智大學萬里薪傳計畫 為烏克蘭點燃戰地教育希望",
-    "link": "https://udn.com/news/story/6928/9882470",
-    "published": "2026-11-16 20:13",
-    "images": [],
-    "summary": "元智大學「寰宇文化領航（USR）」計畫拓展全球教育網絡，推出寰宇萬里薪傳子計畫，與烏克蘭歷史悠久的利維夫國立理工大學（LPNU）合作，為烏克蘭青年學子打造堅實的華語學習支持系統，展現台灣教育軟實力。",
-    "tags": "元智大學, 文化",
-    "classes": "在地連結與社會責任（USR）",
-    "is_target": "True",
-    "cn_summary": "元智大學「寰宇文化領航（USR）」計畫拓展全球教育網絡，推出寰宇萬里薪傳子計畫，與烏克蘭歷史悠久的利維夫國立理工大學（LPNU）合作，為烏克蘭青年學子打造堅實的華語學習支持系統，展現台灣教育軟實力。",
-    "cn_title": "元智大學萬里薪傳計畫 為烏克蘭點燃戰地教育希望",
-    "cn_classes": "在地連結與社會責任（USR）",
-    "cn_tags": "元智大學, 文化",
-    "source": "聯合報"
-  },
-  "https://news.ltn.com.tw/news/life/breakingnews/5642855": {
-    "title": "暨大、修平合併台中校區揭牌 將設半導體、人工智慧五大學系",
-    "link": "https://news.ltn.com.tw/news/life/breakingnews/5642855",
-    "published": "2026-11-16 20:02",
-    "images": [],
-    "summary": "台中市私立修平科技大學與國立暨南國際大學今年8月1日完成整併程序，轉型為「國立暨南國際大學台中校區」，今天舉辦台中校區的揭牌儀式，教育部長鄭英耀、修平科大董事長林倉民和暨南大學...…",
-    "tags": "國立暨南國際大學, 修平科技大學, 修平科大",
-    "classes": "校務治理與管理",
-    "is_target": "True",
-    "cn_summary": "台中市私立修平科技大學與國立暨南國際大學今年8月1日完成整併程序，轉型為「國立暨南國際大學台中校區」，今天舉辦台中校區的揭牌儀式，教育部長鄭英耀、修平科大董事長林倉民和暨南大學...…",
-    "cn_title": "暨大、修平合併台中校區揭牌 將設半導體、人工智慧五大學系",
-    "cn_classes": "校務治理與管理",
-    "cn_tags": "國立暨南國際大學, 修平科技大學, 修平科大",
-    "source": "自由時報"
   }
 }
