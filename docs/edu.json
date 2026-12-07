@@ -1,4 +1,19 @@
 {
+  "https://news.ltn.com.tw/news/life/breakingnews/5665587": {
+    "title": "越南青年棄醫從教 獲墨爾本大學博士班獎學金",
+    "link": "https://news.ltn.com.tw/news/life/breakingnews/5665587",
+    "published": "2026-12-07 16:28",
+    "images": [],
+    "summary": "醫學能治癒病痛，教育卻有機會改變社會！大葉大學28歲越南籍校友陳文達，擁有越南及澳洲醫學雙聯學位，卻認為教育更能改善社會問題，毅然棄醫來台攻讀英語與兒童教育，近日接獲澳洲墨爾本...…",
+    "tags": "大葉大學, 博士班, 學位",
+    "classes": "學生事務與生活",
+    "is_target": "True",
+    "cn_summary": "醫學能治癒病痛，教育卻有機會改變社會！大葉大學28歲越南籍校友陳文達，擁有越南及澳洲醫學雙聯學位，卻認為教育更能改善社會問題，毅然棄醫來台攻讀英語與兒童教育，近日接獲澳洲墨爾本...…",
+    "cn_title": "越南青年棄醫從教 獲墨爾本大學博士班獎學金",
+    "cn_classes": "學生事務與生活",
+    "cn_tags": "大葉大學, 博士班, 學位",
+    "source": "自由時報"
+  },
   "https://sports.ltn.com.tw/news/breakingnews/5665495": {
     "title": "UBA》末節只讓中信學院拿3分！上季亞軍國體大收下4連勝",
     "link": "https://sports.ltn.com.tw/news/breakingnews/5665495",
@@ -3583,20 +3598,5 @@
     "cn_classes": "產學合作",
     "cn_tags": "科技大學, 國立虎尾科技大學",
     "source": "自由時報"
-  },
-  "https://www.cna.com.tw/news/afe/202611180208.aspx": {
-    "title": "華碩捐贈66套地端AI軟體　助東海大學打造實作基地",
-    "link": "https://www.cna.com.tw/news/afe/202611180208.aspx",
-    "published": "2026-11-18 15:57",
-    "images": [],
-    "summary": "（中央社記者吳家豪台北18日電）電腦品牌廠華碩深化教育布局，今天宣布捐贈66套地端人工智慧（AI）軟體Armor EdgeAI給東海大學，導入以ROG GM700電競桌機建置的人工智慧個人電腦（AI PC）教室，協助打造地端AI實作基地。",
-    "tags": "東海大學",
-    "classes": "產學合作",
-    "is_target": "True",
-    "cn_summary": "（中央社記者吳家豪台北18日電）電腦品牌廠華碩深化教育布局，今天宣布捐贈66套地端人工智慧（AI）軟體Armor EdgeAI給東海大學，導入以ROG GM700電競桌機建置的人工智慧個人電腦（AI PC）教室，協助打造地端AI實作基地。",
-    "cn_title": "華碩捐贈66套地端AI軟體　助東海大學打造實作基地",
-    "cn_classes": "產學合作",
-    "cn_tags": "東海大學",
-    "source": "中央社"
   }
 }
