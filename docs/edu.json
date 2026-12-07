@@ -1,4 +1,19 @@
 {
+  "https://sports.ltn.com.tw/news/breakingnews/5665694": {
+    "title": "UBA》柯中凱生涯新高8記三分球拿24分 義守大學轟垮台鋼科大",
+    "link": "https://sports.ltn.com.tw/news/breakingnews/5665694",
+    "published": "2026-12-07 17:05",
+    "images": [],
+    "summary": "義守大學今在大專籃球聯賽公開男一級預賽第二階段下起三分雨，團隊轟20顆三分球，替補上陣的柯中凱飆進8顆三分球拿下24分，以105：75輕取台鋼科大，收下預賽第2勝。 ...…",
+    "tags": "義守大學, 台鋼科大, 大專",
+    "classes": "學生事務與生活",
+    "is_target": "True",
+    "cn_summary": "義守大學今在大專籃球聯賽公開男一級預賽第二階段下起三分雨，團隊轟20顆三分球，替補上陣的柯中凱飆進8顆三分球拿下24分，以105：75輕取台鋼科大，收下預賽第2勝。 ...…",
+    "cn_title": "UBA》柯中凱生涯新高8記三分球拿24分 義守大學轟垮台鋼科大",
+    "cn_classes": "學生事務與生活",
+    "cn_tags": "義守大學, 台鋼科大, 大專",
+    "source": "自由時報"
+  },
   "https://news.ltn.com.tw/news/life/breakingnews/5665587": {
     "title": "越南青年棄醫從教 獲墨爾本大學博士班獎學金",
     "link": "https://news.ltn.com.tw/news/life/breakingnews/5665587",
@@ -3583,20 +3598,5 @@
     "cn_classes": "政策與法規",
     "cn_tags": "大學",
     "source": "中央社"
-  },
-  "https://news.ltn.com.tw/news/def/breakingnews/5645219": {
-    "title": "虎科大與陸軍結盟  無人機快速製造、野戰維修技術將成合作重點",
-    "link": "https://news.ltn.com.tw/news/def/breakingnews/5645219",
-    "published": "2026-11-18 16:27",
-    "images": [],
-    "summary": "虎尾科技大學今（18）日與陸軍無人系統訓練指揮部簽署合作備忘錄（MOU），未來雙方將在無人機與無人系統關鍵技術研發、強化製造與維修支援、跨域人才培育與教育訓練等3大面向合...…",
-    "tags": "科技大學, 國立虎尾科技大學",
-    "classes": "產學合作",
-    "is_target": "True",
-    "cn_summary": "虎尾科技大學今（18）日與陸軍無人系統訓練指揮部簽署合作備忘錄（MOU），未來雙方將在無人機與無人系統關鍵技術研發、強化製造與維修支援、跨域人才培育與教育訓練等3大面向合...…",
-    "cn_title": "虎科大與陸軍結盟  無人機快速製造、野戰維修技術將成合作重點",
-    "cn_classes": "產學合作",
-    "cn_tags": "科技大學, 國立虎尾科技大學",
-    "source": "自由時報"
   }
 }
