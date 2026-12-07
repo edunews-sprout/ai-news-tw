@@ -1,4 +1,19 @@
 {
+  "https://news.ltn.com.tw/news/life/breakingnews/5665316": {
+    "title": "AI衝擊就業及所得分配 中研院攜手成大展開實證調查",
+    "link": "https://news.ltn.com.tw/news/life/breakingnews/5665316",
+    "published": "2026-12-07 12:08",
+    "images": [],
+    "summary": "人工智慧（AI）快速發展，是否加劇貧富差距及衝擊就業市場？甫獲美國安全基金會頒發人工智慧倫理獎的中研院院長陳建仁，今（7）日在立法院答詢時透露，中研院經濟研究所已與國立成功大學...…",
+    "tags": "國立成功大學, 研究所",
+    "classes": "產學合作",
+    "is_target": "True",
+    "cn_summary": "人工智慧（AI）快速發展，是否加劇貧富差距及衝擊就業市場？甫獲美國安全基金會頒發人工智慧倫理獎的中研院院長陳建仁，今（7）日在立法院答詢時透露，中研院經濟研究所已與國立成功大學...…",
+    "cn_title": "AI衝擊就業及所得分配 中研院攜手成大展開實證調查",
+    "cn_classes": "產學合作",
+    "cn_tags": "國立成功大學, 研究所",
+    "source": "自由時報"
+  },
   "https://udn.com/news/story/6929/9924560": {
     "title": "弘光科大舉辦首屆「弘藝新創獎」 培育新世代設計與跨域人才",
     "link": "https://udn.com/news/story/6929/9924560",
@@ -3583,20 +3598,5 @@
     "cn_classes": "政策與法規",
     "cn_tags": "",
     "source": "聯合報"
-  },
-  "https://news.ltn.com.tw/news/Tainan/paper/1778923": {
-    "title": "台南技職大聯盟 串聯AMD深化產學合作",
-    "link": "https://news.ltn.com.tw/news/Tainan/paper/1778923",
-    "published": "2026-11-18 05:30",
-    "images": [],
-    "summary": "〔記者王姝琇／台南報導〕台南市府昨舉辦「台南技職大聯盟」啟動記者會，市長黃偉哲與國科會產學及園區業務處、大南方新矽谷推動辦公室及產學界代表共同宣示，串聯AMD（Advanced Micro Devices, Inc.）、國科會、學研機構及高中職，深化產學合作及技職人才培育。 台南技職大聯盟將結合A…",
-    "tags": "產學合作, 技職, 學界",
-    "classes": "產學合作",
-    "is_target": "True",
-    "cn_summary": "〔記者王姝琇／台南報導〕台南市府昨舉辦「台南技職大聯盟」啟動記者會，市長黃偉哲與國科會產學及園區業務處、大南方新矽谷推動辦公室及產學界代表共同宣示，串聯AMD（Advanced Micro Devices, Inc.）、國科會、學研機構及高中職，深化產學合作及技職人才培育。 台南技職大聯盟將結合A…",
-    "cn_title": "台南技職大聯盟 串聯AMD深化產學合作",
-    "cn_classes": "產學合作",
-    "cn_tags": "產學合作, 技職, 學界",
-    "source": "自由時報"
   }
 }
