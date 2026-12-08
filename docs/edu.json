@@ -1,4 +1,19 @@
 {
+  "https://news.ltn.com.tw/news/life/breakingnews/5666035": {
+    "title": "大專青年公益音樂會 近1600人響應助脊髓傷友",
+    "link": "https://news.ltn.com.tw/news/life/breakingnews/5666035",
+    "published": "2026-12-08 08:18",
+    "images": [],
+    "summary": "「今晚的掌聲，將會成為傷友明天出發的力量。」歲末送暖，中區大專院校福智青年社攜手東海大學福智青年社，日前舉辦「2026美麗花季福青讚頌公益音樂會」，民眾以捐款方式換取入場券，吸...…",
+    "tags": "東海大學, 大專",
+    "classes": "學生事務與生活",
+    "is_target": "True",
+    "cn_summary": "「今晚的掌聲，將會成為傷友明天出發的力量。」歲末送暖，中區大專院校福智青年社攜手東海大學福智青年社，日前舉辦「2026美麗花季福青讚頌公益音樂會」，民眾以捐款方式換取入場券，吸...…",
+    "cn_title": "大專青年公益音樂會 近1600人響應助脊髓傷友",
+    "cn_classes": "學生事務與生活",
+    "cn_tags": "東海大學, 大專",
+    "source": "自由時報"
+  },
   "https://sports.ltn.com.tw/news/paper/1781467": {
     "title": "UBA》以撒．比漾文武雙修 大四復出助攻北市大",
     "link": "https://sports.ltn.com.tw/news/paper/1781467",
@@ -3583,20 +3598,5 @@
     "cn_classes": "國際交流與合作",
     "cn_tags": "國立金門大學",
     "source": "聯合報"
-  },
-  "https://news.ltn.com.tw/news/life/breakingnews/5646396": {
-    "title": "清大擬辦校長高為元海外覓職全校問卷 教授質疑題目負面誘導",
-    "link": "https://news.ltn.com.tw/news/life/breakingnews/5646396",
-    "published": "2026-11-19 15:31",
-    "images": [],
-    "summary": "清華大學校務會議通過將針對校長高為元參與海外大學遴選一事，向全校教職員工生進行意見調查。有兼任清大校務會議代表的資深教授在問卷啟動前提出質疑，認為該案審議程序前後認定標準不一，...…",
-    "tags": "國立清華大學, 教授",
-    "classes": "校務治理與管理",
-    "is_target": "True",
-    "cn_summary": "清華大學校務會議通過將針對校長高為元參與海外大學遴選一事，向全校教職員工生進行意見調查。有兼任清大校務會議代表的資深教授在問卷啟動前提出質疑，認為該案審議程序前後認定標準不一，...…",
-    "cn_title": "清大擬辦校長高為元海外覓職全校問卷 教授質疑題目負面誘導",
-    "cn_classes": "校務治理與管理",
-    "cn_tags": "國立清華大學, 教授",
-    "source": "自由時報"
   }
 }
