@@ -1,4 +1,19 @@
 {
+  "https://news.ltn.com.tw/news/society/breakingnews/5666809": {
+    "title": "2計畫太像！台大醫教授被控違反學術倫理 興訟抗罰勝訴",
+    "link": "https://news.ltn.com.tw/news/society/breakingnews/5666809",
+    "published": "2026-12-08 17:37",
+    "images": [],
+    "summary": "國立台灣大學查出，陳姓醫學系教授參與的2件研究計畫申請書內容雷同卻未註明出處，違反學術倫理禁止申請研究計畫1年；陳不服，提起行政訴訟，台北高等行政法院審理發現，台大未查明哪份計...…",
+    "tags": "國立臺灣大學, 學術, 教授",
+    "classes": "校園受社會關注事件",
+    "is_target": "True",
+    "cn_summary": "國立台灣大學查出，陳姓醫學系教授參與的2件研究計畫申請書內容雷同卻未註明出處，違反學術倫理禁止申請研究計畫1年；陳不服，提起行政訴訟，台北高等行政法院審理發現，台大未查明哪份計...…",
+    "cn_title": "2計畫太像！台大醫教授被控違反學術倫理 興訟抗罰勝訴",
+    "cn_classes": "校園受社會關注事件",
+    "cn_tags": "國立臺灣大學, 學術, 教授",
+    "source": "自由時報"
+  },
   "https://udn.com/news/story/6904/9927719": {
     "title": "中原大學攜手凱衛資訊／力宇教育舉辦首屆智慧運算與量子資訊競賽 培育新世代人才迎戰未來科技",
     "link": "https://udn.com/news/story/6904/9927719",
@@ -13,6 +28,21 @@
     "cn_classes": "產學合作",
     "cn_tags": "中原大學, 學界",
     "source": "聯合報"
+  },
+  "https://www.cna.com.tw/news/ahel/202612080196.aspx": {
+    "title": "北科大國際人才就博會　半導體業釋逾600職缺",
+    "link": "https://www.cna.com.tw/news/ahel/202612080196.aspx",
+    "published": "2026-12-08 16:22",
+    "images": [],
+    "summary": "（中央社記者陳至中台北8日電）台北科技大學近期為國際學生舉辦半導體專場博覽會，共有17家企業釋出超過600個職缺。國際學生的多語能力和國際視野，成為半導體產業拓展全球市場的搶手人才。",
+    "tags": "科技大學, 國立臺北科技大學",
+    "classes": "學生事務與生活",
+    "is_target": "True",
+    "cn_summary": "（中央社記者陳至中台北8日電）台北科技大學近期為國際學生舉辦半導體專場博覽會，共有17家企業釋出超過600個職缺。國際學生的多語能力和國際視野，成為半導體產業拓展全球市場的搶手人才。",
+    "cn_title": "北科大國際人才就博會　半導體業釋逾600職缺",
+    "cn_classes": "學生事務與生活",
+    "cn_tags": "科技大學, 國立臺北科技大學",
+    "source": "中央社"
   },
   "https://news.google.com/rss/articles/CBMiTkFVX3lxTE04LWFfM2xHXzlIY0pYTlZrbE5kNzRkX1Jxc2htOXdhSkMtd002MG11UktUT2pURF9SWFFpZHg3SFhkdGs2RlRyRDFjV0lVZw?oc=5": {
     "title": "2026台灣AI影響力獎「社會影響力獎」｜台灣科技大學：AIS3 AI原生資安人才培育 - 天下雜誌",
@@ -3567,36 +3597,6 @@
     "cn_title": "AI時代如何找回自主性？ 26所大學從生命教育求解答",
     "cn_classes": "教學與課程",
     "cn_tags": "大學生",
-    "source": "自由時報"
-  },
-  "https://news.ltn.com.tw/news/life/breakingnews/5648672": {
-    "title": "台英合作培育半導體人才  吸引英國學生赴台研究",
-    "link": "https://news.ltn.com.tw/news/life/breakingnews/5648672",
-    "published": "2026-11-21 14:59",
-    "images": [],
-    "summary": "我國持續深化與國際社會的科技及教育合作，透過半導體人才培育、人工智慧（AI）研究及獎學金計畫，擴大與英國的學術交流。駐英國代表處公使江雅綺近日受邀至倫敦大學瑪麗皇后學院演講，介...…",
-    "tags": "大學, 學術",
-    "classes": "國際交流與合作",
-    "is_target": "True",
-    "cn_summary": "我國持續深化與國際社會的科技及教育合作，透過半導體人才培育、人工智慧（AI）研究及獎學金計畫，擴大與英國的學術交流。駐英國代表處公使江雅綺近日受邀至倫敦大學瑪麗皇后學院演講，介...…",
-    "cn_title": "台英合作培育半導體人才  吸引英國學生赴台研究",
-    "cn_classes": "國際交流與合作",
-    "cn_tags": "大學, 學術",
-    "source": "自由時報"
-  },
-  "https://news.ltn.com.tw/news/life/breakingnews/5647795": {
-    "title": "多樣元素融入品德教育 教育部表揚30所特色學校",
-    "link": "https://news.ltn.com.tw/news/life/breakingnews/5647795",
-    "published": "2026-11-20 17:03",
-    "images": [],
-    "summary": "為鼓勵品德教育推動具特色的學校，教育部今表揚包括桃園市大園國小、雲林縣宜梧國中、新北市金陵女中，以及台北醫學大學在內的30所品德教育特色學校，獲獎學校透過在地人文、社會情緒學習...…",
-    "tags": "大學, 北醫",
-    "classes": "學生事務與生活",
-    "is_target": "True",
-    "cn_summary": "為鼓勵品德教育推動具特色的學校，教育部今表揚包括桃園市大園國小、雲林縣宜梧國中、新北市金陵女中，以及台北醫學大學在內的30所品德教育特色學校，獲獎學校透過在地人文、社會情緒學習...…",
-    "cn_title": "多樣元素融入品德教育 教育部表揚30所特色學校",
-    "cn_classes": "學生事務與生活",
-    "cn_tags": "大學, 北醫",
     "source": "自由時報"
   }
 }
