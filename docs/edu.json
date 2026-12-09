@@ -1,4 +1,19 @@
 {
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9tUjdMTm5xNkxzY0hIdzJfSTRCMC1aYlVSU1FBaGt1QVptSHcwVkJRT2ljZVd0VkJZM3BRR1RORklxY05iRGx3LXg4LXZRVm5EaHgxVll3QzJ5VmxER1dlaENQYXVaZw?oc=5": {
+    "title": "獲新南向學海築夢補助靜宜大學送國企系學生赴越、泰實習- 新消息- Campus - 中時新聞網",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9tUjdMTm5xNkxzY0hIdzJfSTRCMC1aYlVSU1FBaGt1QVptSHcwVkJRT2ljZVd0VkJZM3BRR1RORklxY05iRGx3LXg4LXZRVm5EaHgxVll3QzJ5VmxER1dlaENQYXVaZw?oc=5",
+    "published": "2026-12-09 16:56",
+    "images": [],
+    "summary": "獲新南向學海築夢補助靜宜大學送國企系學生赴越、泰實習- 新消息- Campus&nbsp;&nbsp;中時新聞網",
+    "tags": "靜宜大學",
+    "classes": "國際交流與合作",
+    "is_target": "True",
+    "cn_summary": "獲新南向學海築夢補助靜宜大學送國企系學生赴越、泰實習- 新消息- Campus&nbsp;&nbsp;中時新聞網",
+    "cn_title": "獲新南向學海築夢補助靜宜大學送國企系學生赴越、泰實習- 新消息- Campus - 中時新聞網",
+    "cn_classes": "國際交流與合作",
+    "cn_tags": "靜宜大學",
+    "source": "中國時報"
+  },
   "https://news.ltn.com.tw/news/life/breakingnews/5667769": {
     "title": "AI百大熱門科系「前10名沒資工」 法律、心理科系包辦前5名",
     "link": "https://news.ltn.com.tw/news/life/breakingnews/5667769",
@@ -13,6 +28,21 @@
     "cn_classes": "學生事務與生活",
     "cn_tags": "大學",
     "source": "自由時報"
+  },
+  "https://www.cna.com.tw/news/aloc/202612090167.aspx": {
+    "title": "中山大學半導體學院進駐棧六庫　陳其邁：人才是產業關鍵",
+    "link": "https://www.cna.com.tw/news/aloc/202612090167.aspx",
+    "published": "2026-12-09 15:03",
+    "images": [],
+    "summary": "（中央社記者林巧璉高雄9日電）國立中山大學半導體學院規劃進駐高雄港棧六庫，投資新台幣4億元打造「亞灣AI晶片先進封測研發人培基地」。高雄市長陳其邁表示，未來產業競爭關鍵在人才培育。",
+    "tags": "國立中山大學",
+    "classes": "產學合作",
+    "is_target": "True",
+    "cn_summary": "（中央社記者林巧璉高雄9日電）國立中山大學半導體學院規劃進駐高雄港棧六庫，投資新台幣4億元打造「亞灣AI晶片先進封測研發人培基地」。高雄市長陳其邁表示，未來產業競爭關鍵在人才培育。",
+    "cn_title": "中山大學半導體學院進駐棧六庫　陳其邁：人才是產業關鍵",
+    "cn_classes": "產學合作",
+    "cn_tags": "國立中山大學",
+    "source": "中央社"
   },
   "https://news.ltn.com.tw/news/life/breakingnews/5667682": {
     "title": "台大跨校團隊研發「臺鵠」系統 AI查台灣史料快速又正確",
@@ -3568,35 +3598,5 @@
     "cn_classes": "學生事務與生活",
     "cn_tags": "國立清華大學, 北醫",
     "source": "自由時報"
-  },
-  "https://news.ltn.com.tw/news/life/paper/1779486": {
-    "title": "2026THE創新與影響力峰會 台、清、台科大分享創新實力、AI人才培育",
-    "link": "https://news.ltn.com.tw/news/life/paper/1779486",
-    "published": "2026-11-23 05:30",
-    "images": [],
-    "summary": "〔記者楊綿傑／台北報導〕英國泰晤士高等教育（THE）與韓國高麗大學近日舉辦二〇二六年創新與影響力峰會，我國台大、清大、台科大等校都參與，分享台灣創新實力、人才培育、永續領導等內容；台大也取得二〇二八年峰會主辦權，屆時將集結全球產官學、研領袖代表演講與座談，共同在國際高教盛會中交流。 台大取得202…",
-    "tags": "高等教育, 國立臺灣科技大學, 大學, 高教, 國立清華大學, 國立臺灣大學",
-    "classes": "國際交流與合作",
-    "is_target": "True",
-    "cn_summary": "〔記者楊綿傑／台北報導〕英國泰晤士高等教育（THE）與韓國高麗大學近日舉辦二〇二六年創新與影響力峰會，我國台大、清大、台科大等校都參與，分享台灣創新實力、人才培育、永續領導等內容；台大也取得二〇二八年峰會主辦權，屆時將集結全球產官學、研領袖代表演講與座談，共同在國際高教盛會中交流。 台大取得202…",
-    "cn_title": "2026THE創新與影響力峰會 台、清、台科大分享創新實力、AI人才培育",
-    "cn_classes": "國際交流與合作",
-    "cn_tags": "高等教育, 國立臺灣科技大學, 大學, 高教, 國立清華大學, 國立臺灣大學",
-    "source": "自由時報"
-  },
-  "https://www.cna.com.tw/news/ahel/202611220192.aspx": {
-    "title": "亞太天主教大學運動會輔大開幕　20校逾700選手競技",
-    "link": "https://www.cna.com.tw/news/ahel/202611220192.aspx",
-    "published": "2026-11-22 22:20",
-    "images": [],
-    "summary": "（中央社記者王鴻國新北22日電）天主教輔仁大學主辦的首屆「2026亞太天主教大學運動會」（APCUG 2026），今晚在輔大中美堂開幕。9個國家及地區的20所大專校院、逾700名選手組團參賽。",
-    "tags": "輔仁大學, 大專",
-    "classes": "學生事務與生活",
-    "is_target": "True",
-    "cn_summary": "（中央社記者王鴻國新北22日電）天主教輔仁大學主辦的首屆「2026亞太天主教大學運動會」（APCUG 2026），今晚在輔大中美堂開幕。9個國家及地區的20所大專校院、逾700名選手組團參賽。",
-    "cn_title": "亞太天主教大學運動會輔大開幕　20校逾700選手競技",
-    "cn_classes": "學生事務與生活",
-    "cn_tags": "輔仁大學, 大專",
-    "source": "中央社"
   }
 }
