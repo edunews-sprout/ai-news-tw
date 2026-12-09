@@ -1,4 +1,19 @@
 {
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9QZlJqbEF4VFRqTlBNX0tvMWVkcjZHR05YaUdlN0JvVkRyYlAzQnQ4b1I2TDB5ZzUzeWFuampkdUtwcmU5VTdwZy1hZGNQWlRwSUY2TmpYQVdoN1VMQlBDeG1ENGNMQQ?oc=5": {
+    "title": "深化教學共享與升學銜接開南大學與基隆女中簽署策略聯盟- 新消息- Campus - 中時新聞網",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9QZlJqbEF4VFRqTlBNX0tvMWVkcjZHR05YaUdlN0JvVkRyYlAzQnQ4b1I2TDB5ZzUzeWFuampkdUtwcmU5VTdwZy1hZGNQWlRwSUY2TmpYQVdoN1VMQlBDeG1ENGNMQQ?oc=5",
+    "published": "2026-12-09 17:21",
+    "images": [],
+    "summary": "深化教學共享與升學銜接開南大學與基隆女中簽署策略聯盟- 新消息- Campus&nbsp;&nbsp;中時新聞網",
+    "tags": "開南大學",
+    "classes": "在地連結與社會責任（USR）",
+    "is_target": "True",
+    "cn_summary": "深化教學共享與升學銜接開南大學與基隆女中簽署策略聯盟- 新消息- Campus&nbsp;&nbsp;中時新聞網",
+    "cn_title": "深化教學共享與升學銜接開南大學與基隆女中簽署策略聯盟- 新消息- Campus - 中時新聞網",
+    "cn_classes": "在地連結與社會責任（USR）",
+    "cn_tags": "開南大學",
+    "source": "中國時報"
+  },
   "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9tUjdMTm5xNkxzY0hIdzJfSTRCMC1aYlVSU1FBaGt1QVptSHcwVkJRT2ljZVd0VkJZM3BRR1RORklxY05iRGx3LXg4LXZRVm5EaHgxVll3QzJ5VmxER1dlaENQYXVaZw?oc=5": {
     "title": "獲新南向學海築夢補助靜宜大學送國企系學生赴越、泰實習- 新消息- Campus - 中時新聞網",
     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9tUjdMTm5xNkxzY0hIdzJfSTRCMC1aYlVSU1FBaGt1QVptSHcwVkJRT2ljZVd0VkJZM3BRR1RORklxY05iRGx3LXg4LXZRVm5EaHgxVll3QzJ5VmxER1dlaENQYXVaZw?oc=5",
@@ -3583,20 +3598,5 @@
     "cn_classes": "學術研究與創新",
     "cn_tags": "博士生, 大學, 國立臺灣師範大學",
     "source": "聯合報"
-  },
-  "https://news.ltn.com.tw/news/life/breakingnews/5650201": {
-    "title": "台師大打造AI職涯領航員 國中生10分鐘探索未來方向",
-    "link": "https://news.ltn.com.tw/news/life/breakingnews/5650201",
-    "published": "2026-11-23 10:32",
-    "images": [],
-    "summary": "國中生做完性向及興趣測驗，拿到一堆分數和圖表，卻不知道自己適合讀什麼科系、未來能做什麼工作？國立台灣師範大學研發「AI職涯領航員」，運用超過3萬名國中生的測驗資料，分析出72種...…",
-    "tags": "大學, 國立臺灣師範大學",
-    "classes": "學術研究與創新",
-    "is_target": "True",
-    "cn_summary": "國中生做完性向及興趣測驗，拿到一堆分數和圖表，卻不知道自己適合讀什麼科系、未來能做什麼工作？國立台灣師範大學研發「AI職涯領航員」，運用超過3萬名國中生的測驗資料，分析出72種...…",
-    "cn_title": "台師大打造AI職涯領航員 國中生10分鐘探索未來方向",
-    "cn_classes": "學術研究與創新",
-    "cn_tags": "大學, 國立臺灣師範大學",
-    "source": "自由時報"
   }
 }
