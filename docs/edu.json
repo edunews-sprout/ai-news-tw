@@ -1,4 +1,19 @@
 {
+  "https://udn.com/news/story/6928/9929398": {
+    "title": "封測大廠擴廠鬧人才荒 中山大學砸4億建置「亞灣先進封裝基地」育才",
+    "link": "https://udn.com/news/story/6928/9929398",
+    "published": "2026-12-09 12:51",
+    "images": [],
+    "summary": "AI晶片帶動先進封裝需求，封測大廠加速擴廠，卻面臨人才荒。高雄市府、港務公司與中山大學今天簽署合作意向書，投入4億元在高雄港棧六庫建置「亞灣AI晶片先進封測研發人才基地」，每年培育近200名研發人才，銜接企業用人需求。",
+    "tags": "國立中山大學",
+    "classes": "產學合作",
+    "is_target": "True",
+    "cn_summary": "AI晶片帶動先進封裝需求，封測大廠加速擴廠，卻面臨人才荒。高雄市府、港務公司與中山大學今天簽署合作意向書，投入4億元在高雄港棧六庫建置「亞灣AI晶片先進封測研發人才基地」，每年培育近200名研發人才，銜接企業用人需求。",
+    "cn_title": "封測大廠擴廠鬧人才荒 中山大學砸4億建置「亞灣先進封裝基地」育才",
+    "cn_classes": "產學合作",
+    "cn_tags": "國立中山大學",
+    "source": "聯合報"
+  },
   "https://news.ltn.com.tw/news/life/breakingnews/5667374": {
     "title": "擬真AI代言人能帶貨？中山大學研究結果掀熱議",
     "link": "https://news.ltn.com.tw/news/life/breakingnews/5667374",
@@ -13,6 +28,21 @@
     "cn_classes": "學術研究與創新",
     "cn_tags": "國立中山大學, 博士生, 教授",
     "source": "自由時報"
+  },
+  "https://udn.com/news/story/6928/9929130": {
+    "title": "佛光大學勇奪台灣永續大學獎6大獎全國居冠 校長趙涵㨗獲傑出人物",
+    "link": "https://udn.com/news/story/6928/9929130",
+    "published": "2026-12-09 11:26",
+    "images": [],
+    "summary": "財團法人台灣永續能源研究基金會日前頒發2026年「台灣永續大學獎」，佛光大學一舉囊括六項大獎，成為本屆獲獎項數最多的大學，校長趙涵㨗獲頒「永續傑出人物獎」，學校也榮獲「台灣永續績優大學」，展現深耕永續辦學、落實社會責任的亮眼成績。",
+    "tags": "佛光大學",
+    "classes": "校務治理與管理",
+    "is_target": "True",
+    "cn_summary": "財團法人台灣永續能源研究基金會日前頒發2026年「台灣永續大學獎」，佛光大學一舉囊括六項大獎，成為本屆獲獎項數最多的大學，校長趙涵㨗獲頒「永續傑出人物獎」，學校也榮獲「台灣永續績優大學」，展現深耕永續辦學、落實社會責任的亮眼成績。",
+    "cn_title": "佛光大學勇奪台灣永續大學獎6大獎全國居冠 校長趙涵㨗獲傑出人物",
+    "cn_classes": "校務治理與管理",
+    "cn_tags": "佛光大學",
+    "source": "聯合報"
   },
   "https://ec.ltn.com.tw/article/breakingnews/5667412": {
     "title": "全台首座AI晶片先進封測人培基地進駐高雄亞灣  陳其邁：人才是產業關鍵",
@@ -3568,35 +3598,5 @@
     "cn_classes": "學生事務與生活",
     "cn_tags": "輔仁大學, 學位",
     "source": "自由時報"
-  },
-  "https://udn.com/news/story/6925/9894539": {
-    "title": "捨台大選台師大 建中前1%學霸抱走50萬獎金 「不該吝於為理想找環境」",
-    "link": "https://udn.com/news/story/6925/9894539",
-    "published": "2026-11-22 14:27",
-    "images": [],
-    "summary": "建中在學成績前 1%的陳冠樺，學測拿到四科 60 級分，透過繁星推薦管道以第一志願錄取台師大國文學系。他憑此拿到「學士班新生入學成績優異獎學金」50萬元，18日由台師大校長宋曜廷親自頒發獎項。",
-    "tags": "學士, 學測, 繁星, 國立臺灣大學, 國立臺灣師範大學",
-    "classes": "學生事務與生活",
-    "is_target": "True",
-    "cn_summary": "建中在學成績前 1%的陳冠樺，學測拿到四科 60 級分，透過繁星推薦管道以第一志願錄取台師大國文學系。他憑此拿到「學士班新生入學成績優異獎學金」50萬元，18日由台師大校長宋曜廷親自頒發獎項。",
-    "cn_title": "捨台大選台師大 建中前1%學霸抱走50萬獎金 「不該吝於為理想找環境」",
-    "cn_classes": "學生事務與生活",
-    "cn_tags": "學士, 學測, 繁星, 國立臺灣大學, 國立臺灣師範大學",
-    "source": "聯合報"
-  },
-  "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaVN1bVdqSVdfaWUzQ0tPVHYyblJYcGMzZ2RkendBNU1tYng3T19hOTQzdklOdzV1M3FBSDhCUDUxOTBSLTJ3X2IyYW5sVmtiMnB5WmpndmlRQTB5eWQ2MDMtMWtvSEJCSlZLMGlZX19CRE1mTFhyLUVTNzhiVzdGbmJkelZnQzkwM0EzNDgxOXVMTk1fU1E?oc=5": {
-    "title": "國立大學爭設中醫系，恐加劇「流浪中醫師」問題？ - 遠見雜誌",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaVN1bVdqSVdfaWUzQ0tPVHYyblJYcGMzZ2RkendBNU1tYng3T19hOTQzdklOdzV1M3FBSDhCUDUxOTBSLTJ3X2IyYW5sVmtiMnB5WmpndmlRQTB5eWQ2MDMtMWtvSEJCSlZLMGlZX19CRE1mTFhyLUVTNzhiVzdGbmJkelZnQzkwM0EzNDgxOXVMTk1fU1E?oc=5",
-    "published": "2026-11-22 10:56",
-    "images": [],
-    "summary": "國立大學爭設中醫系，恐加劇「流浪中醫師」問題？&nbsp;&nbsp;遠見雜誌",
-    "tags": "國立大學",
-    "classes": "政策與法規",
-    "is_target": "True",
-    "cn_summary": "國立大學爭設中醫系，恐加劇「流浪中醫師」問題？&nbsp;&nbsp;遠見雜誌",
-    "cn_title": "國立大學爭設中醫系，恐加劇「流浪中醫師」問題？ - 遠見雜誌",
-    "cn_classes": "政策與法規",
-    "cn_tags": "國立大學",
-    "source": "遠見雜誌"
   }
 }
