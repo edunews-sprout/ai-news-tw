@@ -1,4 +1,19 @@
 {
+  "https://news.ltn.com.tw/news/life/breakingnews/5667374": {
+    "title": "擬真AI代言人能帶貨？中山大學研究結果掀熱議",
+    "link": "https://news.ltn.com.tw/news/life/breakingnews/5667374",
+    "published": "2026-12-09 11:40",
+    "images": [],
+    "summary": "AI崛起，越來越多企業採用「AI虛擬網紅」擔任品牌代言人，但中山大學資訊管理學系特聘教授邱兆民與外籍博士生何迪亞等人的研究發現，高擬真外貌搭配自然人聲，雖能強化消費者對AI代言...…",
+    "tags": "國立中山大學, 博士生, 教授",
+    "classes": "學術研究與創新",
+    "is_target": "True",
+    "cn_summary": "AI崛起，越來越多企業採用「AI虛擬網紅」擔任品牌代言人，但中山大學資訊管理學系特聘教授邱兆民與外籍博士生何迪亞等人的研究發現，高擬真外貌搭配自然人聲，雖能強化消費者對AI代言...…",
+    "cn_title": "擬真AI代言人能帶貨？中山大學研究結果掀熱議",
+    "cn_classes": "學術研究與創新",
+    "cn_tags": "國立中山大學, 博士生, 教授",
+    "source": "自由時報"
+  },
   "https://ec.ltn.com.tw/article/breakingnews/5667412": {
     "title": "全台首座AI晶片先進封測人培基地進駐高雄亞灣  陳其邁：人才是產業關鍵",
     "link": "https://ec.ltn.com.tw/article/breakingnews/5667412",
@@ -3583,20 +3598,5 @@
     "cn_classes": "政策與法規",
     "cn_tags": "國立大學",
     "source": "遠見雜誌"
-  },
-  "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB4V09TWTdsa1FjWUNPeHhHQjFDb3hYaFI4cmhlQjg3TjNadl9WYVU4LTdFTHhERUlwLTI1c2piUmlObEFpTnRGQ0pSc0l6QQ?oc=5": {
-    "title": "徐作聖觀點：半導體學程不能代替科技人才培育，高教改革須重建知識主體性 | 徐作聖 | 評論 - 風傳媒",
-    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB4V09TWTdsa1FjWUNPeHhHQjFDb3hYaFI4cmhlQjg3TjNadl9WYVU4LTdFTHhERUlwLTI1c2piUmlObEFpTnRGQ0pSc0l6QQ?oc=5",
-    "published": "2026-11-22 05:45",
-    "images": [],
-    "summary": "徐作聖觀點：半導體學程不能代替科技人才培育，高教改革須重建知識主體性 | 徐作聖 | 評論&nbsp;&nbsp;風傳媒",
-    "tags": "高教",
-    "classes": "政策與法規",
-    "is_target": "True",
-    "cn_summary": "徐作聖觀點：半導體學程不能代替科技人才培育，高教改革須重建知識主體性 | 徐作聖 | 評論&nbsp;&nbsp;風傳媒",
-    "cn_title": "徐作聖觀點：半導體學程不能代替科技人才培育，高教改革須重建知識主體性 | 徐作聖 | 評論 - 風傳媒",
-    "cn_classes": "政策與法規",
-    "cn_tags": "高教",
-    "source": "風傳媒"
   }
 }
