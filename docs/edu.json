@@ -1,4 +1,19 @@
 {
+  "https://news.ltn.com.tw/news/life/breakingnews/5667769": {
+    "title": "AI百大熱門科系「前10名沒資工」 法律、心理科系包辦前5名",
+    "link": "https://news.ltn.com.tw/news/life/breakingnews/5667769",
+    "published": "2026-12-09 15:22",
+    "images": [],
+    "summary": "想學AI只能走資工系？大學問網站分析446萬多筆瀏覽資料，將AI人才分為「做AI」、「用AI解決問題」、「監督與解釋AI」3種，並發布「2026 AI百大熱門科系排行榜」，其中...…",
+    "tags": "大學",
+    "classes": "學生事務與生活",
+    "is_target": "True",
+    "cn_summary": "想學AI只能走資工系？大學問網站分析446萬多筆瀏覽資料，將AI人才分為「做AI」、「用AI解決問題」、「監督與解釋AI」3種，並發布「2026 AI百大熱門科系排行榜」，其中...…",
+    "cn_title": "AI百大熱門科系「前10名沒資工」 法律、心理科系包辦前5名",
+    "cn_classes": "學生事務與生活",
+    "cn_tags": "大學",
+    "source": "自由時報"
+  },
   "https://news.ltn.com.tw/news/life/breakingnews/5667682": {
     "title": "台大跨校團隊研發「臺鵠」系統 AI查台灣史料快速又正確",
     "link": "https://news.ltn.com.tw/news/life/breakingnews/5667682",
@@ -3583,20 +3598,5 @@
     "cn_classes": "學生事務與生活",
     "cn_tags": "輔仁大學, 大專",
     "source": "中央社"
-  },
-  "https://sports.ltn.com.tw/news/breakingnews/5649929": {
-    "title": "體壇》教宗、副總統蕭美琴賀電祝福 亞太天主教大學運動會輔大隆重開幕",
-    "link": "https://sports.ltn.com.tw/news/breakingnews/5649929",
-    "published": "2026-11-22 21:53",
-    "images": [],
-    "summary": "首屆「2026亞太天主教大學運動會」今在輔仁大學中美堂正式開幕，來自9個國家及地區、20所大學約700名大專青年選手齊聚台灣，教宗良十四世致函勉勵，副總統蕭美琴也發...…",
-    "tags": "輔仁大學, 大專",
-    "classes": "學生事務與生活",
-    "is_target": "True",
-    "cn_summary": "首屆「2026亞太天主教大學運動會」今在輔仁大學中美堂正式開幕，來自9個國家及地區、20所大學約700名大專青年選手齊聚台灣，教宗良十四世致函勉勵，副總統蕭美琴也發...…",
-    "cn_title": "體壇》教宗、副總統蕭美琴賀電祝福 亞太天主教大學運動會輔大隆重開幕",
-    "cn_classes": "學生事務與生活",
-    "cn_tags": "輔仁大學, 大專",
-    "source": "自由時報"
   }
 }
