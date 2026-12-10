@@ -1,4 +1,19 @@
 {
+  "https://www.cna.com.tw/news/ahel/202612100201.aspx": {
+    "title": "第三人生大學變30+大學　立委憂排擠樂齡資源",
+    "link": "https://www.cna.com.tw/news/ahel/202612100201.aspx",
+    "published": "2026-12-10 15:59",
+    "images": [],
+    "summary": "（中央社記者陳至中台北10日電）教育部今年將「第三人生大學」擴大為「30+大學」，入學年齡從55歲下修到30歲。立委擔心與既有進修管道重疊，排擠樂齡者的學習資源，教育部則強調新制更有彈性，且含金量更高。",
+    "tags": "大學",
+    "classes": "政策與法規",
+    "is_target": "True",
+    "cn_summary": "（中央社記者陳至中台北10日電）教育部今年將「第三人生大學」擴大為「30+大學」，入學年齡從55歲下修到30歲。立委擔心與既有進修管道重疊，排擠樂齡者的學習資源，教育部則強調新制更有彈性，且含金量更高。",
+    "cn_title": "第三人生大學變30+大學　立委憂排擠樂齡資源",
+    "cn_classes": "政策與法規",
+    "cn_tags": "大學",
+    "source": "中央社"
+  },
   "https://news.ltn.com.tw/news/life/breakingnews/5668939": {
     "title": "中研院表揚年輕學者 AI醫療與神經科學研究成焦點",
     "link": "https://news.ltn.com.tw/news/life/breakingnews/5668939",
@@ -3582,21 +3597,6 @@
     "cn_title": "明新科大師生赴菲律賓亞當森大學交流全英語課程拓展國際視野- 新消息- Campus - 中時新聞網",
     "cn_classes": "國際交流與合作",
     "cn_tags": "明新科技大學, 大學",
-    "source": "中國時報"
-  },
-  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ScXgtMDYydURPRlZUX0x2bUZaOG1ibTEzUTZTRVg4eDhlM0lCT1JoX28wei1WSHcyVTJ4MjFxT2JpdXpBdlBjdEhSb1JmZmliUTlwMFJvdmxMbmFfUEVCOEwwUWhFZw?oc=5": {
-    "title": "靜宜大學國企系師生攜手清水南社長輩共創海線微旅行新體驗- 新消息- Campus - 中時新聞網",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ScXgtMDYydURPRlZUX0x2bUZaOG1ibTEzUTZTRVg4eDhlM0lCT1JoX28wei1WSHcyVTJ4MjFxT2JpdXpBdlBjdEhSb1JmZmliUTlwMFJvdmxMbmFfUEVCOEwwUWhFZw?oc=5",
-    "published": "2026-11-24 15:30",
-    "images": [],
-    "summary": "靜宜大學國企系師生攜手清水南社長輩共創海線微旅行新體驗- 新消息- Campus&nbsp;&nbsp;中時新聞網",
-    "tags": "靜宜大學",
-    "classes": "在地連結與社會責任（USR）",
-    "is_target": "True",
-    "cn_summary": "靜宜大學國企系師生攜手清水南社長輩共創海線微旅行新體驗- 新消息- Campus&nbsp;&nbsp;中時新聞網",
-    "cn_title": "靜宜大學國企系師生攜手清水南社長輩共創海線微旅行新體驗- 新消息- Campus - 中時新聞網",
-    "cn_classes": "在地連結與社會責任（USR）",
-    "cn_tags": "靜宜大學",
     "source": "中國時報"
   }
 }
