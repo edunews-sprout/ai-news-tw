@@ -1,4 +1,19 @@
 {
+  "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcUFOTTlTdGVGeDItRy1OM01IY2haM0hFN3NaNXRIRmhYdFB0c3h6Wjhaa3VzUFlLcEN5ZHkzMmcwYjlkSmYzd2JMdHk2c0J2UGVzRnZ4bmRVdEV0bEQwc180eUJMd3BZZ1pJYnhxUzJTNmFJQ0hHWFowMVlZdmN6TUlTN0hWMGV4RV9kRTJENHNSZUc3VVE?oc=5": {
+    "title": "「顛峰學習法」對大學教育體系有何啟示？ - 遠見雜誌",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcUFOTTlTdGVGeDItRy1OM01IY2haM0hFN3NaNXRIRmhYdFB0c3h6Wjhaa3VzUFlLcEN5ZHkzMmcwYjlkSmYzd2JMdHk2c0J2UGVzRnZ4bmRVdEV0bEQwc180eUJMd3BZZ1pJYnhxUzJTNmFJQ0hHWFowMVlZdmN6TUlTN0hWMGV4RV9kRTJENHNSZUc3VVE?oc=5",
+    "published": "2026-12-10 19:07",
+    "images": [],
+    "summary": "「顛峰學習法」對大學教育體系有何啟示？&nbsp;&nbsp;遠見雜誌",
+    "tags": "大學",
+    "classes": "教學與課程",
+    "is_target": "True",
+    "cn_summary": "「顛峰學習法」對大學教育體系有何啟示？&nbsp;&nbsp;遠見雜誌",
+    "cn_title": "「顛峰學習法」對大學教育體系有何啟示？ - 遠見雜誌",
+    "cn_classes": "教學與課程",
+    "cn_tags": "大學",
+    "source": "遠見雜誌"
+  },
   "https://udn.com/news/story/6928/9932680": {
     "title": "大葉大學越南校友陳文達英文好 與師共同發表論文獲澳洲大獎",
     "link": "https://udn.com/news/story/6928/9932680",
@@ -3583,20 +3598,5 @@
     "cn_classes": "產學合作",
     "cn_tags": "輔英科大",
     "source": "風傳媒"
-  },
-  "https://news.ltn.com.tw/news/life/breakingnews/5652115": {
-    "title": "台灣文化日嘉義場中正大學登場 學生用AI「辦桌」學台語",
-    "link": "https://news.ltn.com.tw/news/life/breakingnews/5652115",
-    "published": "2026-11-24 20:06",
-    "images": [],
-    "summary": "文化部補助的台灣文化日活動「食在」地方有齣頭（Si̍t-tsāi Tē-hng ū Tshut-thâu）嘉義場今天在國立中正大學登場，談論傳統市場觀察與歌詩吟唱，再由台灣台語...…",
-    "tags": "國立中正大學, 文化",
-    "classes": "在地連結與社會責任（USR）",
-    "is_target": "True",
-    "cn_summary": "文化部補助的台灣文化日活動「食在」地方有齣頭（Si̍t-tsāi Tē-hng ū Tshut-thâu）嘉義場今天在國立中正大學登場，談論傳統市場觀察與歌詩吟唱，再由台灣台語...…",
-    "cn_title": "台灣文化日嘉義場中正大學登場 學生用AI「辦桌」學台語",
-    "cn_classes": "在地連結與社會責任（USR）",
-    "cn_tags": "國立中正大學, 文化",
-    "source": "自由時報"
   }
 }
