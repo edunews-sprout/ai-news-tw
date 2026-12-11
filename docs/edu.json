@@ -1,4 +1,19 @@
 {
+  "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbHNtalhRUnNVbV9QMVpBTnV4U2Z5Mm5BenM4azNTaGIta1pCUGlsSnRYUXJQaG9xTXd2UGRCTnhzT0JqRzk5cFJEOGpjeC1pVVdORm5nNkxJWW1VQjQ1bDdRQkNWMmNrS3NBdEhtR3piNHQ5REFKVUtQTjE2VFRjT0M5a2JBUHM?oc=5": {
+    "title": "文化大學跨院攜手推動AI智慧棒球整合運動科學與科技培育跨域人才- 新消息- Campus - 中時新聞網",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbHNtalhRUnNVbV9QMVpBTnV4U2Z5Mm5BenM4azNTaGIta1pCUGlsSnRYUXJQaG9xTXd2UGRCTnhzT0JqRzk5cFJEOGpjeC1pVVdORm5nNkxJWW1VQjQ1bDdRQkNWMmNrS3NBdEhtR3piNHQ5REFKVUtQTjE2VFRjT0M5a2JBUHM?oc=5",
+    "published": "2026-12-11 13:53",
+    "images": [],
+    "summary": "文化大學跨院攜手推動AI智慧棒球整合運動科學與科技培育跨域人才- 新消息- Campus&nbsp;&nbsp;中時新聞網",
+    "tags": "大學, 文化",
+    "classes": "教學與課程",
+    "is_target": "True",
+    "cn_summary": "文化大學跨院攜手推動AI智慧棒球整合運動科學與科技培育跨域人才- 新消息- Campus&nbsp;&nbsp;中時新聞網",
+    "cn_title": "文化大學跨院攜手推動AI智慧棒球整合運動科學與科技培育跨域人才- 新消息- Campus - 中時新聞網",
+    "cn_classes": "教學與課程",
+    "cn_tags": "大學, 文化",
+    "source": "中國時報"
+  },
   "https://udn.com/news/story/6928/9934202": {
     "title": "東華大學3教師請假遭撤銷、翻案追薪 高教工會控校方濫權",
     "link": "https://udn.com/news/story/6928/9934202",
@@ -3583,20 +3598,5 @@
     "cn_classes": "學術研究與創新",
     "cn_tags": "研究所, 教授, 國立臺灣大學",
     "source": "聯合報"
-  },
-  "https://www.cna.com.tw/news/ahel/202611250210.aspx": {
-    "title": "新北護魚升級　科學監測潛水移除北勢溪371尾外來種",
-    "link": "https://www.cna.com.tw/news/ahel/202611250210.aspx",
-    "published": "2026-11-25 16:43",
-    "images": [],
-    "summary": "（中央社記者黃旭昇新北25日電）新北市府農業局攜手國立台灣海洋大學研究團隊，日前深入坪林區北勢溪調查水下生態及移除371尾吉利慈鯛及巴西珠母麗魚等外來種，並透過科學監測掌握族群分布，治理溪流生態。",
-    "tags": "大學",
-    "classes": "在地連結與社會責任（USR）",
-    "is_target": "True",
-    "cn_summary": "（中央社記者黃旭昇新北25日電）新北市府農業局攜手國立台灣海洋大學研究團隊，日前深入坪林區北勢溪調查水下生態及移除371尾吉利慈鯛及巴西珠母麗魚等外來種，並透過科學監測掌握族群分布，治理溪流生態。",
-    "cn_title": "新北護魚升級　科學監測潛水移除北勢溪371尾外來種",
-    "cn_classes": "在地連結與社會責任（USR）",
-    "cn_tags": "大學",
-    "source": "中央社"
   }
 }
