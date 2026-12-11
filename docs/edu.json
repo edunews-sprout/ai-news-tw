@@ -1,4 +1,19 @@
 {
+  "https://udn.com/news/story/6885/9934502": {
+    "title": "通識教育轉型 中山醫大邀教育部長鄭英耀談AI素養",
+    "link": "https://udn.com/news/story/6885/9934502",
+    "published": "2026-12-11 14:58",
+    "images": [],
+    "summary": "人工智慧（AI）快速發展，改變知識取得與學習模式，也為高等教育帶來新的挑戰。2026中華民國通識教育學會年會暨學術研討會今（11）日在台中中山醫學大學舉行，吸引全國近200名大專校院學者及師生參與，也邀請到教育部長鄭英耀，談AI素養和心理韌性。",
+    "tags": "中山醫學大學, 高等教育, 學術, 大專, 通識, 中華",
+    "classes": "教學與課程",
+    "is_target": "True",
+    "cn_summary": "人工智慧（AI）快速發展，改變知識取得與學習模式，也為高等教育帶來新的挑戰。2026中華民國通識教育學會年會暨學術研討會今（11）日在台中中山醫學大學舉行，吸引全國近200名大專校院學者及師生參與，也邀請到教育部長鄭英耀，談AI素養和心理韌性。",
+    "cn_title": "通識教育轉型 中山醫大邀教育部長鄭英耀談AI素養",
+    "cn_classes": "教學與課程",
+    "cn_tags": "中山醫學大學, 高等教育, 學術, 大專, 通識, 中華",
+    "source": "聯合報"
+  },
   "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbHNtalhRUnNVbV9QMVpBTnV4U2Z5Mm5BenM4azNTaGIta1pCUGlsSnRYUXJQaG9xTXd2UGRCTnhzT0JqRzk5cFJEOGpjeC1pVVdORm5nNkxJWW1VQjQ1bDdRQkNWMmNrS3NBdEhtR3piNHQ5REFKVUtQTjE2VFRjT0M5a2JBUHM?oc=5": {
     "title": "文化大學跨院攜手推動AI智慧棒球整合運動科學與科技培育跨域人才- 新消息- Campus - 中時新聞網",
     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbHNtalhRUnNVbV9QMVpBTnV4U2Z5Mm5BenM4azNTaGIta1pCUGlsSnRYUXJQaG9xTXd2UGRCTnhzT0JqRzk5cFJEOGpjeC1pVVdORm5nNkxJWW1VQjQ1bDdRQkNWMmNrS3NBdEhtR3piNHQ5REFKVUtQTjE2VFRjT0M5a2JBUHM?oc=5",
@@ -3583,20 +3598,5 @@
     "cn_classes": "校務治理與管理",
     "cn_tags": "大學, 東海",
     "source": "中國時報"
-  },
-  "https://udn.com/news/story/6928/9901607": {
-    "title": "台大電機團隊突破生成式AI高耗能瓶頸 打造高能效學習晶片",
-    "link": "https://udn.com/news/story/6928/9901607",
-    "published": "2026-11-25 17:10",
-    "images": [],
-    "summary": "生成式AI應用快速擴展，如何讓AI不僅能在雲端運算，也能在手機、機器人及各類智慧裝置上高效運作，並兼顧能源效率，已成為重要課題。在國科會「晶創臺灣方案」支持下，台大電機工程學系暨電子工程學研究所教授楊家驤研究團隊，從AI演算法、硬體架構到晶片設計進行跨層整合，成功開發兩代Transformer學習處理器晶片，透過減少不必要的運算及簡化AI運算流程，提升晶片能量效率，推進生成式AI朝本地端應用發展。",
-    "tags": "研究所, 教授, 國立臺灣大學",
-    "classes": "學術研究與創新",
-    "is_target": "True",
-    "cn_summary": "生成式AI應用快速擴展，如何讓AI不僅能在雲端運算，也能在手機、機器人及各類智慧裝置上高效運作，並兼顧能源效率，已成為重要課題。在國科會「晶創臺灣方案」支持下，台大電機工程學系暨電子工程學研究所教授楊家驤研究團隊，從AI演算法、硬體架構到晶片設計進行跨層整合，成功開發兩代Transformer學習處理器晶片，透過減少不必要的運算及簡化AI運算流程，提升晶片能量效率，推進生成式AI朝本地端應用發展。",
-    "cn_title": "台大電機團隊突破生成式AI高耗能瓶頸 打造高能效學習晶片",
-    "cn_classes": "學術研究與創新",
-    "cn_tags": "研究所, 教授, 國立臺灣大學",
-    "source": "聯合報"
   }
 }
