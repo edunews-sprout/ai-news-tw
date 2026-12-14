@@ -1,4 +1,19 @@
 {
+  "https://udn.com/news/story/6928/9938182": {
+    "title": "高教衝突／被交代「別點名」 開口為何引爆學生怒火？",
+    "link": "https://udn.com/news/story/6928/9938182",
+    "published": "2026-12-14 07:31",
+    "images": [],
+    "summary": "入學時被交代不能點名發言，否則可能失控——大學導師陪到第三年，考量學生終究要走進社會，點名練習表達學生當場暴怒。「如何在不冒犯學生的前提下完成一門課程，將是十年後台灣的大學教授們都要面臨的考驗」。學者更質疑，現行制度若「放牛吃草」，恐成「第二個校事會議風暴」，逼老師防禦性教學甚至放棄標準。當制度只要求包容，誰來接住第一線的老師？",
+    "tags": "大學, 高教, 教授",
+    "classes": "教學與課程",
+    "is_target": "True",
+    "cn_summary": "入學時被交代不能點名發言，否則可能失控——大學導師陪到第三年，考量學生終究要走進社會，點名練習表達學生當場暴怒。「如何在不冒犯學生的前提下完成一門課程，將是十年後台灣的大學教授們都要面臨的考驗」。學者更質疑，現行制度若「放牛吃草」，恐成「第二個校事會議風暴」，逼老師防禦性教學甚至放棄標準。當制度只要求包容，誰來接住第一線的老師？",
+    "cn_title": "高教衝突／被交代「別點名」 開口為何引爆學生怒火？",
+    "cn_classes": "教學與課程",
+    "cn_tags": "大學, 高教, 教授",
+    "source": "聯合報"
+  },
   "https://sports.ltn.com.tw/news/paper/1782226": {
     "title": "UBA》北護大慘輸74分 台師大金身不敗",
     "link": "https://sports.ltn.com.tw/news/paper/1782226",
@@ -3583,20 +3598,5 @@
     "cn_classes": "校務治理與管理",
     "cn_tags": "南華大學",
     "source": "中國時報"
-  },
-  "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBIeVBnay02MTNpRTJ4bUk5OFVTdll4MkxPVlBQZE1aM3oxa0x5V1c1Ylc1cjlQS19oUWF3ZW1CLXBlazJQbU8xLU1MTEdSZw?oc=5": {
-    "title": "迎戰AI轉型浪潮！北科大攜手美國德州大學阿靈頓分校（UTA）打造雙聯EMBA，培養新世代跨域領導人才 - 天下雜誌",
-    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBIeVBnay02MTNpRTJ4bUk5OFVTdll4MkxPVlBQZE1aM3oxa0x5V1c1Ylc1cjlQS19oUWF3ZW1CLXBlazJQbU8xLU1MTEdSZw?oc=5",
-    "published": "2026-11-26 15:05",
-    "images": [],
-    "summary": "迎戰AI轉型浪潮！北科大攜手美國德州大學阿靈頓分校（UTA）打造雙聯EMBA，培養新世代跨域領導人才&nbsp;&nbsp;天下雜誌",
-    "tags": "國立臺北科技大學, 大學",
-    "classes": "國際交流與合作",
-    "is_target": "True",
-    "cn_summary": "迎戰AI轉型浪潮！北科大攜手美國德州大學阿靈頓分校（UTA）打造雙聯EMBA，培養新世代跨域領導人才&nbsp;&nbsp;天下雜誌",
-    "cn_title": "迎戰AI轉型浪潮！北科大攜手美國德州大學阿靈頓分校（UTA）打造雙聯EMBA，培養新世代跨域領導人才 - 天下雜誌",
-    "cn_classes": "國際交流與合作",
-    "cn_tags": "國立臺北科技大學, 大學",
-    "source": "天下雜誌"
   }
 }
