@@ -1,4 +1,34 @@
 {
+  "https://udn.com/news/story/6928/9942336": {
+    "title": "高為元風波校內調查 六成三認傷校譽",
+    "link": "https://udn.com/news/story/6928/9942336",
+    "published": "2026-12-16 00:00",
+    "images": [],
+    "summary": "清華大學校長高為元赴海外參與大學校長遴選惹議，清大昨公布校內意見調查結果，四○七八名填答者中，百分之六十三點五認為清大校譽受損、百分之五十五點五認為校務發展受到負面影響。校方表示，尊重多元意見，目前各項校務均如常運作。",
+    "tags": "國立清華大學",
+    "classes": "校園受社會關注事件",
+    "is_target": "True",
+    "cn_summary": "清華大學校長高為元赴海外參與大學校長遴選惹議，清大昨公布校內意見調查結果，四○七八名填答者中，百分之六十三點五認為清大校譽受損、百分之五十五點五認為校務發展受到負面影響。校方表示，尊重多元意見，目前各項校務均如常運作。",
+    "cn_title": "高為元風波校內調查 六成三認傷校譽",
+    "cn_classes": "校園受社會關注事件",
+    "cn_tags": "國立清華大學",
+    "source": "聯合報"
+  },
+  "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOFdIRm0xVzMxUkR0aHBPLTlMUENVbllaZ3JISTJpSEo1b0h2UWhOMWczYmc4cURMSVRTeVRMclFpZTByRnlGNEFsdWh1NlM2Tzk1NnVJaTlJVjNBUnNZeklsTDRCa1JzaXlZR3NWQS1rSjFmbDhqb0p4Ti1fYmJDdGdqSmM5ZzdjR1dQVjFWRjNJQzhfTkE?oc=5": {
+    "title": "東吳大學如何利用科技應用促進青銀共學？ - 遠見雜誌",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOFdIRm0xVzMxUkR0aHBPLTlMUENVbllaZ3JISTJpSEo1b0h2UWhOMWczYmc4cURMSVRTeVRMclFpZTByRnlGNEFsdWh1NlM2Tzk1NnVJaTlJVjNBUnNZeklsTDRCa1JzaXlZR3NWQS1rSjFmbDhqb0p4Ti1fYmJDdGdqSmM5ZzdjR1dQVjFWRjNJQzhfTkE?oc=5",
+    "published": "2026-12-15 22:10",
+    "images": [],
+    "summary": "東吳大學如何利用科技應用促進青銀共學？&nbsp;&nbsp;遠見雜誌",
+    "tags": "東吳大學",
+    "classes": "在地連結與社會責任（USR）",
+    "is_target": "True",
+    "cn_summary": "東吳大學如何利用科技應用促進青銀共學？&nbsp;&nbsp;遠見雜誌",
+    "cn_title": "東吳大學如何利用科技應用促進青銀共學？ - 遠見雜誌",
+    "cn_classes": "在地連結與社會責任（USR）",
+    "cn_tags": "東吳大學",
+    "source": "遠見雜誌"
+  },
   "https://udn.com/news/story/6929/9941621": {
     "title": "把考照當打電動闖關！18歲拿下20張證照 洪嘉駿曝最困難是這張",
     "link": "https://udn.com/news/story/6929/9941621",
@@ -3568,35 +3598,5 @@
     "cn_classes": "政策與法規",
     "cn_tags": "大學, 學術, 教授",
     "source": "聯合報"
-  },
-  "https://news.ltn.com.tw/news/life/breakingnews/5657158": {
-    "title": "台灣文學化身互動藝術 數位詮釋楊牧詩作、陳澄波故事",
-    "link": "https://news.ltn.com.tw/news/life/breakingnews/5657158",
-    "published": "2026-11-29 09:04",
-    "images": [],
-    "summary": "讀楊牧的詩，觀眾可以看見自己的身影與詩句交錯流動；閱讀紀大偉的小說《膜》，則可透過不同力道的觸碰，觸發不同影像劇情。國立台北科技大學統籌執行國立台灣文學館「台灣文學數位轉譯整合...…",
-    "tags": "科技大學, 北科",
-    "classes": "產學合作",
-    "is_target": "True",
-    "cn_summary": "讀楊牧的詩，觀眾可以看見自己的身影與詩句交錯流動；閱讀紀大偉的小說《膜》，則可透過不同力道的觸碰，觸發不同影像劇情。國立台北科技大學統籌執行國立台灣文學館「台灣文學數位轉譯整合...…",
-    "cn_title": "台灣文學化身互動藝術 數位詮釋楊牧詩作、陳澄波故事",
-    "cn_classes": "產學合作",
-    "cn_tags": "科技大學, 北科",
-    "source": "自由時報"
-  },
-  "https://news.ltn.com.tw/news/life/breakingnews/5657146": {
-    "title": "教育部修法推遠距學習平權 影音教材須提供字幕與輔助措施",
-    "link": "https://news.ltn.com.tw/news/life/breakingnews/5657146",
-    "published": "2026-11-29 09:00",
-    "images": [],
-    "summary": "大學生修讀遠距教學課程，若有聽力障礙或其他特殊學習需求，未來將有更多學習支持措施。教育部預告修正「專科以上學校遠距教學實施辦法」，明定大專校院遠距教學課程的影音教材應加註文字，...…",
-    "tags": "大學生, 大專",
-    "classes": "政策與法規",
-    "is_target": "True",
-    "cn_summary": "大學生修讀遠距教學課程，若有聽力障礙或其他特殊學習需求，未來將有更多學習支持措施。教育部預告修正「專科以上學校遠距教學實施辦法」，明定大專校院遠距教學課程的影音教材應加註文字，...…",
-    "cn_title": "教育部修法推遠距學習平權 影音教材須提供字幕與輔助措施",
-    "cn_classes": "政策與法規",
-    "cn_tags": "大學生, 大專",
-    "source": "自由時報"
   }
 }
