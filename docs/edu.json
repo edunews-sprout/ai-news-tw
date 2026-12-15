@@ -14,6 +14,21 @@
     "cn_tags": "致理科技大學, 技職",
     "source": "聯合報"
   },
+  "https://www.cna.com.tw/news/ahel/202612150194.aspx": {
+    "title": "技職之光把考照當打電動闖關　18歲拿下20張證照",
+    "link": "https://www.cna.com.tw/news/ahel/202612150194.aspx",
+    "published": "2026-12-15 15:58",
+    "images": [],
+    "summary": "（中央社記者陳至中台北15日電）教育部今天頒發第22屆技職之光，致理科技大學學生洪嘉駿把考照當打電動闖關，年僅18歲就拿下「淨零碳規劃管理師中級」等20張證照，立志成為具備多專業的「多邊形人才」。",
+    "tags": "致理科技大學, 技職",
+    "classes": "學生事務與生活",
+    "is_target": "True",
+    "cn_summary": "（中央社記者陳至中台北15日電）教育部今天頒發第22屆技職之光，致理科技大學學生洪嘉駿把考照當打電動闖關，年僅18歲就拿下「淨零碳規劃管理師中級」等20張證照，立志成為具備多專業的「多邊形人才」。",
+    "cn_title": "技職之光把考照當打電動闖關　18歲拿下20張證照",
+    "cn_classes": "學生事務與生活",
+    "cn_tags": "致理科技大學, 技職",
+    "source": "中央社"
+  },
   "https://news.ltn.com.tw/news/society/breakingnews/5673386": {
     "title": "滾好幾圈、安全帽掉落 屏科大校內傳外籍、台籍生車禍",
     "link": "https://news.ltn.com.tw/news/society/breakingnews/5673386",
@@ -133,6 +148,21 @@
     "cn_classes": "學生事務與生活",
     "cn_tags": "台北商業大學, 北商大, 大四, 大專, 文化",
     "source": "自由時報"
+  },
+  "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9jNUpfdEJaa1hqMWw1dHNVdkJUZXVZQmEyUW9XZS1WZ004eEpPb0NtbnAwaWlPekZYUjFRRFU1VngxTmJtWFVfSGx4MjFGUQ?oc=5": {
+    "title": "AI科技結合職能治療人文關懷 義守大學學生創意作品勇奪最佳人氣獎 | 徐炳文 | 地方新聞 - 風傳媒",
+    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9jNUpfdEJaa1hqMWw1dHNVdkJUZXVZQmEyUW9XZS1WZ004eEpPb0NtbnAwaWlPekZYUjFRRFU1VngxTmJtWFVfSGx4MjFGUQ?oc=5",
+    "published": "2026-12-14 21:40",
+    "images": [],
+    "summary": "AI科技結合職能治療人文關懷 義守大學學生創意作品勇奪最佳人氣獎 | 徐炳文 | 地方新聞&nbsp;&nbsp;風傳媒",
+    "tags": "義守大學",
+    "classes": "學術研究與創新",
+    "is_target": "True",
+    "cn_summary": "AI科技結合職能治療人文關懷 義守大學學生創意作品勇奪最佳人氣獎 | 徐炳文 | 地方新聞&nbsp;&nbsp;風傳媒",
+    "cn_title": "AI科技結合職能治療人文關懷 義守大學學生創意作品勇奪最佳人氣獎 | 徐炳文 | 地方新聞 - 風傳媒",
+    "cn_classes": "學術研究與創新",
+    "cn_tags": "義守大學",
+    "source": "風傳媒"
   },
   "https://www.cna.com.tw/news/afe/202612140264.aspx": {
     "title": "統一超無人店轉型調整據點　6店布局校園",
@@ -3568,35 +3598,5 @@
     "cn_classes": "政策與法規",
     "cn_tags": "大學生, 大專",
     "source": "自由時報"
-  },
-  "https://udn.com/news/story/6928/9908641": {
-    "title": "8年學倫戰／金大重懲教師兩度敗訴 教評機制藏何黑洞？",
-    "link": "https://udn.com/news/story/6928/9908641",
-    "published": "2026-11-29 07:30",
-    "images": [],
-    "summary": "同一本博士論文，母校政治大學認定未達抄襲、保留學位，任教的金門大學卻兩度撤銷助理教授資格。長達8年的行政訴訟，台北高等行政法院撤銷金大處分，還指審查過程存在少數意見被放大、外審表格引導疑慮等程序問題。兩校學倫認定為何天差地遠？本案揭開大專校院教評會與外審制度的隱患。",
-    "tags": "國立金門大學, 國立政治大學, 教授, 論文, 大專, 學位",
-    "classes": "校園受社會關注事件",
-    "is_target": "True",
-    "cn_summary": "同一本博士論文，母校政治大學認定未達抄襲、保留學位，任教的金門大學卻兩度撤銷助理教授資格。長達8年的行政訴訟，台北高等行政法院撤銷金大處分，還指審查過程存在少數意見被放大、外審表格引導疑慮等程序問題。兩校學倫認定為何天差地遠？本案揭開大專校院教評會與外審制度的隱患。",
-    "cn_title": "8年學倫戰／金大重懲教師兩度敗訴 教評機制藏何黑洞？",
-    "cn_classes": "校園受社會關注事件",
-    "cn_tags": "國立金門大學, 國立政治大學, 教授, 論文, 大專, 學位",
-    "source": "聯合報"
-  },
-  "https://www.cna.com.tw/news/ahel/202611280067.aspx": {
-    "title": "諾貝爾生醫獎得主台大開講　坂口志文說免疫也談AI",
-    "link": "https://www.cna.com.tw/news/ahel/202611280067.aspx",
-    "published": "2026-11-28 14:11",
-    "images": [],
-    "summary": "（中央社記者沈佩瑤台北28日電）國立台灣大學邀請2025年諾貝爾生醫獎得主、日本免疫學權威坂口志文來台演講。面對AI快速發展，坂口志文勉勵學子不要盲目追求熱門技術，應透過時間累積，探究科學問題本質，",
-    "tags": "國立臺灣大學",
-    "classes": "國際交流與合作",
-    "is_target": "True",
-    "cn_summary": "（中央社記者沈佩瑤台北28日電）國立台灣大學邀請2025年諾貝爾生醫獎得主、日本免疫學權威坂口志文來台演講。面對AI快速發展，坂口志文勉勵學子不要盲目追求熱門技術，應透過時間累積，探究科學問題本質，",
-    "cn_title": "諾貝爾生醫獎得主台大開講　坂口志文說免疫也談AI",
-    "cn_classes": "國際交流與合作",
-    "cn_tags": "國立臺灣大學",
-    "source": "中央社"
   }
 }
