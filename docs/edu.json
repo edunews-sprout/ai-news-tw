@@ -29,6 +29,21 @@
     "cn_tags": "大學, 國立臺灣大學",
     "source": "自由時報"
   },
+  "https://udn.com/news/story/6928/9943957": {
+    "title": "勞動署桃竹苗分署助大學、企業培訓青年累積職場經驗 未畢業獲任用",
+    "link": "https://udn.com/news/story/6928/9943957",
+    "published": "2026-12-16 15:54",
+    "images": [],
+    "summary": "勞動發展署署長黃齡玉今日頒優良學程及績優訓練單位獎座，桃竹苗分署轄區長庚科大、中華大學及健行科大學3校4學程獲選優良，宜特科技、嘉義長庚醫院及台灣檢驗科技獲績優訓練單位，由分署表示116學年度計畫已開放申請，歡迎學校、企業提案。",
+    "tags": "中華大學, 長庚科大, 健行科技大學",
+    "classes": "產學合作",
+    "is_target": "True",
+    "cn_summary": "勞動發展署署長黃齡玉今日頒優良學程及績優訓練單位獎座，桃竹苗分署轄區長庚科大、中華大學及健行科大學3校4學程獲選優良，宜特科技、嘉義長庚醫院及台灣檢驗科技獲績優訓練單位，由分署表示116學年度計畫已開放申請，歡迎學校、企業提案。",
+    "cn_title": "勞動署桃竹苗分署助大學、企業培訓青年累積職場經驗 未畢業獲任用",
+    "cn_classes": "產學合作",
+    "cn_tags": "中華大學, 長庚科大, 健行科技大學",
+    "source": "聯合報"
+  },
   "https://news.google.com/rss/articles/CBMiZkFVX3lxTE04c3N6b0N3Q21fMGlEbUw4Q3hpN05WTG45TWRfaExrTkZkbWh6RjhnRUU4QWtPZ3JMak5lTEVlYWVVRDl3WDFmd01nUWg2VzdqVHJicXNGSnBQOU5FejdVRFdiZTItUQ?oc=5": {
     "title": "文化大學主辦優久聯盟國際會議探討國際招生與人才留台新契機- 新消息- Campus - 中時新聞網",
     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE04c3N6b0N3Q21fMGlEbUw4Q3hpN05WTG45TWRfaExrTkZkbWh6RjhnRUU4QWtPZ3JMak5lTEVlYWVVRDl3WDFmd01nUWg2VzdqVHJicXNGSnBQOU5FejdVRFdiZTItUQ?oc=5",
@@ -3583,20 +3598,5 @@
     "cn_classes": "教學與課程",
     "cn_tags": "國立中山大學, 教授",
     "source": "自由時報"
-  },
-  "https://udn.com/news/story/6925/9910362": {
-    "title": "男多女少…校園公共參與性別失衡 青年團體籲學代性別保障名額入法",
-    "link": "https://udn.com/news/story/6925/9910362",
-    "published": "2026-11-30 11:27",
-    "images": [],
-    "summary": "今天是民進黨婦女部（現為性平部）首任主任彭婉如逝世30周年。青年思潮、台大學生會今天舉行記者會指出，修憲條文及地方制度法的性別保障名額，接住許多女性人才，但年輕世代的校園及青年公共參與，仍出現性別比例失衡現象，呼籲全台學生會將學代性別比入法，立法院也應儘速修正大學法。",
-    "tags": "大學生, 國立臺灣大學",
-    "classes": "政策與法規",
-    "is_target": "True",
-    "cn_summary": "今天是民進黨婦女部（現為性平部）首任主任彭婉如逝世30周年。青年思潮、台大學生會今天舉行記者會指出，修憲條文及地方制度法的性別保障名額，接住許多女性人才，但年輕世代的校園及青年公共參與，仍出現性別比例失衡現象，呼籲全台學生會將學代性別比入法，立法院也應儘速修正大學法。",
-    "cn_title": "男多女少…校園公共參與性別失衡 青年團體籲學代性別保障名額入法",
-    "cn_classes": "政策與法規",
-    "cn_tags": "大學生, 國立臺灣大學",
-    "source": "聯合報"
   }
 }
