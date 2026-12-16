@@ -164,6 +164,21 @@
     "cn_tags": "大學生, 國立聯合大學",
     "source": "自由時報"
   },
+  "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB6VmFNRVd6ckZPRTI0ZGFHd2FMUlJ1VHc2UWYwYUNqWkV3ekFnU3VhbDJaUWI0WFA3Si1jd19zMWVWUl9VU0xyam1DNFpNQQ?oc=5": {
+    "title": "優良學程暨績優訓練單位頒獎！桃竹苗3大學4學程獲獎，企業預聘助青年畢業即就業 - 遠見雜誌",
+    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB6VmFNRVd6ckZPRTI0ZGFHd2FMUlJ1VHc2UWYwYUNqWkV3ekFnU3VhbDJaUWI0WFA3Si1jd19zMWVWUl9VU0xyam1DNFpNQQ?oc=5",
+    "published": "2026-12-16 04:00",
+    "images": [],
+    "summary": "優良學程暨績優訓練單位頒獎！桃竹苗3大學4學程獲獎，企業預聘助青年畢業即就業&nbsp;&nbsp;遠見雜誌",
+    "tags": "大學",
+    "classes": "產學合作",
+    "is_target": "True",
+    "cn_summary": "優良學程暨績優訓練單位頒獎！桃竹苗3大學4學程獲獎，企業預聘助青年畢業即就業&nbsp;&nbsp;遠見雜誌",
+    "cn_title": "優良學程暨績優訓練單位頒獎！桃竹苗3大學4學程獲獎，企業預聘助青年畢業即就業 - 遠見雜誌",
+    "cn_classes": "產學合作",
+    "cn_tags": "大學",
+    "source": "遠見雜誌"
+  },
   "https://udn.com/news/story/6928/9942336": {
     "title": "高為元風波校內調查 六成三認傷校譽",
     "link": "https://udn.com/news/story/6928/9942336",
@@ -3583,20 +3598,5 @@
     "cn_classes": "學生事務與生活",
     "cn_tags": "大學生, 國立臺灣大學",
     "source": "聯合報"
-  },
-  "https://news.ltn.com.tw/news/life/breakingnews/5658107": {
-    "title": "「鹿窟事件」少女遭刑求、恐嚇 教育部人權課揭創傷",
-    "link": "https://news.ltn.com.tw/news/life/breakingnews/5658107",
-    "published": "2026-11-30 11:34",
-    "images": [],
-    "summary": "為追查哥哥行蹤，未成年少女遭刑求、恐嚇，甚至被迫指認死者。教育部「補課了沒」人權及轉型正義教育專區推出第11堂課「鹿窟事件」，國立中山大學社會系助理教授林傳凱透過史料與訪談，說...…",
-    "tags": "國立中山大學, 教授",
-    "classes": "教學與課程",
-    "is_target": "True",
-    "cn_summary": "為追查哥哥行蹤，未成年少女遭刑求、恐嚇，甚至被迫指認死者。教育部「補課了沒」人權及轉型正義教育專區推出第11堂課「鹿窟事件」，國立中山大學社會系助理教授林傳凱透過史料與訪談，說...…",
-    "cn_title": "「鹿窟事件」少女遭刑求、恐嚇 教育部人權課揭創傷",
-    "cn_classes": "教學與課程",
-    "cn_tags": "國立中山大學, 教授",
-    "source": "自由時報"
   }
 }
