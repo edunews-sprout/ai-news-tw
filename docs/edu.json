@@ -1,4 +1,19 @@
 {
+  "https://news.ltn.com.tw/news/life/breakingnews/5674642": {
+    "title": "新竹台大分院攜手印尼醫學院 首批醫學生來台臨床見習",
+    "link": "https://news.ltn.com.tw/news/life/breakingnews/5674642",
+    "published": "2026-12-16 16:18",
+    "images": [],
+    "summary": "新竹台大分院日前攜手印尼萬隆市的瑪拉拿他基督教大學醫學院，迎來首批6名印尼醫學生抵台，順利完成為期2週的全英文臨床見習。這群海外學子深入小兒科、婦產科及骨科等臨床第一線，近距離...…",
+    "tags": "大學, 國立臺灣大學",
+    "classes": "國際交流與合作",
+    "is_target": "True",
+    "cn_summary": "新竹台大分院日前攜手印尼萬隆市的瑪拉拿他基督教大學醫學院，迎來首批6名印尼醫學生抵台，順利完成為期2週的全英文臨床見習。這群海外學子深入小兒科、婦產科及骨科等臨床第一線，近距離...…",
+    "cn_title": "新竹台大分院攜手印尼醫學院 首批醫學生來台臨床見習",
+    "cn_classes": "國際交流與合作",
+    "cn_tags": "大學, 國立臺灣大學",
+    "source": "自由時報"
+  },
   "https://news.google.com/rss/articles/CBMiZkFVX3lxTE04c3N6b0N3Q21fMGlEbUw4Q3hpN05WTG45TWRfaExrTkZkbWh6RjhnRUU4QWtPZ3JMak5lTEVlYWVVRDl3WDFmd01nUWg2VzdqVHJicXNGSnBQOU5FejdVRFdiZTItUQ?oc=5": {
     "title": "文化大學主辦優久聯盟國際會議探討國際招生與人才留台新契機- 新消息- Campus - 中時新聞網",
     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE04c3N6b0N3Q21fMGlEbUw4Q3hpN05WTG45TWRfaExrTkZkbWh6RjhnRUU4QWtPZ3JMak5lTEVlYWVVRDl3WDFmd01nUWg2VzdqVHJicXNGSnBQOU5FejdVRFdiZTItUQ?oc=5",
@@ -3583,20 +3598,5 @@
     "cn_classes": "政策與法規",
     "cn_tags": "大學",
     "source": "中央社"
-  },
-  "https://news.ltn.com.tw/news/life/breakingnews/5658042": {
-    "title": "從水質調查到台日交流  高中攜手大學推跨域教學",
-    "link": "https://news.ltn.com.tw/news/life/breakingnews/5658042",
-    "published": "2026-11-30 10:55",
-    "images": [],
-    "summary": "走進頭前溪調查水質、規劃台日交流行程，高中課程結合不同學科，引導學生處理真實問題。教育部鼓勵學校發展跨領域教學，透過大學與高中合作、教師共同備課，讓學生將地理、水文、語言及永續...…",
-    "tags": "大學",
-    "classes": "教學與課程",
-    "is_target": "True",
-    "cn_summary": "走進頭前溪調查水質、規劃台日交流行程，高中課程結合不同學科，引導學生處理真實問題。教育部鼓勵學校發展跨領域教學，透過大學與高中合作、教師共同備課，讓學生將地理、水文、語言及永續...…",
-    "cn_title": "從水質調查到台日交流  高中攜手大學推跨域教學",
-    "cn_classes": "教學與課程",
-    "cn_tags": "大學",
-    "source": "自由時報"
   }
 }
