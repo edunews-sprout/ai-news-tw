@@ -89,6 +89,21 @@
     "cn_tags": "大學",
     "source": "中央社"
   },
+  "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0zSXpVMGlkbGlxN3R1dnFxNTcwY1YzLWRQMnBxczRfT1VONTJFV0dVTElZTE5DaFFkQzZWY0JJSjFHRHZhX1dCYW9vWnZsdw?oc=5": {
+    "title": "從受助學生到輔導夥伴！義守大學國際教育獲肯定 校友回流傳承跨文化關懷 | 徐炳文 | 地方新聞 - 風傳媒",
+    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0zSXpVMGlkbGlxN3R1dnFxNTcwY1YzLWRQMnBxczRfT1VONTJFV0dVTElZTE5DaFFkQzZWY0JJSjFHRHZhX1dCYW9vWnZsdw?oc=5",
+    "published": "2026-12-17 10:13",
+    "images": [],
+    "summary": "從受助學生到輔導夥伴！義守大學國際教育獲肯定 校友回流傳承跨文化關懷 | 徐炳文 | 地方新聞&nbsp;&nbsp;風傳媒",
+    "tags": "義守大學, 文化",
+    "classes": "學生事務與生活",
+    "is_target": "True",
+    "cn_summary": "從受助學生到輔導夥伴！義守大學國際教育獲肯定 校友回流傳承跨文化關懷 | 徐炳文 | 地方新聞&nbsp;&nbsp;風傳媒",
+    "cn_title": "從受助學生到輔導夥伴！義守大學國際教育獲肯定 校友回流傳承跨文化關懷 | 徐炳文 | 地方新聞 - 風傳媒",
+    "cn_classes": "學生事務與生活",
+    "cn_tags": "義守大學, 文化",
+    "source": "風傳媒"
+  },
   "https://udn.com/news/story/6929/9945327": {
     "title": "弘光科大妝品系「指尖造物」畢展 得獎作品結合理性與感性",
     "link": "https://udn.com/news/story/6929/9945327",
@@ -3583,20 +3598,5 @@
     "cn_classes": "產學合作",
     "cn_tags": "東海大學",
     "source": "關鍵評論網"
-  },
-  "https://news.ltn.com.tw/news/life/breakingnews/5659000": {
-    "title": "啟動AI學習平權  台大「AI-light獎助計畫」明年元旦上路",
-    "link": "https://news.ltn.com.tw/news/life/breakingnews/5659000",
-    "published": "2026-12-01 09:09",
-    "images": [],
-    "summary": "付費AI工具成為學習與研究助手，訂閱費也可能增加學生負擔。國立台灣大學自明（2027）年1月啟動全國首創「NTU AI-light｜攜手逐光」AI數位工具獎助計畫，校內低收入戶...…",
-    "tags": "國立臺灣大學",
-    "classes": "學生事務與生活",
-    "is_target": "True",
-    "cn_summary": "付費AI工具成為學習與研究助手，訂閱費也可能增加學生負擔。國立台灣大學自明（2027）年1月啟動全國首創「NTU AI-light｜攜手逐光」AI數位工具獎助計畫，校內低收入戶...…",
-    "cn_title": "啟動AI學習平權  台大「AI-light獎助計畫」明年元旦上路",
-    "cn_classes": "學生事務與生活",
-    "cn_tags": "國立臺灣大學",
-    "source": "自由時報"
   }
 }
