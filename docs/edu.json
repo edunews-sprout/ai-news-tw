@@ -1,4 +1,19 @@
 {
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5BdUxiREhxZnZ6VV9KT3Z5ZVVJTnhRUndYTmZ5ZHlXRk1leXpoN3BSYmx2c0ZwQmJEM0lYYnU3eHNZNHFFc0JuWDJsOWNXaXVWWGcweGhuaVV4OUxMaXh3bjRPejBMQQ?oc=5": {
+    "title": "南華大學國武術隊橫掃11金1銀全國大專國術錦標賽締造亮眼戰績- 新消息- Campus - 中時新聞網",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5BdUxiREhxZnZ6VV9KT3Z5ZVVJTnhRUndYTmZ5ZHlXRk1leXpoN3BSYmx2c0ZwQmJEM0lYYnU3eHNZNHFFc0JuWDJsOWNXaXVWWGcweGhuaVV4OUxMaXh3bjRPejBMQQ?oc=5",
+    "published": "2026-12-17 17:56",
+    "images": [],
+    "summary": "南華大學國武術隊橫掃11金1銀全國大專國術錦標賽締造亮眼戰績- 新消息- Campus&nbsp;&nbsp;中時新聞網",
+    "tags": "南華大學, 大專",
+    "classes": "學生事務與生活",
+    "is_target": "True",
+    "cn_summary": "南華大學國武術隊橫掃11金1銀全國大專國術錦標賽締造亮眼戰績- 新消息- Campus&nbsp;&nbsp;中時新聞網",
+    "cn_title": "南華大學國武術隊橫掃11金1銀全國大專國術錦標賽締造亮眼戰績- 新消息- Campus - 中時新聞網",
+    "cn_classes": "學生事務與生活",
+    "cn_tags": "南華大學, 大專",
+    "source": "中國時報"
+  },
   "https://news.ltn.com.tw/news/life/breakingnews/5675641": {
     "title": "384名學子尋找南投珍珠 創意解鎖300年舊城美好",
     "link": "https://news.ltn.com.tw/news/life/breakingnews/5675641",
@@ -3583,20 +3598,5 @@
     "cn_classes": "校務治理與管理",
     "cn_tags": "大學, 文化",
     "source": "中國時報"
-  },
-  "https://news.google.com/rss/articles/CBMiVEFVX3lxTE40NVdpRURjZUYtOWxtNVAxWVJSblVQZzNWVmhHajcxM3VTc01VVEFDakwzMWpicFZ2dEZOSk8zeDNjcWcxOXllcld6NHNOZTh0TWpIQg?oc=5": {
-    "title": "東海大學攜手華碩打造AI 教室：ROG GM700 結合 Armor EdgeAI，讓學生從「使用 AI」走向「開發 AI」 - TNL The News Lens 關鍵評論網",
-    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE40NVdpRURjZUYtOWxtNVAxWVJSblVQZzNWVmhHajcxM3VTc01VVEFDakwzMWpicFZ2dEZOSk8zeDNjcWcxOXllcld6NHNOZTh0TWpIQg?oc=5",
-    "published": "2026-12-01 10:00",
-    "images": [],
-    "summary": "東海大學攜手華碩打造AI 教室：ROG GM700 結合 Armor EdgeAI，讓學生從「使用 AI」走向「開發 AI」&nbsp;&nbsp;TNL The News Lens 關鍵評論網",
-    "tags": "東海大學",
-    "classes": "產學合作",
-    "is_target": "True",
-    "cn_summary": "東海大學攜手華碩打造AI 教室：ROG GM700 結合 Armor EdgeAI，讓學生從「使用 AI」走向「開發 AI」&nbsp;&nbsp;TNL The News Lens 關鍵評論網",
-    "cn_title": "東海大學攜手華碩打造AI 教室：ROG GM700 結合 Armor EdgeAI，讓學生從「使用 AI」走向「開發 AI」 - TNL The News Lens 關鍵評論網",
-    "cn_classes": "產學合作",
-    "cn_tags": "東海大學",
-    "source": "關鍵評論網"
   }
 }
