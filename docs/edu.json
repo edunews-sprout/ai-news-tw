@@ -1,4 +1,19 @@
 {
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBwamVBTnc0RXQzTFZCWTVpT3dHcmdtVlJNZWRUckFLUGdLWW9WWnRGVkt1R080TVFOSjN0QkFsTG9CWHlUd1dqdzVVam5Ha3R3cjlWS2pQeFR5bVctQjNkVWluV3REZw?oc=5": {
+    "title": "南華大學承辦教育部生命教育頒獎典禮表揚全國推動典範、深化生命教育實踐",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBwamVBTnc0RXQzTFZCWTVpT3dHcmdtVlJNZWRUckFLUGdLWW9WWnRGVkt1R080TVFOSjN0QkFsTG9CWHlUd1dqdzVVam5Ha3R3cjlWS2pQeFR5bVctQjNkVWluV3REZw?oc=5",
+    "published": "2026-12-18 19:55",
+    "images": [],
+    "summary": "南華大學承辦教育部生命教育頒獎典禮表揚全國推動典範、深化生命教育實踐- 新消息- Campus&nbsp;&nbsp;中時新聞網",
+    "tags": "南華大學, 實踐",
+    "classes": "在地連結與社會責任（USR）",
+    "is_target": "True",
+    "cn_summary": "南華大學承辦教育部生命教育頒獎典禮表揚全國推動典範、深化生命教育實踐- 新消息- Campus&nbsp;&nbsp;中時新聞網",
+    "cn_title": "南華大學承辦教育部生命教育頒獎典禮表揚全國推動典範、深化生命教育實踐",
+    "cn_classes": "在地連結與社會責任（USR）",
+    "cn_tags": "南華大學, 實踐",
+    "source": "中國時報"
+  },
   "https://www.cna.com.tw/news/ahel/202612180283.aspx": {
     "title": "政大與業界產學合作　提供新北5校教材教具",
     "link": "https://www.cna.com.tw/news/ahel/202612180283.aspx",
@@ -3583,20 +3598,5 @@
     "cn_classes": "政策與法規",
     "cn_tags": "",
     "source": "風傳媒"
-  },
-  "https://news.ltn.com.tw/news/life/paper/1781289": {
-    "title": "全球368隊競逐EDA研發 台灣包辦3主題冠亞季軍／台、清、陽明交大、台科大、元智5校創最佳紀錄",
-    "link": "https://news.ltn.com.tw/news/life/paper/1781289",
-    "published": "2026-12-07 05:30",
-    "images": [],
-    "summary": "〔記者林曉雲／台北報導〕二〇二六年國際電腦輔助設計研討會（ICCAD）近日於美國加州聖荷西舉行，其中CAD Contest國際研發競賽吸引全球十七個國家及地區、三六八支隊伍參賽，包括美國麻省理工學院、哈佛大學等頂尖學府。我國台大、清大、陽明交大、台科大及元智等五校，首度包辦三大題目的冠、亞、季軍，創…",
-    "tags": "國立陽明交通大學, 國立臺灣科技大學, 大學, 國立清華大學, 國立臺灣大學, 元智",
-    "classes": "學術研究與創新",
-    "is_target": "True",
-    "cn_summary": "〔記者林曉雲／台北報導〕二〇二六年國際電腦輔助設計研討會（ICCAD）近日於美國加州聖荷西舉行，其中CAD Contest國際研發競賽吸引全球十七個國家及地區、三六八支隊伍參賽，包括美國麻省理工學院、哈佛大學等頂尖學府。我國台大、清大、陽明交大、台科大及元智等五校，首度包辦三大題目的冠、亞、季軍，創…",
-    "cn_title": "全球368隊競逐EDA研發 台灣包辦3主題冠亞季軍／台、清、陽明交大、台科大、元智5校創最佳紀錄",
-    "cn_classes": "學術研究與創新",
-    "cn_tags": "國立陽明交通大學, 國立臺灣科技大學, 大學, 國立清華大學, 國立臺灣大學, 元智",
-    "source": "自由時報"
   }
 }
