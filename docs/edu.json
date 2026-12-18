@@ -689,6 +689,21 @@
     "cn_tags": "中華醫大, 科大",
     "source": "聯合報"
   },
+  "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9oTTRLcXFyVzJCV0x3alRKM0JrZXFMVVZZZ1lVNnpGcTl2b3QzQWVmVGU4dF9HRU5KcWpwcUZkNjYyVnB6emRheDR0MVNiZW1x?oc=5": {
+    "title": "台灣3所知名大學確定退場！創校60年也停辦，併入國立學校、近11 億校產捐給政府",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9oTTRLcXFyVzJCV0x3alRKM0JrZXFMVVZZZ1lVNnpGcTl2b3QzQWVmVGU4dF9HRU5KcWpwcUZkNjYyVnB6emRheDR0MVNiZW1x?oc=5",
+    "published": "2026-12-17 11:21",
+    "images": [],
+    "summary": "台灣3所知名大學確定退場！創校60年也停辦，併入國立學校、近11 億校產捐給政府&nbsp;&nbsp;風傳媒",
+    "tags": "大學",
+    "classes": "校務治理與管理",
+    "is_target": "True",
+    "cn_summary": "台灣3所知名大學確定退場！創校60年也停辦，併入國立學校、近11 億校產捐給政府&nbsp;&nbsp;風傳媒",
+    "cn_title": "台灣3所知名大學確定退場！創校60年也停辦，併入國立學校、近11 億校產捐給政府",
+    "cn_classes": "校務治理與管理",
+    "cn_tags": "大學",
+    "source": "風傳媒"
+  },
   "https://www.cna.com.tw/news/ait/202612170068.aspx": {
     "title": "清大攜國際團隊　「超高速攝影機」捕捉分子變化",
     "link": "https://www.cna.com.tw/news/ait/202612170068.aspx",
@@ -3582,21 +3597,6 @@
     "cn_title": "自由開講》讓校園成為台灣淨零轉型的試驗場",
     "cn_classes": "政策與法規",
     "cn_tags": "大學, 大專",
-    "source": "自由時報"
-  },
-  "https://news.ltn.com.tw/news/life/breakingnews/5663593": {
-    "title": "台灣學生稱霸EDA國際賽 台大陽明交大包辦冠亞軍",
-    "link": "https://news.ltn.com.tw/news/life/breakingnews/5663593",
-    "published": "2026-12-05 08:27",
-    "images": [],
-    "summary": "台灣學生揚威國際！被譽為「電子設計自動化（EDA）奧林匹克競賽」的2026年ACM CADathlon國際程式設計競賽，於美國加州聖荷西舉行，全球優秀學生以2人為一組，須在8小...…",
-    "tags": "國立陽明交通大學, 國立臺灣大學",
-    "classes": "學生事務與生活",
-    "is_target": "True",
-    "cn_summary": "台灣學生揚威國際！被譽為「電子設計自動化（EDA）奧林匹克競賽」的2026年ACM CADathlon國際程式設計競賽，於美國加州聖荷西舉行，全球優秀學生以2人為一組，須在8小...…",
-    "cn_title": "台灣學生稱霸EDA國際賽 台大陽明交大包辦冠亞軍",
-    "cn_classes": "學生事務與生活",
-    "cn_tags": "國立陽明交通大學, 國立臺灣大學",
     "source": "自由時報"
   }
 }
