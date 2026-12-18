@@ -29,6 +29,21 @@
     "cn_tags": "淡江大學, 男大生",
     "source": "自由時報"
   },
+  "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBrcV9sRURadFhOT1ZKZmMydkhVQkJYSEwwSEotZ0ZtVEZxUHBIRmtDaEJYeUtxeFdQalVjQTROcDRWMXItOVJIX1NUU3dMdw?oc=5": {
+    "title": "佛光大學註冊率創新高！熟齡服飾闆娘、命理師，30+大人為何搶著回校圓夢？",
+    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBrcV9sRURadFhOT1ZKZmMydkhVQkJYSEwwSEotZ0ZtVEZxUHBIRmtDaEJYeUtxeFdQalVjQTROcDRWMXItOVJIX1NUU3dMdw?oc=5",
+    "published": "2026-12-18 15:55",
+    "images": [],
+    "summary": "佛光大學註冊率創新高！熟齡服飾闆娘、命理師，30+大人為何搶著回校圓夢？&nbsp;&nbsp;天下雜誌",
+    "tags": "佛光大學",
+    "classes": "學生事務與生活",
+    "is_target": "True",
+    "cn_summary": "佛光大學註冊率創新高！熟齡服飾闆娘、命理師，30+大人為何搶著回校圓夢？&nbsp;&nbsp;天下雜誌",
+    "cn_title": "佛光大學註冊率創新高！熟齡服飾闆娘、命理師，30+大人為何搶著回校圓夢？",
+    "cn_classes": "學生事務與生活",
+    "cn_tags": "佛光大學",
+    "source": "天下雜誌"
+  },
   "https://udn.com/news/story/6928/9948779": {
     "title": "政大攜業界引進百萬教育資源 新北市5校、逾百名學童受惠",
     "link": "https://udn.com/news/story/6928/9948779",
@@ -3582,21 +3597,6 @@
     "cn_title": "頂大鼓勵 5年近千生提前畢業",
     "cn_classes": "政策與法規",
     "cn_tags": "國立陽明交通大學, 大學, 學士, 頂大, 學分, 國立臺灣大學",
-    "source": "聯合報"
-  },
-  "https://udn.com/news/story/6928/9923791": {
-    "title": "最快早一年拿學位 頂大近5年間近千名學生提前畢業",
-    "link": "https://udn.com/news/story/6928/9923791",
-    "published": "2026-12-06 22:37",
-    "images": [],
-    "summary": "為了鼓勵成績優秀的學生及早畢業，國內大專校院多設有相關規定，台大與陽明交大表示，只要修畢應修科目與學分、操行成績及格，且完成必要的實習就可申請，近五年間有近千名學生提前畢業。對此，教育部近期也欲修正大學法施行細則第廿條，明列學生符合大學訂定的條件即可提前畢業。",
-    "tags": "國立陽明交通大學, 大學, 頂大, 大專, 學分, 學位, 國立臺灣大學",
-    "classes": "政策與法規",
-    "is_target": "True",
-    "cn_summary": "為了鼓勵成績優秀的學生及早畢業，國內大專校院多設有相關規定，台大與陽明交大表示，只要修畢應修科目與學分、操行成績及格，且完成必要的實習就可申請，近五年間有近千名學生提前畢業。對此，教育部近期也欲修正大學法施行細則第廿條，明列學生符合大學訂定的條件即可提前畢業。",
-    "cn_title": "最快早一年拿學位 頂大近5年間近千名學生提前畢業",
-    "cn_classes": "政策與法規",
-    "cn_tags": "國立陽明交通大學, 大學, 頂大, 大專, 學分, 學位, 國立臺灣大學",
     "source": "聯合報"
   }
 }
