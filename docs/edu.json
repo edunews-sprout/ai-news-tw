@@ -44,6 +44,21 @@
     "cn_tags": "大葉大學",
     "source": "聯合報"
   },
+  "https://www.cna.com.tw/news/aloc/202612210208.aspx": {
+    "title": "東海大學推世界學堂計畫　助弱勢兒童跨越資源落差",
+    "link": "https://www.cna.com.tw/news/aloc/202612210208.aspx",
+    "published": "2026-12-21 17:18",
+    "images": [],
+    "summary": "（中央社記者郝雪卿台中21日電）東海大學今天表示，攜手游榮吉教育基金會推出「世界學堂」計畫，結合親子海外共學，讓孩子與家長共同走進世界，更將部分結餘投入弱勢兒童海外學習基金，協助跨越資源落差。",
+    "tags": "東海大學",
+    "classes": "在地連結與社會責任（USR）",
+    "is_target": "True",
+    "cn_summary": "（中央社記者郝雪卿台中21日電）東海大學今天表示，攜手游榮吉教育基金會推出「世界學堂」計畫，結合親子海外共學，讓孩子與家長共同走進世界，更將部分結餘投入弱勢兒童海外學習基金，協助跨越資源落差。",
+    "cn_title": "東海大學推世界學堂計畫　助弱勢兒童跨越資源落差",
+    "cn_classes": "在地連結與社會責任（USR）",
+    "cn_tags": "東海大學",
+    "source": "中央社"
+  },
   "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1RUGV4YXEwaldWVWpIUk1fMmtPSmt3aHFha0hoMHNidTNwYk1pd29nZm9MTUpTbXptRVl6dmxoOGNlUVlqUGMtdWNFQU9ETzFBbk1HbmQxU0NrN2pTaHdpZnhMSG4wQQ?oc=5": {
     "title": "東海大學攜手游榮吉教育基金會推動「世界學堂」 親子共學走向國際、助弱勢兒童拓展視野",
     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1RUGV4YXEwaldWVWpIUk1fMmtPSmt3aHFha0hoMHNidTNwYk1pd29nZm9MTUpTbXptRVl6dmxoOGNlUVlqUGMtdWNFQU9ETzFBbk1HbmQxU0NrN2pTaHdpZnhMSG4wQQ?oc=5",
@@ -3583,20 +3598,5 @@
     "cn_classes": "校園受社會關注事件",
     "cn_tags": "世新大學, 文化",
     "source": "自由時報"
-  },
-  "https://www.cna.com.tw/news/ahel/202612100099.aspx": {
-    "title": "勞發署中彰投分署推職涯許願池　學生點單精準開課",
-    "link": "https://www.cna.com.tw/news/ahel/202612100099.aspx",
-    "published": "2026-12-10 12:22",
-    "images": [],
-    "summary": "（中央社記者郝雪卿台中10日電）勞動力發展署中彰投分署今天表示，所屬青年職涯發展中心與轄區6所大專院校，合作設立校園Youth Salon據點，推出「職涯許願池」活動，提供「學生點單、精準開課」服務。",
-    "tags": "大專",
-    "classes": "產學合作",
-    "is_target": "True",
-    "cn_summary": "（中央社記者郝雪卿台中10日電）勞動力發展署中彰投分署今天表示，所屬青年職涯發展中心與轄區6所大專院校，合作設立校園Youth Salon據點，推出「職涯許願池」活動，提供「學生點單、精準開課」服務。",
-    "cn_title": "勞發署中彰投分署推職涯許願池　學生點單精準開課",
-    "cn_classes": "產學合作",
-    "cn_tags": "大專",
-    "source": "中央社"
   }
 }
