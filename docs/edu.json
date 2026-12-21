@@ -1,4 +1,19 @@
 {
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1RUGV4YXEwaldWVWpIUk1fMmtPSmt3aHFha0hoMHNidTNwYk1pd29nZm9MTUpTbXptRVl6dmxoOGNlUVlqUGMtdWNFQU9ETzFBbk1HbmQxU0NrN2pTaHdpZnhMSG4wQQ?oc=5": {
+    "title": "東海大學攜手游榮吉教育基金會推動「世界學堂」 親子共學走向國際、助弱勢兒童拓展視野",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1RUGV4YXEwaldWVWpIUk1fMmtPSmt3aHFha0hoMHNidTNwYk1pd29nZm9MTUpTbXptRVl6dmxoOGNlUVlqUGMtdWNFQU9ETzFBbk1HbmQxU0NrN2pTaHdpZnhMSG4wQQ?oc=5",
+    "published": "2026-12-21 16:35",
+    "images": [],
+    "summary": "東海大學攜手游榮吉教育基金會推動「世界學堂」 親子共學走向國際、助弱勢兒童拓展視野- 新消息- Campus&nbsp;&nbsp;中時新聞網",
+    "tags": "東海大學",
+    "classes": "在地連結與社會責任（USR）",
+    "is_target": "True",
+    "cn_summary": "東海大學攜手游榮吉教育基金會推動「世界學堂」 親子共學走向國際、助弱勢兒童拓展視野- 新消息- Campus&nbsp;&nbsp;中時新聞網",
+    "cn_title": "東海大學攜手游榮吉教育基金會推動「世界學堂」 親子共學走向國際、助弱勢兒童拓展視野",
+    "cn_classes": "在地連結與社會責任（USR）",
+    "cn_tags": "東海大學",
+    "source": "中國時報"
+  },
   "https://udn.com/news/story/6904/9953473": {
     "title": "台南發現全球最古老鹹水鱷化石？40萬年前的台灣竟是「鱷魚島」",
     "link": "https://udn.com/news/story/6904/9953473",
@@ -58,6 +73,21 @@
     "cn_classes": "學生事務與生活",
     "cn_tags": "育達科技大學",
     "source": "自由時報"
+  },
+  "https://www.cna.com.tw/news/ahel/202612210158.aspx": {
+    "title": "文化大學校長王子奇涉違規兼課　校方：已提辭呈",
+    "link": "https://www.cna.com.tw/news/ahel/202612210158.aspx",
+    "published": "2026-12-21 15:16",
+    "images": [],
+    "summary": "（中央社記者陳婕翎台北21日電）中國文化大學今天表示，校長王子奇就任前擔任專任教師期間涉及違反校外兼課規定，目前王子奇已向董事會提出辭呈，後續將由學校法人董事會依監督權責及利益迴避原則妥適處理。",
+    "tags": "中國文化大學",
+    "classes": "校園受社會關注事件",
+    "is_target": "True",
+    "cn_summary": "（中央社記者陳婕翎台北21日電）中國文化大學今天表示，校長王子奇就任前擔任專任教師期間涉及違反校外兼課規定，目前王子奇已向董事會提出辭呈，後續將由學校法人董事會依監督權責及利益迴避原則妥適處理。",
+    "cn_title": "文化大學校長王子奇涉違規兼課　校方：已提辭呈",
+    "cn_classes": "校園受社會關注事件",
+    "cn_tags": "中國文化大學",
+    "source": "中央社"
   },
   "https://udn.com/news/story/6928/9953274": {
     "title": "文化大學校長王子奇爆化名補習班兼課 校方：已提出辭呈",
@@ -3568,35 +3598,5 @@
     "cn_classes": "校務治理與管理",
     "cn_tags": "義守大學",
     "source": "中國時報"
-  },
-  "https://udn.com/news/story/6928/9931326": {
-    "title": "克服白血病截肢成馴鷹師 清大生沈利倩獲十大傑出青年、推無障礙地圖",
-    "link": "https://udn.com/news/story/6928/9931326",
-    "published": "2026-12-10 10:11",
-    "images": [],
-    "summary": "國立清華大學學院學士班實驗教育方案學生沈利倩近日獲選第64屆十大傑出青年。她出生時罹患新生兒急性骨髓性白血病，因治療併發症截去右下肢，但她並未因此受限，不僅戴著母親取名為「美人腿」的義肢挑戰跑步、登山與攀樹，國中時更因緣際會成為馴鷹師，走遍全台推廣生命教育，並與校內單位合作建置校園無障礙地圖，期盼讓無障礙環境落實於日常。",
-    "tags": "國立清華大學, 學士",
-    "classes": "學生事務與生活",
-    "is_target": "True",
-    "cn_summary": "國立清華大學學院學士班實驗教育方案學生沈利倩近日獲選第64屆十大傑出青年。她出生時罹患新生兒急性骨髓性白血病，因治療併發症截去右下肢，但她並未因此受限，不僅戴著母親取名為「美人腿」的義肢挑戰跑步、登山與攀樹，國中時更因緣際會成為馴鷹師，走遍全台推廣生命教育，並與校內單位合作建置校園無障礙地圖，期盼讓無障礙環境落實於日常。",
-    "cn_title": "克服白血病截肢成馴鷹師 清大生沈利倩獲十大傑出青年、推無障礙地圖",
-    "cn_classes": "學生事務與生活",
-    "cn_tags": "國立清華大學, 學士",
-    "source": "聯合報"
-  },
-  "https://news.ltn.com.tw/news/life/paper/1781646": {
-    "title": "大學問網站分析／AI百大熱門科系 法律、心理包辦前五名",
-    "link": "https://news.ltn.com.tw/news/life/paper/1781646",
-    "published": "2026-12-10 05:30",
-    "images": [],
-    "summary": "台大哲學從310名躍升146名 〔記者楊綿傑／台北報導〕想學AI只能走資工系？大學問網站分析四四六萬多筆瀏覽資料，將AI人才分為「做AI」、「用AI解決問題」、「監督與解釋AI」三種，發布「二〇二六AI百大熱門科系排行榜」，其中四十九系屬「監督與解釋AI」類別，前五名則由法律、心理科系包辦，而過去…",
-    "tags": "大學, 國立臺灣大學",
-    "classes": "學生事務與生活",
-    "is_target": "True",
-    "cn_summary": "台大哲學從310名躍升146名 〔記者楊綿傑／台北報導〕想學AI只能走資工系？大學問網站分析四四六萬多筆瀏覽資料，將AI人才分為「做AI」、「用AI解決問題」、「監督與解釋AI」三種，發布「二〇二六AI百大熱門科系排行榜」，其中四十九系屬「監督與解釋AI」類別，前五名則由法律、心理科系包辦，而過去…",
-    "cn_title": "大學問網站分析／AI百大熱門科系 法律、心理包辦前五名",
-    "cn_classes": "學生事務與生活",
-    "cn_tags": "大學, 國立臺灣大學",
-    "source": "自由時報"
   }
 }
