@@ -1,4 +1,19 @@
 {
+  "https://news.ltn.com.tw/news/politics/breakingnews/5680206": {
+    "title": "竹市文化局長王翔郁確定回歸大學校園 細數2年9個月成績單",
+    "link": "https://news.ltn.com.tw/news/politics/breakingnews/5680206",
+    "published": "2026-12-22 13:14",
+    "images": [],
+    "summary": "新竹市文化局長王翔郁今天提到將在25日卸下文化局長職務，歸建回校園，並已獲市長高虹安首肯，他也細數2年9個月任期，在新竹的服務，且與文化局最優秀的團隊並肩作戰，讓許多看似不可能...…",
+    "tags": "大學, 文化",
+    "classes": "校務治理與管理",
+    "is_target": "True",
+    "cn_summary": "新竹市文化局長王翔郁今天提到將在25日卸下文化局長職務，歸建回校園，並已獲市長高虹安首肯，他也細數2年9個月任期，在新竹的服務，且與文化局最優秀的團隊並肩作戰，讓許多看似不可能...…",
+    "cn_title": "竹市文化局長王翔郁確定回歸大學校園 細數2年9個月成績單",
+    "cn_classes": "校務治理與管理",
+    "cn_tags": "大學, 文化",
+    "source": "自由時報"
+  },
   "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5mNXJ0T1ZSaXgxN2FGQkZfZDNwV2RwWkJwUllQWnA1Q2FkbHlTcE1Wb0t2djhqSWs1b0ZreDg5MnJrZWdaa3gwUHZ0UlJ1dw?oc=5": {
     "title": "AI什麼都知道，大學教什麼？中正大學校長：拆掉課桌椅吧",
     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5mNXJ0T1ZSaXgxN2FGQkZfZDNwV2RwWkJwUllQWnA1Q2FkbHlTcE1Wb0t2djhqSWs1b0ZreDg5MnJrZWdaa3gwUHZ0UlJ1dw?oc=5",
@@ -3583,20 +3598,5 @@
     "cn_classes": "學術研究與創新",
     "cn_tags": "高等教育, 大葉大學, 碩士, 論文",
     "source": "聯合報"
-  },
-  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9FbjZLNWxLcnlyMGZYeC02ajFhZ0hCaHV4enFpZGJwQ2c1Ym9TY0ZBdVFYdkNpcDlaZW0zRThNX1BzWGp2Mm16UURWT2Vod0JxSW9aUzlKUExfVVF2bkY5ZXRtaXhHZw?oc=5": {
-    "title": "東海大學斥資近1,500萬元導入65台NVIDIA RTX Spark 打造全國首間地端AI教室、AI電腦達622台",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9FbjZLNWxLcnlyMGZYeC02ajFhZ0hCaHV4enFpZGJwQ2c1Ym9TY0ZBdVFYdkNpcDlaZW0zRThNX1BzWGp2Mm16UURWT2Vod0JxSW9aUzlKUExfVVF2bkY5ZXRtaXhHZw?oc=5",
-    "published": "2026-12-10 17:48",
-    "images": [],
-    "summary": "東海大學斥資近1,500萬元導入65台NVIDIA RTX Spark 打造全國首間地端AI教室、AI電腦達622台&nbsp;&nbsp;中時新聞網",
-    "tags": "東海大學",
-    "classes": "校務治理與管理",
-    "is_target": "True",
-    "cn_summary": "東海大學斥資近1,500萬元導入65台NVIDIA RTX Spark 打造全國首間地端AI教室、AI電腦達622台&nbsp;&nbsp;中時新聞網",
-    "cn_title": "東海大學斥資近1,500萬元導入65台NVIDIA RTX Spark 打造全國首間地端AI教室、AI電腦達622台",
-    "cn_classes": "校務治理與管理",
-    "cn_tags": "東海大學",
-    "source": "中國時報"
   }
 }
