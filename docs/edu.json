@@ -1,4 +1,19 @@
 {
+  "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5mNXJ0T1ZSaXgxN2FGQkZfZDNwV2RwWkJwUllQWnA1Q2FkbHlTcE1Wb0t2djhqSWs1b0ZreDg5MnJrZWdaa3gwUHZ0UlJ1dw?oc=5": {
+    "title": "AI什麼都知道，大學教什麼？中正大學校長：拆掉課桌椅吧",
+    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5mNXJ0T1ZSaXgxN2FGQkZfZDNwV2RwWkJwUllQWnA1Q2FkbHlTcE1Wb0t2djhqSWs1b0ZreDg5MnJrZWdaa3gwUHZ0UlJ1dw?oc=5",
+    "published": "2026-12-22 11:30",
+    "images": [],
+    "summary": "AI什麼都知道，大學教什麼？中正大學校長：拆掉課桌椅吧&nbsp;&nbsp;天下雜誌",
+    "tags": "國立中正大學",
+    "classes": "教學與課程",
+    "is_target": "True",
+    "cn_summary": "AI什麼都知道，大學教什麼？中正大學校長：拆掉課桌椅吧&nbsp;&nbsp;天下雜誌",
+    "cn_title": "AI什麼都知道，大學教什麼？中正大學校長：拆掉課桌椅吧",
+    "cn_classes": "教學與課程",
+    "cn_tags": "國立中正大學",
+    "source": "天下雜誌"
+  },
   "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9DTVBNTXVlZVZqOFRkeXVZUlBlWjFXVGUtelJLSEI4U1dzd3pzd0NjeUNEcDRqWDN4TzAyN1pLb3UxVF9qM3EzVmdPbXdGRnBpTkxNN1hnNHZhVGNrbmlKMmtLcmJtZw?oc=5": {
     "title": "跨足半導體與海外職涯東海大學外文系友分享跨域職涯",
     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9DTVBNTXVlZVZqOFRkeXVZUlBlWjFXVGUtelJLSEI4U1dzd3pzd0NjeUNEcDRqWDN4TzAyN1pLb3UxVF9qM3EzVmdPbXdGRnBpTkxNN1hnNHZhVGNrbmlKMmtLcmJtZw?oc=5",
@@ -3583,20 +3598,5 @@
     "cn_classes": "校務治理與管理",
     "cn_tags": "東海大學",
     "source": "中國時報"
-  },
-  "https://www.cna.com.tw/news/ahel/202612100246.aspx": {
-    "title": "東吳大學辦詩詞AI歌曲競賽　考驗聲韻配合與個人觀點",
-    "link": "https://www.cna.com.tw/news/ahel/202612100246.aspx",
-    "published": "2026-12-10 17:32",
-    "images": [],
-    "summary": "（中央社記者陳至中台北10日電）東吳大學與漢光教育基金會合辦「古典詩詞與AI共創當代詩詞歌曲競賽」，評審團發現，AI雖能快速產出旋律與畫面，但MV要能動人，須聲韻與旋律配合，還要融入個人觀點，難以全靠AI。",
-    "tags": "東吳大學",
-    "classes": "學生事務與生活",
-    "is_target": "True",
-    "cn_summary": "（中央社記者陳至中台北10日電）東吳大學與漢光教育基金會合辦「古典詩詞與AI共創當代詩詞歌曲競賽」，評審團發現，AI雖能快速產出旋律與畫面，但MV要能動人，須聲韻與旋律配合，還要融入個人觀點，難以全靠AI。",
-    "cn_title": "東吳大學辦詩詞AI歌曲競賽　考驗聲韻配合與個人觀點",
-    "cn_classes": "學生事務與生活",
-    "cn_tags": "東吳大學",
-    "source": "中央社"
   }
 }
