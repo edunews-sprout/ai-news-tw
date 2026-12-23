@@ -1,4 +1,34 @@
 {
+  "https://news.ltn.com.tw/news/life/breakingnews/5681587": {
+    "title": "吃米也能救地球！雲林「低碳米」超商開賣  碳排減35.6％",
+    "link": "https://news.ltn.com.tw/news/life/breakingnews/5681587",
+    "published": "2026-12-23 16:44",
+    "images": [],
+    "summary": "因應2050淨零排放目標，雲林縣政府攜手中興大學教授林幸助研究團隊，在大埤、二崙測試，確定透過施用益生菌的水稻田減碳效益，每公斤白米的碳排放量降低35.6%。縣府今（23）日宣...…",
+    "tags": "國立中興大學, 教授",
+    "classes": "產學合作",
+    "is_target": "True",
+    "cn_summary": "因應2050淨零排放目標，雲林縣政府攜手中興大學教授林幸助研究團隊，在大埤、二崙測試，確定透過施用益生菌的水稻田減碳效益，每公斤白米的碳排放量降低35.6%。縣府今（23）日宣...…",
+    "cn_title": "吃米也能救地球！雲林「低碳米」超商開賣  碳排減35.6％",
+    "cn_classes": "產學合作",
+    "cn_tags": "國立中興大學, 教授",
+    "source": "自由時報"
+  },
+  "https://news.ltn.com.tw/news/society/breakingnews/5681628": {
+    "title": "警車撞死東吳男大生 三重分局長親上火線道歉：已獲家屬初步諒解",
+    "link": "https://news.ltn.com.tw/news/society/breakingnews/5681628",
+    "published": "2026-12-23 16:36",
+    "images": [],
+    "summary": "21歲東吳大學江姓男大生昨深夜騎車綠燈直行經過新北市三重區光復路一段、興德路口，遭鳴笛闖紅燈的二重派出所巡邏車撞上身亡。針對家屬控訴在醫院無人理會，三重警分局長黃國政今公開...…",
+    "tags": "東吳大學, 男大生",
+    "classes": "校園受社會關注事件",
+    "is_target": "True",
+    "cn_summary": "21歲東吳大學江姓男大生昨深夜騎車綠燈直行經過新北市三重區光復路一段、興德路口，遭鳴笛闖紅燈的二重派出所巡邏車撞上身亡。針對家屬控訴在醫院無人理會，三重警分局長黃國政今公開...…",
+    "cn_title": "警車撞死東吳男大生 三重分局長親上火線道歉：已獲家屬初步諒解",
+    "cn_classes": "校園受社會關注事件",
+    "cn_tags": "東吳大學, 男大生",
+    "source": "自由時報"
+  },
   "https://udn.com/news/story/6925/9958185": {
     "title": "升大學英聽二試明公布成績　2次都考可擇優使用",
     "link": "https://udn.com/news/story/6925/9958185",
@@ -57,6 +87,21 @@
     "cn_title": "AI與跨境犯罪來襲！跨國刑法泰斗激辯「預防犯罪」法治底線",
     "cn_classes": "學術研究與創新",
     "cn_tags": "國立高雄大學",
+    "source": "自由時報"
+  },
+  "https://news.ltn.com.tw/news/society/breakingnews/5681505": {
+    "title": "「我兒子違規嗎？」警車撞死男大生 母哭到癱軟怒控警沒煞車奪命",
+    "link": "https://news.ltn.com.tw/news/society/breakingnews/5681505",
+    "published": "2026-12-23 15:23",
+    "images": [],
+    "summary": "21歲東吳大學江姓男大生昨深夜打工下班返家途中，騎車綠燈直行經過新北市三重區光復路一段、興德路口，遭勤務中的二重派出所巡邏車鳴笛闖紅燈撞上，頭部重創不治。檢警今下午在殯儀館...…",
+    "tags": "東吳大學, 男大生",
+    "classes": "校園受社會關注事件",
+    "is_target": "True",
+    "cn_summary": "21歲東吳大學江姓男大生昨深夜打工下班返家途中，騎車綠燈直行經過新北市三重區光復路一段、興德路口，遭勤務中的二重派出所巡邏車鳴笛闖紅燈撞上，頭部重創不治。檢警今下午在殯儀館...…",
+    "cn_title": "「我兒子違規嗎？」警車撞死男大生 母哭到癱軟怒控警沒煞車奪命",
+    "cn_classes": "校園受社會關注事件",
+    "cn_tags": "東吳大學, 男大生",
     "source": "自由時報"
   },
   "https://udn.com/news/story/6928/9957966": {
@@ -3553,50 +3598,5 @@
     "cn_classes": "學術研究與創新",
     "cn_tags": "中國文化大學, 學測",
     "source": "自由時報"
-  },
-  "https://news.ltn.com.tw/news/life/breakingnews/5672443": {
-    "title": "從來台留學到出任駐台大使 姜康特獲頒銘傳大學傑出外籍校友",
-    "link": "https://news.ltn.com.tw/news/life/breakingnews/5672443",
-    "published": "2026-12-14 16:07",
-    "images": [],
-    "summary": "從外籍留學生到駐台大使！我國友邦聖文森及格瑞那丁駐台大使姜康特（Kenton X. Chance），曾在銘傳大學攻讀學士及碩士學位，畢業後投入新聞傳播及公共事務，今（2026）...…",
-    "tags": "銘傳大學, 學士, 碩士, 學位, 國立臺灣大學",
-    "classes": "學生事務與生活",
-    "is_target": "True",
-    "cn_summary": "從外籍留學生到駐台大使！我國友邦聖文森及格瑞那丁駐台大使姜康特（Kenton X. Chance），曾在銘傳大學攻讀學士及碩士學位，畢業後投入新聞傳播及公共事務，今（2026）...…",
-    "cn_title": "從來台留學到出任駐台大使 姜康特獲頒銘傳大學傑出外籍校友",
-    "cn_classes": "學生事務與生活",
-    "cn_tags": "銘傳大學, 學士, 碩士, 學位, 國立臺灣大學",
-    "source": "自由時報"
-  },
-  "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1tdUxud2NzZWZWem1tTEpJVEw0QkFDNUVZa0R5MjFPWDk1Y2RWcVdYdEtPb1RwRW4zaXpGMlRDN2pGRU9ua0xDOVE0bW5TQQ?oc=5": {
-    "title": "AI 改寫職場分工，讀研究所還是好的投資嗎？國立臺北商業大學：技術會迭代，唯「專業判斷」無可取代",
-    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1tdUxud2NzZWZWem1tTEpJVEw0QkFDNUVZa0R5MjFPWDk1Y2RWcVdYdEtPb1RwRW4zaXpGMlRDN2pGRU9ua0xDOVE0bW5TQQ?oc=5",
-    "published": "2026-12-14 14:54",
-    "images": [],
-    "summary": "AI 改寫職場分工，讀研究所還是好的投資嗎？國立臺北商業大學：技術會迭代，唯「專業判斷」無可取代&nbsp;&nbsp;天下雜誌",
-    "tags": "國立臺北商業大學, 研究所",
-    "classes": "教學與課程",
-    "is_target": "True",
-    "cn_summary": "AI 改寫職場分工，讀研究所還是好的投資嗎？國立臺北商業大學：技術會迭代，唯「專業判斷」無可取代&nbsp;&nbsp;天下雜誌",
-    "cn_title": "AI 改寫職場分工，讀研究所還是好的投資嗎？國立臺北商業大學：技術會迭代，唯「專業判斷」無可取代",
-    "cn_classes": "教學與課程",
-    "cn_tags": "國立臺北商業大學, 研究所",
-    "source": "天下雜誌"
-  },
-  "https://udn.com/news/story/6928/9939138": {
-    "title": "AI助教成大學新日常！中華大學全校啟用 從課業解惑走向職涯規畫",
-    "link": "https://udn.com/news/story/6928/9939138",
-    "published": "2026-12-14 14:30",
-    "images": [],
-    "summary": "大學生下課後有疑問，隨時都有AI助教解惑！中華大學全面導入生成式AI教學助理，截至11月全校教師啟用率達100%，逾8成教師讓AI依據教材回答問題，還能透過後台掌握學生最常卡關的地方，調整授課內容。",
-    "tags": "中華大學, 大學生, 國立成功大學",
-    "classes": "教學與課程",
-    "is_target": "True",
-    "cn_summary": "大學生下課後有疑問，隨時都有AI助教解惑！中華大學全面導入生成式AI教學助理，截至11月全校教師啟用率達100%，逾8成教師讓AI依據教材回答問題，還能透過後台掌握學生最常卡關的地方，調整授課內容。",
-    "cn_title": "AI助教成大學新日常！中華大學全校啟用 從課業解惑走向職涯規畫",
-    "cn_classes": "教學與課程",
-    "cn_tags": "中華大學, 大學生, 國立成功大學",
-    "source": "聯合報"
   }
 }
