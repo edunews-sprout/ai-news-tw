@@ -1,4 +1,19 @@
 {
+  "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5JM2kzeHdlT0x3dWs3aUNrVlljRWloeGNRX3lpQVFCSERVYXgybklwY2o1aUFxUmxDcU1wYnA0NW9EVDJlSUJYTVhxQlRGT2pCV0ZBYQ?oc=5": {
+    "title": "誇大懲處、無視脈絡：當校園行政調查失控，誰來保障被「有罪推定」的老師？",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5JM2kzeHdlT0x3dWs3aUNrVlljRWloeGNRX3lpQVFCSERVYXgybklwY2o1aUFxUmxDcU1wYnA0NW9EVDJlSUJYTVhxQlRGT2pCV0ZBYQ?oc=5",
+    "published": "2026-12-23 07:58",
+    "images": [],
+    "summary": "誇大懲處、無視脈絡：當校園行政調查失控，誰來保障被「有罪推定」的老師？&nbsp;&nbsp;TNL The News Lens 關鍵評論網",
+    "tags": "",
+    "classes": "校園受社會關注事件",
+    "is_target": "True",
+    "cn_summary": "誇大懲處、無視脈絡：當校園行政調查失控，誰來保障被「有罪推定」的老師？&nbsp;&nbsp;TNL The News Lens 關鍵評論網",
+    "cn_title": "誇大懲處、無視脈絡：當校園行政調查失控，誰來保障被「有罪推定」的老師？",
+    "cn_classes": "校園受社會關注事件",
+    "cn_tags": "",
+    "source": "關鍵評論網"
+  },
   "https://udn.com/news/story/6928/9956618": {
     "title": "亞大拚算力 打造AI練功坊",
     "link": "https://udn.com/news/story/6928/9956618",
@@ -3583,20 +3598,5 @@
     "cn_classes": "政策與法規",
     "cn_tags": "大學, 學術, 論文, 大專",
     "source": "聯合報"
-  },
-  "https://news.ltn.com.tw/news/life/breakingnews/5670391": {
-    "title": "歷年新高！美國國家發明學院新科院士 台灣3學者獲選 與加拿大並列海外最多",
-    "link": "https://news.ltn.com.tw/news/life/breakingnews/5670391",
-    "published": "2026-12-11 20:37",
-    "images": [],
-    "summary": "美國國家發明學院（NAI）近日公布新科院士名單，此次共有來自全球16個國家的258位發明家獲選，我國則有包括台大電機系特聘教授張耀文、台北醫學大學講座教授王惠鈞、陽明交通大學講...…",
-    "tags": "國立陽明交通大學, 教授, 國立臺灣大學, 北醫",
-    "classes": "學術研究與創新",
-    "is_target": "True",
-    "cn_summary": "美國國家發明學院（NAI）近日公布新科院士名單，此次共有來自全球16個國家的258位發明家獲選，我國則有包括台大電機系特聘教授張耀文、台北醫學大學講座教授王惠鈞、陽明交通大學講...…",
-    "cn_title": "歷年新高！美國國家發明學院新科院士 台灣3學者獲選 與加拿大並列海外最多",
-    "cn_classes": "學術研究與創新",
-    "cn_tags": "國立陽明交通大學, 教授, 國立臺灣大學, 北醫",
-    "source": "自由時報"
   }
 }
