@@ -1,4 +1,19 @@
 {
+  "https://news.ltn.com.tw/news/life/breakingnews/5681038": {
+    "title": "惠蓀林場廚餘變黃金 黑水虻養出森活健康雞下彩蛋",
+    "link": "https://news.ltn.com.tw/news/life/breakingnews/5681038",
+    "published": "2026-12-23 09:16",
+    "images": [],
+    "summary": "廚餘也能成為森林循環經濟的一環！中興大學農業暨自然資源學院實驗林管理處於惠蓀林場設置林下友善養雞試驗場，結合黑水虻生物轉化技術與林下友善飼養，將林場餐飲服務所產生的廚餘轉化為可...…",
+    "tags": "國立中興大學",
+    "classes": "產學合作",
+    "is_target": "True",
+    "cn_summary": "廚餘也能成為森林循環經濟的一環！中興大學農業暨自然資源學院實驗林管理處於惠蓀林場設置林下友善養雞試驗場，結合黑水虻生物轉化技術與林下友善飼養，將林場餐飲服務所產生的廚餘轉化為可...…",
+    "cn_title": "惠蓀林場廚餘變黃金 黑水虻養出森活健康雞下彩蛋",
+    "cn_classes": "產學合作",
+    "cn_tags": "國立中興大學",
+    "source": "自由時報"
+  },
   "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5JM2kzeHdlT0x3dWs3aUNrVlljRWloeGNRX3lpQVFCSERVYXgybklwY2o1aUFxUmxDcU1wYnA0NW9EVDJlSUJYTVhxQlRGT2pCV0ZBYQ?oc=5": {
     "title": "誇大懲處、無視脈絡：當校園行政調查失控，誰來保障被「有罪推定」的老師？",
     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5JM2kzeHdlT0x3dWs3aUNrVlljRWloeGNRX3lpQVFCSERVYXgybklwY2o1aUFxUmxDcU1wYnA0NW9EVDJlSUJYTVhxQlRGT2pCV0ZBYQ?oc=5",
@@ -3583,20 +3598,5 @@
     "cn_classes": "國際交流與合作",
     "cn_tags": "研究生, 博士生, 學術, 文化",
     "source": "自由時報"
-  },
-  "https://udn.com/news/story/6885/9935299": {
-    "title": "國科會系統遭駭 限制境外IP連線",
-    "link": "https://udn.com/news/story/6885/9935299",
-    "published": "2026-12-12 00:00",
-    "images": [],
-    "summary": "每年底大專校院教師忙於申請國科會專題研究計畫，攸關來年研究經費、論文及升等，有大學教師反映，國科會學術服務系統近期頻當機，待系統陸續恢復，卻發現先前上傳資料消失，或可看見他人研究計畫、申請金額及個資，憂心學術機密外流。國科會證實，系統遭駭客攻擊，目前已限制境外ＩＰ連線，並將數位跡證送交司法機關偵辦。",
-    "tags": "大學, 學術, 論文, 大專",
-    "classes": "政策與法規",
-    "is_target": "True",
-    "cn_summary": "每年底大專校院教師忙於申請國科會專題研究計畫，攸關來年研究經費、論文及升等，有大學教師反映，國科會學術服務系統近期頻當機，待系統陸續恢復，卻發現先前上傳資料消失，或可看見他人研究計畫、申請金額及個資，憂心學術機密外流。國科會證實，系統遭駭客攻擊，目前已限制境外ＩＰ連線，並將數位跡證送交司法機關偵辦。",
-    "cn_title": "國科會系統遭駭 限制境外IP連線",
-    "cn_classes": "政策與法規",
-    "cn_tags": "大學, 學術, 論文, 大專",
-    "source": "聯合報"
   }
 }
