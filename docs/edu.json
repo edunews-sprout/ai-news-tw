@@ -44,6 +44,21 @@
     "cn_tags": "國立中興大學",
     "source": "自由時報"
   },
+  "https://news.ltn.com.tw/news/Yunlin/paper/1783484": {
+    "title": "用益生菌技術減碳 雲林低碳米開賣",
+    "link": "https://news.ltn.com.tw/news/Yunlin/paper/1783484",
+    "published": "2026-12-24 05:30",
+    "images": [],
+    "summary": "〔記者黃淑莉／雲林報導〕雲林縣府攜手中興大學研究團隊，透過水稻田施用複合益生菌技術，成功降低種植過程中的甲烷排放，經測試每公斤白米碳排放量減少卅五．六％，產量還增加三成，雲林低碳米昨天在全家便利商店開賣。縣府呼籲消費者多購買支持農業減碳，目前五公頃示範，明年將擴大至廿公頃。 雲林是國內重要稻米產區…",
+    "tags": "國立中興大學",
+    "classes": "產學合作",
+    "is_target": "True",
+    "cn_summary": "〔記者黃淑莉／雲林報導〕雲林縣府攜手中興大學研究團隊，透過水稻田施用複合益生菌技術，成功降低種植過程中的甲烷排放，經測試每公斤白米碳排放量減少卅五．六％，產量還增加三成，雲林低碳米昨天在全家便利商店開賣。縣府呼籲消費者多購買支持農業減碳，目前五公頃示範，明年將擴大至廿公頃。 雲林是國內重要稻米產區…",
+    "cn_title": "用益生菌技術減碳 雲林低碳米開賣",
+    "cn_classes": "產學合作",
+    "cn_tags": "國立中興大學",
+    "source": "自由時報"
+  },
   "https://news.ltn.com.tw/news/society/breakingnews/5682015": {
     "title": "男大生遭警車闖紅燈撞死 女友悲慟：沒辦法相信你離開我了",
     "link": "https://news.ltn.com.tw/news/society/breakingnews/5682015",
@@ -3583,20 +3598,5 @@
     "cn_classes": "教學與課程",
     "cn_tags": "國立陽明交通大學, 大專",
     "source": "聯合報"
-  },
-  "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5DZ3B4cnZZdEt3a0pITi1rbjJjUWpMRXRvOHAwaThuS1FwTDFCMGN6RUJhak5ET2JLTTVwVU4tcTY5MXZqeVF5d185eUNZNHltNjk1ZlJoVQ?oc=5": {
-    "title": "S3 EP452 ／【ESG共好圈】還沒畢業就被航空業搶訂、校友拚出千萬年薪！朝陽科大如何做到畢業即就業？ ft.朝陽科技大學校長鄭道明",
-    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5DZ3B4cnZZdEt3a0pITi1rbjJjUWpMRXRvOHAwaThuS1FwTDFCMGN6RUJhak5ET2JLTTVwVU4tcTY5MXZqeVF5d185eUNZNHltNjk1ZlJoVQ?oc=5",
-    "published": "2026-12-15 10:11",
-    "images": [],
-    "summary": "S3 EP452 ／【ESG共好圈】還沒畢業就被航空業搶訂、校友拚出千萬年薪！朝陽科大如何做到畢業即就業？ ft.朝陽科技大學校長鄭道明&nbsp;&nbsp;遠見雜誌",
-    "tags": "朝陽科技大學, 朝陽科大",
-    "classes": "學生事務與生活",
-    "is_target": "True",
-    "cn_summary": "S3 EP452 ／【ESG共好圈】還沒畢業就被航空業搶訂、校友拚出千萬年薪！朝陽科大如何做到畢業即就業？ ft.朝陽科技大學校長鄭道明&nbsp;&nbsp;遠見雜誌",
-    "cn_title": "S3 EP452 ／【ESG共好圈】還沒畢業就被航空業搶訂、校友拚出千萬年薪！朝陽科大如何做到畢業即就業？ ft.朝陽科技大學校長鄭道明",
-    "cn_classes": "學生事務與生活",
-    "cn_tags": "朝陽科技大學, 朝陽科大",
-    "source": "遠見雜誌"
   }
 }
