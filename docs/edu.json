@@ -314,6 +314,21 @@
     "cn_tags": "國立中興大學, 大學生, 教授",
     "source": "自由時報"
   },
+  "https://news.google.com/rss/articles/CBMiTkFVX3lxTE44dFQ2X1JtaHRTak4yaW81ay1NaVlqM1pCYXJxWDVNMzNDQjFZMHIzV3V1RTRxWGxZbk1VYThMWnVpb3JZQURiLTl4V3hIUQ?oc=5": {
+    "title": "營建ESG轉型加速 久年機構簽約台北大學 旗下建案每坪60萬創三峽紀錄",
+    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE44dFQ2X1JtaHRTak4yaW81ay1NaVlqM1pCYXJxWDVNMzNDQjFZMHIzV3V1RTRxWGxZbk1VYThMWnVpb3JZQURiLTl4V3hIUQ?oc=5",
+    "published": "2026-12-24 13:51",
+    "images": [],
+    "summary": "營建ESG轉型加速 久年機構簽約台北大學 旗下建案每坪60萬創三峽紀錄 | 唐可欣 | 品味生活&nbsp;&nbsp;風傳媒",
+    "tags": "國立臺北大學",
+    "classes": "產學合作",
+    "is_target": "True",
+    "cn_summary": "營建ESG轉型加速 久年機構簽約台北大學 旗下建案每坪60萬創三峽紀錄 | 唐可欣 | 品味生活&nbsp;&nbsp;風傳媒",
+    "cn_title": "營建ESG轉型加速 久年機構簽約台北大學 旗下建案每坪60萬創三峽紀錄",
+    "cn_classes": "產學合作",
+    "cn_tags": "國立臺北大學",
+    "source": "風傳媒"
+  },
   "https://news.ltn.com.tw/news/life/breakingnews/5682603": {
     "title": "台大醫院傳年輕醫師不幸事件　院方：全力救治中",
     "link": "https://news.ltn.com.tw/news/life/breakingnews/5682603",
@@ -3583,20 +3598,5 @@
     "cn_classes": "產學合作",
     "cn_tags": "國立臺灣大學",
     "source": "中央社"
-  },
-  "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0zSXpVMGlkbGlxN3R1dnFxNTcwY1YzLWRQMnBxczRfT1VONTJFV0dVTElZTE5DaFFkQzZWY0JJSjFHRHZhX1dCYW9vWnZsdw?oc=5": {
-    "title": "從受助學生到輔導夥伴！義守大學國際教育獲肯定 校友回流傳承跨文化關懷",
-    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0zSXpVMGlkbGlxN3R1dnFxNTcwY1YzLWRQMnBxczRfT1VONTJFV0dVTElZTE5DaFFkQzZWY0JJSjFHRHZhX1dCYW9vWnZsdw?oc=5",
-    "published": "2026-12-17 10:13",
-    "images": [],
-    "summary": "從受助學生到輔導夥伴！義守大學國際教育獲肯定 校友回流傳承跨文化關懷 | 徐炳文 | 地方新聞&nbsp;&nbsp;風傳媒",
-    "tags": "義守大學, 文化",
-    "classes": "學生事務與生活",
-    "is_target": "True",
-    "cn_summary": "從受助學生到輔導夥伴！義守大學國際教育獲肯定 校友回流傳承跨文化關懷 | 徐炳文 | 地方新聞&nbsp;&nbsp;風傳媒",
-    "cn_title": "從受助學生到輔導夥伴！義守大學國際教育獲肯定 校友回流傳承跨文化關懷",
-    "cn_classes": "學生事務與生活",
-    "cn_tags": "義守大學, 文化",
-    "source": "風傳媒"
   }
 }
