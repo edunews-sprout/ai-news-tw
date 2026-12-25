@@ -1,4 +1,19 @@
 {
+  "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1Lcm9nX1VrMzlNdGJFY0NDUkd0OGloc0lBV1NNZHdnMmlhRHBUT2JNUHVDeXBHdm5INUlvN3BtZEhmNnZKbDl6MmlVMU5EQ2dkNzVFTlRKTQ?oc=5": {
+    "title": "S3 EP458 ／【未來人才】擁有全台最多標準化病人，馬偕醫大如何教出AI取代不了的好醫師？ ft.馬偕醫學大學校長葉宏一",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1Lcm9nX1VrMzlNdGJFY0NDUkd0OGloc0lBV1NNZHdnMmlhRHBUT2JNUHVDeXBHdm5INUlvN3BtZEhmNnZKbDl6MmlVMU5EQ2dkNzVFTlRKTQ?oc=5",
+    "published": "2026-12-25 12:52",
+    "images": [],
+    "summary": "S3 EP458 ／【未來人才】擁有全台最多標準化病人，馬偕醫大如何教出AI取代不了的好醫師？ ft.馬偕醫學大學校長葉宏一&nbsp;&nbsp;遠見雜誌",
+    "tags": "馬偕醫學, 大學",
+    "classes": "教學與課程",
+    "is_target": "True",
+    "cn_summary": "S3 EP458 ／【未來人才】擁有全台最多標準化病人，馬偕醫大如何教出AI取代不了的好醫師？ ft.馬偕醫學大學校長葉宏一&nbsp;&nbsp;遠見雜誌",
+    "cn_title": "S3 EP458 ／【未來人才】擁有全台最多標準化病人，馬偕醫大如何教出AI取代不了的好醫師？ ft.馬偕醫學大學校長葉宏一",
+    "cn_classes": "教學與課程",
+    "cn_tags": "馬偕醫學, 大學",
+    "source": "遠見雜誌"
+  },
   "https://udn.com/news/story/6929/9961828": {
     "title": "從風機科普走進魚塭製風機推廣能源教育 南台科大陳宥任獲永續教育獎",
     "link": "https://udn.com/news/story/6929/9961828",
@@ -3582,21 +3597,6 @@
     "cn_title": "盼揪出罹癌、失智風險！ 中研院攜台大建亞洲最大蛋白質體庫",
     "cn_classes": "產學合作",
     "cn_tags": "國立臺灣大學",
-    "source": "自由時報"
-  },
-  "https://news.ltn.com.tw/news/life/breakingnews/5675347": {
-    "title": "民眾黨向北大索資查沈伯洋惹議  台大校長說話了",
-    "link": "https://news.ltn.com.tw/news/life/breakingnews/5675347",
-    "published": "2026-12-17 10:52",
-    "images": [],
-    "summary": "民眾黨立法院黨團前天發函國立台北大學，要求提供民進黨立委沈伯洋任教期間的校外兼職及研究計畫等資料，限今（17）日中午前回覆，引發國會向大學索資是否有違大學自主爭議。國立台灣大學...…",
-    "tags": "國立臺灣大學, 國立臺北大學",
-    "classes": "校園受社會關注事件",
-    "is_target": "True",
-    "cn_summary": "民眾黨立法院黨團前天發函國立台北大學，要求提供民進黨立委沈伯洋任教期間的校外兼職及研究計畫等資料，限今（17）日中午前回覆，引發國會向大學索資是否有違大學自主爭議。國立台灣大學...…",
-    "cn_title": "民眾黨向北大索資查沈伯洋惹議  台大校長說話了",
-    "cn_classes": "校園受社會關注事件",
-    "cn_tags": "國立臺灣大學, 國立臺北大學",
     "source": "自由時報"
   }
 }
