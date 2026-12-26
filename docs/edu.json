@@ -1,4 +1,19 @@
 {
+  "https://news.ltn.com.tw/news/life/paper/1783692": {
+    "title": "公館聖誕季 音樂會演繹胡桃鉗",
+    "link": "https://news.ltn.com.tw/news/life/paper/1783692",
+    "published": "2026-12-26 05:30",
+    "images": [],
+    "summary": "〔記者孫唯容／台北報導〕「公館聖誕季—誕願與你奇遇水博」壓軸音樂會昨晚盛大演出，由知名指揮家葉樹涵教授，率領國立台灣師範大學管樂隊，攜手師大芭蕾舞社共同演出經典芭蕾舞劇《胡桃鉗》，現場大小朋友沈浸在浪漫音樂劇中。 自來水園區昨全天免費入園，傍晚五點起就擠滿大小朋友，在滿是耶誕燈飾的園區內合影，小朋…",
+    "tags": "大學, 教授, 國立臺灣師範大學",
+    "classes": "學生事務與生活",
+    "is_target": "True",
+    "cn_summary": "〔記者孫唯容／台北報導〕「公館聖誕季—誕願與你奇遇水博」壓軸音樂會昨晚盛大演出，由知名指揮家葉樹涵教授，率領國立台灣師範大學管樂隊，攜手師大芭蕾舞社共同演出經典芭蕾舞劇《胡桃鉗》，現場大小朋友沈浸在浪漫音樂劇中。 自來水園區昨全天免費入園，傍晚五點起就擠滿大小朋友，在滿是耶誕燈飾的園區內合影，小朋…",
+    "cn_title": "公館聖誕季 音樂會演繹胡桃鉗",
+    "cn_classes": "學生事務與生活",
+    "cn_tags": "大學, 教授, 國立臺灣師範大學",
+    "source": "自由時報"
+  },
   "https://news.ltn.com.tw/news/life/breakingnews/5683998": {
     "title": "從課堂走進民俗信仰  嘉大「家將文化體驗數位課程」秀成果",
     "link": "https://news.ltn.com.tw/news/life/breakingnews/5683998",
@@ -3583,20 +3598,5 @@
     "cn_classes": "產學合作",
     "cn_tags": "中華醫大, 科大",
     "source": "聯合報"
-  },
-  "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9oTTRLcXFyVzJCV0x3alRKM0JrZXFMVVZZZ1lVNnpGcTl2b3QzQWVmVGU4dF9HRU5KcWpwcUZkNjYyVnB6emRheDR0MVNiZW1x?oc=5": {
-    "title": "台灣3所知名大學確定退場！創校60年也停辦，併入國立學校、近11 億校產捐給政府",
-    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9oTTRLcXFyVzJCV0x3alRKM0JrZXFMVVZZZ1lVNnpGcTl2b3QzQWVmVGU4dF9HRU5KcWpwcUZkNjYyVnB6emRheDR0MVNiZW1x?oc=5",
-    "published": "2026-12-17 11:21",
-    "images": [],
-    "summary": "台灣3所知名大學確定退場！創校60年也停辦，併入國立學校、近11 億校產捐給政府&nbsp;&nbsp;風傳媒",
-    "tags": "大學",
-    "classes": "校務治理與管理",
-    "is_target": "True",
-    "cn_summary": "台灣3所知名大學確定退場！創校60年也停辦，併入國立學校、近11 億校產捐給政府&nbsp;&nbsp;風傳媒",
-    "cn_title": "台灣3所知名大學確定退場！創校60年也停辦，併入國立學校、近11 億校產捐給政府",
-    "cn_classes": "校務治理與管理",
-    "cn_tags": "大學",
-    "source": "風傳媒"
   }
 }
