@@ -1,4 +1,19 @@
 {
+  "https://news.ltn.com.tw/news/life/breakingnews/5686056": {
+    "title": "台大年輕醫師不幸事件　衛福部發文盼院方加強支持",
+    "link": "https://news.ltn.com.tw/news/life/breakingnews/5686056",
+    "published": "2026-12-28 17:30",
+    "images": [],
+    "summary": "台大醫院發生年輕醫師不幸事件，衛福部今天下午正式發文台大醫院，未特別設定回報期限，盼院方加強對事件相關人員的關懷支持，落實畢業後一般醫學訓練（PGY）醫師導師機制。 台大醫院院內23日發出...…",
+    "tags": "國立臺灣大學",
+    "classes": "校園受社會關注事件",
+    "is_target": "True",
+    "cn_summary": "台大醫院發生年輕醫師不幸事件，衛福部今天下午正式發文台大醫院，未特別設定回報期限，盼院方加強對事件相關人員的關懷支持，落實畢業後一般醫學訓練（PGY）醫師導師機制。 台大醫院院內23日發出...…",
+    "cn_title": "台大年輕醫師不幸事件　衛福部發文盼院方加強支持",
+    "cn_classes": "校園受社會關注事件",
+    "cn_tags": "國立臺灣大學",
+    "source": "自由時報"
+  },
   "https://news.ltn.com.tw/news/life/breakingnews/5686044": {
     "title": "台大攜手仁寶成立聯合研發中心 布局量子運算關鍵技術",
     "link": "https://news.ltn.com.tw/news/life/breakingnews/5686044",
@@ -13,6 +28,21 @@
     "cn_classes": "產學合作",
     "cn_tags": "國立臺灣大學",
     "source": "自由時報"
+  },
+  "https://udn.com/news/story/6929/9966728": {
+    "title": "虎科大廖敦如深耕藝術教育逾31年 成果卓著獲教育部藝術教育貢獻獎",
+    "link": "https://udn.com/news/story/6929/9966728",
+    "published": "2026-12-28 17:16",
+    "images": [],
+    "summary": "雲林縣虎尾科技大學多媒體設計系教授廖敦如，榮獲第13屆教育部藝術教育貢獻獎「教學傑出獎」，成為本屆全國六位教學傑出獎得主之一，接受教育部頒獎，並以專刊「藝術教育社會實踐的先鋒者」表揚其卓越貢獻。",
+    "tags": "科技大學, 國立虎尾科技大學, 教授",
+    "classes": "學術研究與創新",
+    "is_target": "True",
+    "cn_summary": "雲林縣虎尾科技大學多媒體設計系教授廖敦如，榮獲第13屆教育部藝術教育貢獻獎「教學傑出獎」，成為本屆全國六位教學傑出獎得主之一，接受教育部頒獎，並以專刊「藝術教育社會實踐的先鋒者」表揚其卓越貢獻。",
+    "cn_title": "虎科大廖敦如深耕藝術教育逾31年 成果卓著獲教育部藝術教育貢獻獎",
+    "cn_classes": "學術研究與創新",
+    "cn_tags": "科技大學, 國立虎尾科技大學, 教授",
+    "source": "聯合報"
   },
   "https://udn.com/news/story/6925/9966704": {
     "title": "特殊選才上榜海大！越南二代不讀明星高中選養殖科 背後原因超暖",
@@ -314,6 +344,21 @@
     "cn_tags": "大學, 大專",
     "source": "聯合報"
   },
+  "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9wN29ZdXlvZjY4YUt6WkZIalRFR19EUUk1WmxPTTNpTFBEUXJDaDNrYzB2VDdLUm5DTC1Uc1o2enlTbHJSRE8zY0FxUzBFWGxY?oc=5": {
+    "title": "台灣2所國立大學要合併了！最快2028年正式掛牌，新校名/併校進度/ 退場學校一次看",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9wN29ZdXlvZjY4YUt6WkZIalRFR19EUUk1WmxPTTNpTFBEUXJDaDNrYzB2VDdLUm5DTC1Uc1o2enlTbHJSRE8zY0FxUzBFWGxY?oc=5",
+    "published": "2026-12-28 10:15",
+    "images": [],
+    "summary": "台灣2所國立大學要合併了！最快2028年正式掛牌，新校名/併校進度/ 退場學校一次看&nbsp;&nbsp;風傳媒",
+    "tags": "國立大學",
+    "classes": "校務治理與管理",
+    "is_target": "True",
+    "cn_summary": "台灣2所國立大學要合併了！最快2028年正式掛牌，新校名/併校進度/ 退場學校一次看&nbsp;&nbsp;風傳媒",
+    "cn_title": "台灣2所國立大學要合併了！最快2028年正式掛牌，新校名/併校進度/ 退場學校一次看",
+    "cn_classes": "校務治理與管理",
+    "cn_tags": "國立大學",
+    "source": "風傳媒"
+  },
   "https://udn.com/news/story/6928/9965632": {
     "title": "汽車科學生錄取成大台灣文學系 僑泰高中洪博軒成功圓夢",
     "link": "https://udn.com/news/story/6928/9965632",
@@ -403,6 +448,21 @@
     "cn_classes": "政策與法規",
     "cn_tags": "大學, 大專, 實踐",
     "source": "聯合報"
+  },
+  "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1tc2c1cnREYmFFNjc3SGRkQkQ3RUZRTWlvWTFucVNnem9vdWFvaFAybVpaWG9SczZfVDg3V0hUU0dOYVJoZzZpNV9kZU1GZw?oc=5": {
+    "title": "迎向政大新百年！許先越領軍EMBA校友會，從事業共創、人才傳承到社會共好",
+    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1tc2c1cnREYmFFNjc3SGRkQkQ3RUZRTWlvWTFucVNnem9vdWFvaFAybVpaWG9SczZfVDg3V0hUU0dOYVJoZzZpNV9kZU1GZw?oc=5",
+    "published": "2026-12-28 00:00",
+    "images": [],
+    "summary": "迎向政大新百年！許先越領軍EMBA校友會，從事業共創、人才傳承到社會共好&nbsp;&nbsp;遠見雜誌",
+    "tags": "國立政治大學",
+    "classes": "學生事務與生活",
+    "is_target": "True",
+    "cn_summary": "迎向政大新百年！許先越領軍EMBA校友會，從事業共創、人才傳承到社會共好&nbsp;&nbsp;遠見雜誌",
+    "cn_title": "迎向政大新百年！許先越領軍EMBA校友會，從事業共創、人才傳承到社會共好",
+    "cn_classes": "學生事務與生活",
+    "cn_tags": "國立政治大學",
+    "source": "遠見雜誌"
   },
   "https://news.ltn.com.tw/news/life/breakingnews/5685196": {
     "title": "北科大產學合作AI自主無人機  首屆總統盃競賽唯一奪冠",
@@ -3537,66 +3597,6 @@
     "cn_title": "澎湖優鮮！箱網養殖魚 變身一道道美食",
     "cn_classes": "產學合作",
     "cn_tags": "國立澎湖科技大學, 教授, 大專",
-    "source": "自由時報"
-  },
-  "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBwamVBTnc0RXQzTFZCWTVpT3dHcmdtVlJNZWRUckFLUGdLWW9WWnRGVkt1R080TVFOSjN0QkFsTG9CWHlUd1dqdzVVam5Ha3R3cjlWS2pQeFR5bVctQjNkVWluV3REZw?oc=5": {
-    "title": "南華大學承辦教育部生命教育頒獎典禮表揚全國推動典範、深化生命教育實踐",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBwamVBTnc0RXQzTFZCWTVpT3dHcmdtVlJNZWRUckFLUGdLWW9WWnRGVkt1R080TVFOSjN0QkFsTG9CWHlUd1dqdzVVam5Ha3R3cjlWS2pQeFR5bVctQjNkVWluV3REZw?oc=5",
-    "published": "2026-12-18 19:55",
-    "images": [],
-    "summary": "南華大學承辦教育部生命教育頒獎典禮表揚全國推動典範、深化生命教育實踐- 新消息- Campus&nbsp;&nbsp;中時新聞網",
-    "tags": "南華大學, 實踐",
-    "classes": "在地連結與社會責任（USR）",
-    "is_target": "True",
-    "cn_summary": "南華大學承辦教育部生命教育頒獎典禮表揚全國推動典範、深化生命教育實踐- 新消息- Campus&nbsp;&nbsp;中時新聞網",
-    "cn_title": "南華大學承辦教育部生命教育頒獎典禮表揚全國推動典範、深化生命教育實踐",
-    "cn_classes": "在地連結與社會責任（USR）",
-    "cn_tags": "南華大學, 實踐",
-    "source": "中國時報"
-  },
-  "https://www.cna.com.tw/news/ahel/202612180283.aspx": {
-    "title": "政大與業界產學合作　提供新北5校教材教具",
-    "link": "https://www.cna.com.tw/news/ahel/202612180283.aspx",
-    "published": "2026-12-18 18:17",
-    "images": [],
-    "summary": "（中央社記者陳至中台北18日電）政治大學與翊銘科技教育集團合作，透過產學合作引進價值新台幣100萬元的資源，提供新北市5所國小教材及教具，預計超過100名學童受惠。",
-    "tags": "產學合作, 國立政治大學",
-    "classes": "產學合作",
-    "is_target": "True",
-    "cn_summary": "（中央社記者陳至中台北18日電）政治大學與翊銘科技教育集團合作，透過產學合作引進價值新台幣100萬元的資源，提供新北市5所國小教材及教具，預計超過100名學童受惠。",
-    "cn_title": "政大與業界產學合作　提供新北5校教材教具",
-    "cn_classes": "產學合作",
-    "cn_tags": "產學合作, 國立政治大學",
-    "source": "中央社"
-  },
-  "https://udn.com/news/story/6928/9948829": {
-    "title": "不因AI便利放棄思辨 彰師大、輔大奪大專倫理競賽雙料首獎",
-    "link": "https://udn.com/news/story/6928/9948829",
-    "published": "2026-12-18 16:09",
-    "images": [],
-    "summary": "企業用AI，倫理底線在哪？全國181支大專隊伍在第十六屆倫理個案分析暨微電影競賽中交出解答：彰化師大團隊剖析AI與隱私的衝突，輔大團隊以微電影揭露AI代言誤導，分獲兩組首獎。",
-    "tags": "國立彰化師範大學, 大專, 輔仁大學",
-    "classes": "學生事務與生活",
-    "is_target": "True",
-    "cn_summary": "企業用AI，倫理底線在哪？全國181支大專隊伍在第十六屆倫理個案分析暨微電影競賽中交出解答：彰化師大團隊剖析AI與隱私的衝突，輔大團隊以微電影揭露AI代言誤導，分獲兩組首獎。",
-    "cn_title": "不因AI便利放棄思辨 彰師大、輔大奪大專倫理競賽雙料首獎",
-    "cn_classes": "學生事務與生活",
-    "cn_tags": "國立彰化師範大學, 大專, 輔仁大學",
-    "source": "聯合報"
-  },
-  "https://news.ltn.com.tw/news/society/breakingnews/5676962": {
-    "title": "印尼籍男大生上課突昏迷倒地  2熱心同學放棄小考CPR救回一命",
-    "link": "https://news.ltn.com.tw/news/society/breakingnews/5676962",
-    "published": "2026-12-18 16:00",
-    "images": [],
-    "summary": "50多歲的印尼籍男大生今上午7時許行經新北市淡水區淡江大學校園，準備前往覺生綜合大樓上課途中，疑因心血管疾病發作突然昏迷倒地、頭部撞地受傷。一旁2名同學見狀立刻衝上前實施CPR...…",
-    "tags": "淡江大學, 男大生",
-    "classes": "校園受社會關注事件",
-    "is_target": "True",
-    "cn_summary": "50多歲的印尼籍男大生今上午7時許行經新北市淡水區淡江大學校園，準備前往覺生綜合大樓上課途中，疑因心血管疾病發作突然昏迷倒地、頭部撞地受傷。一旁2名同學見狀立刻衝上前實施CPR...…",
-    "cn_title": "印尼籍男大生上課突昏迷倒地  2熱心同學放棄小考CPR救回一命",
-    "cn_classes": "校園受社會關注事件",
-    "cn_tags": "淡江大學, 男大生",
     "source": "自由時報"
   }
 }
