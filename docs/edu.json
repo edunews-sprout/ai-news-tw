@@ -1,4 +1,19 @@
 {
+  "https://news.ltn.com.tw/news/life/breakingnews/5688366": {
+    "title": "北科大教授涉經費核銷不實　校方處置停職務禁領補助",
+    "link": "https://news.ltn.com.tw/news/life/breakingnews/5688366",
+    "published": "2026-12-30 19:36",
+    "images": [],
+    "summary": "國立台北科技大學林姓教授涉嫌研究計畫經費不實核銷，校方今天說明，將全力配合調查作業，決議林姓教授115學年度停止擔任導師、行政主管等，並不得支領系院校經費補助。 北科大林姓教授及北醫大郭姓...…",
+    "tags": "國立臺北科技大學, 臺北醫學大學, 教授",
+    "classes": "校園受社會關注事件",
+    "is_target": "True",
+    "cn_summary": "國立台北科技大學林姓教授涉嫌研究計畫經費不實核銷，校方今天說明，將全力配合調查作業，決議林姓教授115學年度停止擔任導師、行政主管等，並不得支領系院校經費補助。 北科大林姓教授及北醫大郭姓...…",
+    "cn_title": "北科大教授涉經費核銷不實　校方處置停職務禁領補助",
+    "cn_classes": "校園受社會關注事件",
+    "cn_tags": "國立臺北科技大學, 臺北醫學大學, 教授",
+    "source": "自由時報"
+  },
   "https://news.ltn.com.tw/news/art/breakingnews/5688336": {
     "title": "從青春同窗到古稀畫友！「歲月留韻，藝彩人生」５位藝術家聯展 見證歲月流轉",
     "link": "https://news.ltn.com.tw/news/art/breakingnews/5688336",
@@ -3583,20 +3598,5 @@
     "cn_classes": "學生事務與生活",
     "cn_tags": "大一, 國立臺灣大學",
     "source": "聯合報"
-  },
-  "https://news.ltn.com.tw/news/life/breakingnews/5680576": {
-    "title": "兼顧教學深化與教育平權 大小學伴建構數位學習網絡",
-    "link": "https://news.ltn.com.tw/news/life/breakingnews/5680576",
-    "published": "2026-12-22 16:38",
-    "images": [],
-    "summary": "導入AI教學相長！教育部攜手16所大學校院推動「AI Di+實驗方案」線上數位教學課程，結合人工智慧技術與數位教學資源，透過大學伴與小學伴以1對4小組教學方式，協助國民中小學學...…",
-    "tags": "大學",
-    "classes": "政策與法規",
-    "is_target": "True",
-    "cn_summary": "導入AI教學相長！教育部攜手16所大學校院推動「AI Di+實驗方案」線上數位教學課程，結合人工智慧技術與數位教學資源，透過大學伴與小學伴以1對4小組教學方式，協助國民中小學學...…",
-    "cn_title": "兼顧教學深化與教育平權 大小學伴建構數位學習網絡",
-    "cn_classes": "政策與法規",
-    "cn_tags": "大學",
-    "source": "自由時報"
   }
 }
