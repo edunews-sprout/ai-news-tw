@@ -1,4 +1,34 @@
 {
+  "https://news.ltn.com.tw/news/Taipei/breakingnews/5688208": {
+    "title": "獨家》互換發票揭學界陋習！涉案3學者曾合著論文 核銷經費更易過關",
+    "link": "https://news.ltn.com.tw/news/Taipei/breakingnews/5688208",
+    "published": "2026-12-30 17:31",
+    "images": [],
+    "summary": "台北科技大學教授林律吟涉嫌分別與台北醫學大學2名學者互換發票詐領研究經費，本報調查，涉案3人相識多年，彼此均有合著論文的紀錄。知情人士透露，部分教授抱持研究經費「不花白不花」的...…",
+    "tags": "國立臺北科技大學, 臺北醫學大學, 教授, 論文, 學界",
+    "classes": "校園受社會關注事件",
+    "is_target": "True",
+    "cn_summary": "台北科技大學教授林律吟涉嫌分別與台北醫學大學2名學者互換發票詐領研究經費，本報調查，涉案3人相識多年，彼此均有合著論文的紀錄。知情人士透露，部分教授抱持研究經費「不花白不花」的...…",
+    "cn_title": "獨家》互換發票揭學界陋習！涉案3學者曾合著論文 核銷經費更易過關",
+    "cn_classes": "校園受社會關注事件",
+    "cn_tags": "國立臺北科技大學, 臺北醫學大學, 教授, 論文, 學界",
+    "source": "自由時報"
+  },
+  "https://news.ltn.com.tw/news/politics/breakingnews/5688209": {
+    "title": "民眾黨又發函索資沈伯洋 台北大學否認不了了之：行政程序處理中",
+    "link": "https://news.ltn.com.tw/news/politics/breakingnews/5688209",
+    "published": "2026-12-30 17:29",
+    "images": [],
+    "summary": "民眾黨立法院黨團15日發文，要求國立台北大學提供民進黨立委沈伯洋從2017年起擔任副教授歷年兼職及研究計畫的所有資料，當時校方向媒體說明，尚需檢視個資法相關規定，審慎處理此案；...…",
+    "tags": "國立臺北大學, 教授",
+    "classes": "校園受社會關注事件",
+    "is_target": "True",
+    "cn_summary": "民眾黨立法院黨團15日發文，要求國立台北大學提供民進黨立委沈伯洋從2017年起擔任副教授歷年兼職及研究計畫的所有資料，當時校方向媒體說明，尚需檢視個資法相關規定，審慎處理此案；...…",
+    "cn_title": "民眾黨又發函索資沈伯洋 台北大學否認不了了之：行政程序處理中",
+    "cn_classes": "校園受社會關注事件",
+    "cn_tags": "國立臺北大學, 教授",
+    "source": "自由時報"
+  },
   "https://news.ltn.com.tw/news/life/breakingnews/5688183": {
     "title": "鐵皮工廠變身青年住宅！陽明交大學生勇奪國際建築競圖百萬獎金",
     "link": "https://news.ltn.com.tw/news/life/breakingnews/5688183",
@@ -3568,35 +3598,5 @@
     "cn_classes": "校務治理與管理",
     "cn_tags": "國立大學",
     "source": "風傳媒"
-  },
-  "https://news.ltn.com.tw/news/life/breakingnews/5680440": {
-    "title": "政大外籍生與外交官對談　關注台海安全、半導體",
-    "link": "https://news.ltn.com.tw/news/life/breakingnews/5680440",
-    "published": "2026-12-22 14:59",
-    "images": [],
-    "summary": "政治大學近期安排15名外籍生到外交部移地教學，以華語和第一線外交官對談，關注議題包括台海安全、半導體供應鏈、國際參與等，深入瞭解台灣的國際處境與外交實務。 政大今天發布新聞稿，政大華語文教...…",
-    "tags": "國立政治大學",
-    "classes": "國際交流與合作",
-    "is_target": "True",
-    "cn_summary": "政治大學近期安排15名外籍生到外交部移地教學，以華語和第一線外交官對談，關注議題包括台海安全、半導體供應鏈、國際參與等，深入瞭解台灣的國際處境與外交實務。 政大今天發布新聞稿，政大華語文教...…",
-    "cn_title": "政大外籍生與外交官對談　關注台海安全、半導體",
-    "cn_classes": "國際交流與合作",
-    "cn_tags": "國立政治大學",
-    "source": "自由時報"
-  },
-  "https://news.ltn.com.tw/news/society/breakingnews/5680430": {
-    "title": "清大攜AMD開課　學生打造AI助教、智慧棋盤",
-    "link": "https://news.ltn.com.tw/news/society/breakingnews/5680430",
-    "published": "2026-12-22 14:59",
-    "images": [],
-    "summary": "國立清華大學電機工程學系與超微（AMD）合作開設2門實作課程，以大二生為主要對象，學生經8週課程開發能與人對弈的智慧棋盤、提供解題提示的人工智慧（AI）助教等作品。 清大電機系今天表示，本...…",
-    "tags": "國立清華大學, 大二",
-    "classes": "產學合作",
-    "is_target": "True",
-    "cn_summary": "國立清華大學電機工程學系與超微（AMD）合作開設2門實作課程，以大二生為主要對象，學生經8週課程開發能與人對弈的智慧棋盤、提供解題提示的人工智慧（AI）助教等作品。 清大電機系今天表示，本...…",
-    "cn_title": "清大攜AMD開課　學生打造AI助教、智慧棋盤",
-    "cn_classes": "產學合作",
-    "cn_tags": "國立清華大學, 大二",
-    "source": "自由時報"
   }
 }
