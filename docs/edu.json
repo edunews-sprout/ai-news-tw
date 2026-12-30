@@ -779,6 +779,21 @@
     "cn_tags": "學術研究, 國立中山大學, 博士班",
     "source": "遠見雜誌"
   },
+  "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOUxWM05oT1BucTVIc0xwdDdRMlFKaGFiNUpMV0FDRkJPZHoyUWxoUTV2NHhDaHhIV2xBNlhvS3pfWEFpVFNRRmt2SGpQcEVyck1hR1pSMU90MDB2dmNKSllqYnZJdFdueXNKRHNTc1JMUjZKOTdaTDJta0xNSF9TTWVvVUJFNUdIZWo1LTRTa1FQdU5KZnc?oc=5": {
+    "title": "博士班招生人數少，是否影響了整體註冊率？",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOUxWM05oT1BucTVIc0xwdDdRMlFKaGFiNUpMV0FDRkJPZHoyUWxoUTV2NHhDaHhIV2xBNlhvS3pfWEFpVFNRRmt2SGpQcEVyck1hR1pSMU90MDB2dmNKSllqYnZJdFdueXNKRHNTc1JMUjZKOTdaTDJta0xNSF9TTWVvVUJFNUdIZWo1LTRTa1FQdU5KZnc?oc=5",
+    "published": "2026-12-29 10:20",
+    "images": [],
+    "summary": "博士班招生人數少，是否影響了整體註冊率？&nbsp;&nbsp;遠見雜誌",
+    "tags": "博士班",
+    "classes": "學生事務與生活",
+    "is_target": "True",
+    "cn_summary": "博士班招生人數少，是否影響了整體註冊率？&nbsp;&nbsp;遠見雜誌",
+    "cn_title": "博士班招生人數少，是否影響了整體註冊率？",
+    "cn_classes": "學生事務與生活",
+    "cn_tags": "博士班",
+    "source": "遠見雜誌"
+  },
   "https://udn.com/news/story/6885/9967786": {
     "title": "115學年大專校院新生註冊率 3校未達6成「淹水線」",
     "link": "https://udn.com/news/story/6885/9967786",
@@ -3583,20 +3598,5 @@
     "cn_classes": "在地連結與社會責任（USR）",
     "cn_tags": "大葉大學",
     "source": "聯合報"
-  },
-  "https://www.cna.com.tw/news/aloc/202612210208.aspx": {
-    "title": "東海大學推世界學堂計畫　助弱勢兒童跨越資源落差",
-    "link": "https://www.cna.com.tw/news/aloc/202612210208.aspx",
-    "published": "2026-12-21 17:18",
-    "images": [],
-    "summary": "（中央社記者郝雪卿台中21日電）東海大學今天表示，攜手游榮吉教育基金會推出「世界學堂」計畫，結合親子海外共學，讓孩子與家長共同走進世界，更將部分結餘投入弱勢兒童海外學習基金，協助跨越資源落差。",
-    "tags": "東海大學",
-    "classes": "在地連結與社會責任（USR）",
-    "is_target": "True",
-    "cn_summary": "（中央社記者郝雪卿台中21日電）東海大學今天表示，攜手游榮吉教育基金會推出「世界學堂」計畫，結合親子海外共學，讓孩子與家長共同走進世界，更將部分結餘投入弱勢兒童海外學習基金，協助跨越資源落差。",
-    "cn_title": "東海大學推世界學堂計畫　助弱勢兒童跨越資源落差",
-    "cn_classes": "在地連結與社會責任（USR）",
-    "cn_tags": "東海大學",
-    "source": "中央社"
   }
 }
