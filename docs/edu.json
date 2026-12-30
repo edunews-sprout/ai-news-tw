@@ -1,4 +1,19 @@
 {
+  "https://udn.com/news/story/6885/9969923": {
+    "title": "北市5年24起校園墜樓 硬體防墜與心理防治如何補破網？",
+    "link": "https://udn.com/news/story/6885/9969923",
+    "published": "2026-12-30 07:30",
+    "images": [],
+    "summary": "每當校園發生學生輕生事件，外界總期待學校能及早察覺、及時介入。北市近五年24起校園墜樓，雖然未遂率75%，防墜檢討卻總是先算到學校頭上。更讓老師心寒的是，檢舉文化盛行、家長與學生的「感受不好」直接等同於老師「做錯了」，每一次善意提醒都可能成為投訴素材。當「靠近學生」變成高風險行為、師生信任退化成小心翼翼的距離，校園究竟該如何接住墜落邊緣的孩子？",
+    "tags": "文化",
+    "classes": "校園受社會關注事件",
+    "is_target": "True",
+    "cn_summary": "每當校園發生學生輕生事件，外界總期待學校能及早察覺、及時介入。北市近五年24起校園墜樓，雖然未遂率75%，防墜檢討卻總是先算到學校頭上。更讓老師心寒的是，檢舉文化盛行、家長與學生的「感受不好」直接等同於老師「做錯了」，每一次善意提醒都可能成為投訴素材。當「靠近學生」變成高風險行為、師生信任退化成小心翼翼的距離，校園究竟該如何接住墜落邊緣的孩子？",
+    "cn_title": "北市5年24起校園墜樓 硬體防墜與心理防治如何補破網？",
+    "cn_classes": "校園受社會關注事件",
+    "cn_tags": "文化",
+    "source": "聯合報"
+  },
   "https://talk.ltn.com.tw/article/paper/1784207": {
     "title": "自由廣場》私校教師低薪又要招生 誰來顧教學？",
     "link": "https://talk.ltn.com.tw/article/paper/1784207",
@@ -3583,20 +3598,5 @@
     "cn_classes": "學術研究與創新",
     "cn_tags": "國立中山大學",
     "source": "自由時報"
-  },
-  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8zdjNKdU42eU1odWN2eTlwekNrbFBXTzM1VlkxSHE5YkdrRnJJOGx3dWNiQTJnN05KZUo1cE5QTlNzZ2hYLXRya0tsdEM0N0FVWEtwTXFpN3pObkltTWJDRDZIZmVJQQ?oc=5": {
-    "title": "南華大學再獲金心獎開放圖書資源實踐公益大學精神",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8zdjNKdU42eU1odWN2eTlwekNrbFBXTzM1VlkxSHE5YkdrRnJJOGx3dWNiQTJnN05KZUo1cE5QTlNzZ2hYLXRya0tsdEM0N0FVWEtwTXFpN3pObkltTWJDRDZIZmVJQQ?oc=5",
-    "published": "2026-12-21 13:46",
-    "images": [],
-    "summary": "南華大學再獲金心獎開放圖書資源實踐公益大學精神- 新消息- Campus&nbsp;&nbsp;中時新聞網",
-    "tags": "南華大學, 實踐",
-    "classes": "在地連結與社會責任（USR）",
-    "is_target": "True",
-    "cn_summary": "南華大學再獲金心獎開放圖書資源實踐公益大學精神- 新消息- Campus&nbsp;&nbsp;中時新聞網",
-    "cn_title": "南華大學再獲金心獎開放圖書資源實踐公益大學精神",
-    "cn_classes": "在地連結與社會責任（USR）",
-    "cn_tags": "南華大學, 實踐",
-    "source": "中國時報"
   }
 }
