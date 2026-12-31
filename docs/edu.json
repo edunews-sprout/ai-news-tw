@@ -1,4 +1,34 @@
 {
+  "https://udn.com/news/story/6885/9972584": {
+    "title": "115公費留學考試公告錄取名單 明年起取消筆試改採全書審",
+    "link": "https://udn.com/news/story/6885/9972584",
+    "published": "2026-12-31 11:03",
+    "images": [],
+    "summary": "教育部於今天公告公費留學考試錄取名單，並於同日寄發書面成績單，本次考試共錄取156名，其中特殊身份學生計24人，占總錄取人數比率15.38%。另外，教育部也表示，公費留考將於明年、116學年起全面取消筆試，改採書面審查辦理。",
+    "tags": "",
+    "classes": "政策與法規",
+    "is_target": "True",
+    "cn_summary": "教育部於今天公告公費留學考試錄取名單，並於同日寄發書面成績單，本次考試共錄取156名，其中特殊身份學生計24人，占總錄取人數比率15.38%。另外，教育部也表示，公費留考將於明年、116學年起全面取消筆試，改採書面審查辦理。",
+    "cn_title": "115公費留學考試公告錄取名單 明年起取消筆試改採全書審",
+    "cn_classes": "政策與法規",
+    "cn_tags": "",
+    "source": "聯合報"
+  },
+  "https://udn.com/news/story/6928/9972553": {
+    "title": "鐵皮工廠變身青年住宅 陽明交大學生奪國際建築競圖百萬獎金",
+    "link": "https://udn.com/news/story/6928/9972553",
+    "published": "2026-12-31 10:57",
+    "images": [],
+    "summary": "台灣農地上常見的鐵皮工廠，退場之後還能做什麼？陽明交大建築研究所學士後建築組學生許元銘、陳兆權，提出將退場的農地工廠改造為青年住宅的設計作品Living Seam，獲「MICROHOME 2026」國際微型住宅建築競賽 Kingspan大獎（Kingspan Award），拿下獎金百萬，創下台灣團隊在該競賽歷年最佳成績。",
+    "tags": "國立陽明交通大學, 研究所, 大學生, 學士後",
+    "classes": "學生事務與生活",
+    "is_target": "True",
+    "cn_summary": "台灣農地上常見的鐵皮工廠，退場之後還能做什麼？陽明交大建築研究所學士後建築組學生許元銘、陳兆權，提出將退場的農地工廠改造為青年住宅的設計作品Living Seam，獲「MICROHOME 2026」國際微型住宅建築競賽 Kingspan大獎（Kingspan Award），拿下獎金百萬，創下台灣團隊在該競賽歷年最佳成績。",
+    "cn_title": "鐵皮工廠變身青年住宅 陽明交大學生奪國際建築競圖百萬獎金",
+    "cn_classes": "學生事務與生活",
+    "cn_tags": "國立陽明交通大學, 研究所, 大學生, 學士後",
+    "source": "聯合報"
+  },
   "https://news.ltn.com.tw/news/society/breakingnews/5688665": {
     "title": "持刀架脖恐嚇老師！台中男大生續押3個月 抗告喊愧疚遭駁回",
     "link": "https://news.ltn.com.tw/news/society/breakingnews/5688665",
@@ -133,6 +163,21 @@
     "cn_classes": "校園受社會關注事件",
     "cn_tags": "國立臺北科技大學, 臺北醫學大學, 教授",
     "source": "自由時報"
+  },
+  "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9NYTdFWUhVczhDME55aHBTMzd4OUJCNGNBMzl6MWlVeUVWRGQ4Z2s0b1hKYkFaVjVoWXJSbGh4N3A3QTBTcHJXTTA2WVpLZw?oc=5": {
+    "title": "旅美校友返台重拾掃帚 東海新北市校友會兩小時認捐10萬元送母校耶誕禮",
+    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9NYTdFWUhVczhDME55aHBTMzd4OUJCNGNBMzl6MWlVeUVWRGQ4Z2s0b1hKYkFaVjVoWXJSbGh4N3A3QTBTcHJXTTA2WVpLZw?oc=5",
+    "published": "2026-12-30 19:16",
+    "images": [],
+    "summary": "旅美校友返台重拾掃帚 東海新北市校友會兩小時認捐10萬元送母校耶誕禮 | 王秀禾 | 地方新聞&nbsp;&nbsp;風傳媒",
+    "tags": "東海",
+    "classes": "學生事務與生活",
+    "is_target": "True",
+    "cn_summary": "旅美校友返台重拾掃帚 東海新北市校友會兩小時認捐10萬元送母校耶誕禮 | 王秀禾 | 地方新聞&nbsp;&nbsp;風傳媒",
+    "cn_title": "旅美校友返台重拾掃帚 東海新北市校友會兩小時認捐10萬元送母校耶誕禮",
+    "cn_classes": "學生事務與生活",
+    "cn_tags": "東海",
+    "source": "風傳媒"
   },
   "https://news.ltn.com.tw/news/art/breakingnews/5688336": {
     "title": "從青春同窗到古稀畫友！「歲月留韻，藝彩人生」５位藝術家聯展 見證歲月流轉",
@@ -3552,51 +3597,6 @@
     "cn_title": "圖書館可以講話了！高科大靜音艙 小組討論不怕吵到人",
     "cn_classes": "學生事務與生活",
     "cn_tags": "國立高雄科技大學",
-    "source": "自由時報"
-  },
-  "https://news.ltn.com.tw/news/life/breakingnews/5681151": {
-    "title": "亞大發布AI高教行動倡議　教部：AI是工具非取代",
-    "link": "https://news.ltn.com.tw/news/life/breakingnews/5681151",
-    "published": "2026-12-23 10:36",
-    "images": [],
-    "summary": "亞洲大學今天舉辦「AI時代創新教與學研討會」並發布行動倡議；教育部次長劉國偉出席時表示，AI不會取代教學現場，期盼將AI定位為工具，成為教師的助教與學生的家教。 研討會今天在校內國際會議廳...…",
-    "tags": "亞洲大學, 高教",
-    "classes": "教學與課程",
-    "is_target": "True",
-    "cn_summary": "亞洲大學今天舉辦「AI時代創新教與學研討會」並發布行動倡議；教育部次長劉國偉出席時表示，AI不會取代教學現場，期盼將AI定位為工具，成為教師的助教與學生的家教。 研討會今天在校內國際會議廳...…",
-    "cn_title": "亞大發布AI高教行動倡議　教部：AI是工具非取代",
-    "cn_classes": "教學與課程",
-    "cn_tags": "亞洲大學, 高教",
-    "source": "自由時報"
-  },
-  "https://news.ltn.com.tw/news/society/breakingnews/5681085": {
-    "title": "新北警車鳴笛搶紅燈撞死男大生 僅為支援男女糾紛案",
-    "link": "https://news.ltn.com.tw/news/society/breakingnews/5681085",
-    "published": "2026-12-23 10:01",
-    "images": [],
-    "summary": "新北市警二重派出所詹姓員警，近今天凌晨駕駛警車支援途中，搶紅燈與左側直行的江姓男大生車禍，造成江男當場傷重命危，到院仍不治；家屬哀戚透露，愛子相當懂事、孝順，目前就讀大學，今天...…",
-    "tags": "男大生, 大學",
-    "classes": "校園受社會關注事件",
-    "is_target": "True",
-    "cn_summary": "新北市警二重派出所詹姓員警，近今天凌晨駕駛警車支援途中，搶紅燈與左側直行的江姓男大生車禍，造成江男當場傷重命危，到院仍不治；家屬哀戚透露，愛子相當懂事、孝順，目前就讀大學，今天...…",
-    "cn_title": "新北警車鳴笛搶紅燈撞死男大生 僅為支援男女糾紛案",
-    "cn_classes": "校園受社會關注事件",
-    "cn_tags": "男大生, 大學",
-    "source": "自由時報"
-  },
-  "https://news.ltn.com.tw/news/life/breakingnews/5681038": {
-    "title": "惠蓀林場廚餘變黃金 黑水虻養出森活健康雞下彩蛋",
-    "link": "https://news.ltn.com.tw/news/life/breakingnews/5681038",
-    "published": "2026-12-23 09:16",
-    "images": [],
-    "summary": "廚餘也能成為森林循環經濟的一環！中興大學農業暨自然資源學院實驗林管理處於惠蓀林場設置林下友善養雞試驗場，結合黑水虻生物轉化技術與林下友善飼養，將林場餐飲服務所產生的廚餘轉化為可...…",
-    "tags": "國立中興大學",
-    "classes": "產學合作",
-    "is_target": "True",
-    "cn_summary": "廚餘也能成為森林循環經濟的一環！中興大學農業暨自然資源學院實驗林管理處於惠蓀林場設置林下友善養雞試驗場，結合黑水虻生物轉化技術與林下友善飼養，將林場餐飲服務所產生的廚餘轉化為可...…",
-    "cn_title": "惠蓀林場廚餘變黃金 黑水虻養出森活健康雞下彩蛋",
-    "cn_classes": "產學合作",
-    "cn_tags": "國立中興大學",
     "source": "自由時報"
   }
 }
