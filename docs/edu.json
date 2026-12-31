@@ -1,4 +1,34 @@
 {
+  "https://news.ltn.com.tw/news/society/breakingnews/5688665": {
+    "title": "持刀架脖恐嚇老師！台中男大生續押3個月 抗告喊愧疚遭駁回",
+    "link": "https://news.ltn.com.tw/news/society/breakingnews/5688665",
+    "published": "2026-12-31 10:12",
+    "images": [],
+    "summary": "不滿老師授課竟亮刀恐嚇！國立台中教育大學吳姓男大生因課業問題，持美工刀逼近林姓老師架脖，甚至嗆聲「把老師滅了」，遭起訴後雖表達悔意，承諾接受心理治療，並「以身作則」修復師生關係...…",
+    "tags": "國立臺中教育大學, 男大生",
+    "classes": "校園受社會關注事件",
+    "is_target": "True",
+    "cn_summary": "不滿老師授課竟亮刀恐嚇！國立台中教育大學吳姓男大生因課業問題，持美工刀逼近林姓老師架脖，甚至嗆聲「把老師滅了」，遭起訴後雖表達悔意，承諾接受心理治療，並「以身作則」修復師生關係...…",
+    "cn_title": "持刀架脖恐嚇老師！台中男大生續押3個月 抗告喊愧疚遭駁回",
+    "cn_classes": "校園受社會關注事件",
+    "cn_tags": "國立臺中教育大學, 男大生",
+    "source": "自由時報"
+  },
+  "https://news.ltn.com.tw/news/life/breakingnews/5688668": {
+    "title": "AI幫阿公阿嬤用台語讀信 中大AI創新挑戰賽141件作品爭鋒",
+    "link": "https://news.ltn.com.tw/news/life/breakingnews/5688668",
+    "published": "2026-12-31 10:07",
+    "images": [],
+    "summary": "不識字、只會說台語的阿公阿嬤，收到信件怎麼辦？有學生發揮創意，設計「台語讀批」，透過人工智慧（AI）協助長輩讀信，另AI協助大學生選課、資源回收分類，甚至自行車防竊；中央大學與...…",
+    "tags": "國立中央大學, 大學生",
+    "classes": "學生事務與生活",
+    "is_target": "True",
+    "cn_summary": "不識字、只會說台語的阿公阿嬤，收到信件怎麼辦？有學生發揮創意，設計「台語讀批」，透過人工智慧（AI）協助長輩讀信，另AI協助大學生選課、資源回收分類，甚至自行車防竊；中央大學與...…",
+    "cn_title": "AI幫阿公阿嬤用台語讀信 中大AI創新挑戰賽141件作品爭鋒",
+    "cn_classes": "學生事務與生活",
+    "cn_tags": "國立中央大學, 大學生",
+    "source": "自由時報"
+  },
   "https://udn.com/news/story/6925/9972229": {
     "title": "116學測衝刺／自然重點單元一次看！解題關鍵藏題目敘述 讀題要有耐心",
     "link": "https://udn.com/news/story/6925/9972229",
@@ -3568,35 +3598,5 @@
     "cn_classes": "產學合作",
     "cn_tags": "國立中興大學",
     "source": "自由時報"
-  },
-  "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5JM2kzeHdlT0x3dWs3aUNrVlljRWloeGNRX3lpQVFCSERVYXgybklwY2o1aUFxUmxDcU1wYnA0NW9EVDJlSUJYTVhxQlRGT2pCV0ZBYQ?oc=5": {
-    "title": "誇大懲處、無視脈絡：當校園行政調查失控，誰來保障被「有罪推定」的老師？",
-    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5JM2kzeHdlT0x3dWs3aUNrVlljRWloeGNRX3lpQVFCSERVYXgybklwY2o1aUFxUmxDcU1wYnA0NW9EVDJlSUJYTVhxQlRGT2pCV0ZBYQ?oc=5",
-    "published": "2026-12-23 07:58",
-    "images": [],
-    "summary": "誇大懲處、無視脈絡：當校園行政調查失控，誰來保障被「有罪推定」的老師？&nbsp;&nbsp;TNL The News Lens 關鍵評論網",
-    "tags": "",
-    "classes": "校園受社會關注事件",
-    "is_target": "True",
-    "cn_summary": "誇大懲處、無視脈絡：當校園行政調查失控，誰來保障被「有罪推定」的老師？&nbsp;&nbsp;TNL The News Lens 關鍵評論網",
-    "cn_title": "誇大懲處、無視脈絡：當校園行政調查失控，誰來保障被「有罪推定」的老師？",
-    "cn_classes": "校園受社會關注事件",
-    "cn_tags": "",
-    "source": "關鍵評論網"
-  },
-  "https://udn.com/news/story/6928/9956618": {
-    "title": "亞大拚算力 打造AI練功坊",
-    "link": "https://udn.com/news/story/6928/9956618",
-    "published": "2026-12-23 00:00",
-    "images": [],
-    "summary": "亞洲大學將算力列為教研基礎建設，近五年投入數千萬元，購置約四百五十台ＧＰＵ與ＡＩ運算設備，一一五學年度再規畫投入逾三千五百萬元，並推動「一生一AI Agent」人才培育計畫，讓學生畢業時能帶著自己設計的ＡＩ代理人走進職場。",
-    "tags": "亞洲大學",
-    "classes": "教學與課程",
-    "is_target": "True",
-    "cn_summary": "亞洲大學將算力列為教研基礎建設，近五年投入數千萬元，購置約四百五十台ＧＰＵ與ＡＩ運算設備，一一五學年度再規畫投入逾三千五百萬元，並推動「一生一AI Agent」人才培育計畫，讓學生畢業時能帶著自己設計的ＡＩ代理人走進職場。",
-    "cn_title": "亞大拚算力 打造AI練功坊",
-    "cn_classes": "教學與課程",
-    "cn_tags": "亞洲大學",
-    "source": "聯合報"
   }
 }
